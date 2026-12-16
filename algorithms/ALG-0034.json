@@ -19,7 +19,8 @@
     "Assimilate and deduplicate",
     "Apply operator via algorithm improver and test transfer",
     "Checkpoint and improve extractor",
-    "For feedback-mediated before/after pairs, freeze original goal and invariants; classify correction delta by goal, metric, evidence, strategy, format or constraint. Preserve unaffected safeguards. Compare minimal layer patch with full rewrite and competing explanations; convert the failure into original and held-out regression tests. Record task-fit approval separately from factual validity and causal contribution."
+    "For feedback-mediated before/after pairs, freeze original goal and invariants; classify correction delta by goal, metric, evidence, strategy, format or constraint. Preserve unaffected safeguards. Compare minimal layer patch with full rewrite and competing explanations; convert the failure into original and held-out regression tests. Record task-fit approval separately from factual validity and causal contribution.",
+    "For repeated extraction, retrieve prior coverage and source lineage; target residual gaps, counterexamples and changed evidence. Measure marginal validated yield and stop at budget; repeated reports are not independent observations."
   ],
   "uses": [
     "ALG-0003",
