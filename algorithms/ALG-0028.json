@@ -1,0 +1,24 @@
+{
+  "id": "ALG-0028",
+  "name": "evolution_controller",
+  "goal": "Allocate bounded improvement budget",
+  "preconditions": [
+    "capability metrics and resource budget"
+  ],
+  "steps": [
+    "Rank gaps by expected benefit per cost",
+    "Select improvement operator and source",
+    "Run bounded experiment",
+    "Accept verified gains or revert",
+    "Checkpoint and change strategy at plateau"
+  ],
+  "uses": [
+    "ALG-0006",
+    "ALG-0009",
+    "ALG-0016",
+    "ALG-0017"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
