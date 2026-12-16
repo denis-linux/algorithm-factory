@@ -1,0 +1,30 @@
+{
+  "id": "ALG-0073",
+  "name": "language_decoder_generator",
+  "goal": "Generate and improve domain-specific decoders from arbitrary observations with grounded translation",
+  "preconditions": [
+    "authorized data",
+    "bounded budget",
+    "independent evaluator"
+  ],
+  "steps": [
+    "Define target meaning and acceptance tests; distinguish decoding from explanation",
+    "Retrieve existing full decoders and reusable operators from index and research",
+    "Compose competing pipelines for segmentation, grammar, grounding, translation and verification",
+    "Generate executable candidates with explicit assumptions and counterexamples",
+    "Compare on hidden languages, novel contexts and noise; penalize false confident translations",
+    "Select Pareto candidates or UNKNOWN; archive provenance and failures",
+    "Apply improver to weakest stage and checkpoint; automatically proceed to next domain within budget"
+  ],
+  "uses": [
+    "ALG-0000",
+    "ALG-0052",
+    "ALG-0055",
+    "ALG-0059",
+    "ALG-0062"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "Composition extending ALG-0059 with decoder synthesis and evaluation; no novelty claim",
+  "specification": "NUMERIC_LANGUAGE_TRANSLATION.md"
+}
