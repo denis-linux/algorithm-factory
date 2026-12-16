@@ -1,0 +1,38 @@
+{
+  "id": "ALG-0051",
+  "name": "object_information_decoding",
+  "goal": "Infer testable object properties and mechanisms from active observations without assuming intentional messages",
+  "preconditions": [
+    "concrete question about an object",
+    "authorized safe measurements",
+    "budget and independent evaluation"
+  ],
+  "steps": [
+    "Define observable target and controls",
+    "Select measurement channels and baseline",
+    "Vary observation perspective or safe experimental condition",
+    "Extract features invariants changes and noise",
+    "Generate competing testable hypotheses",
+    "Choose informative next measurement",
+    "Validate independently or return UNKNOWN",
+    "Archive conditional feature-state mapping and uncertainty",
+    "Transfer validated mechanisms to other algorithms and test"
+  ],
+  "uses": [
+    "ALG-0003",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0011",
+    "ALG-0020",
+    "ALG-0027",
+    "ALG-0029",
+    "ALG-0032",
+    "ALG-0033",
+    "ALG-0036",
+    "ALG-0049"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User concept, grounded synthesis of active perception and system identification; no novelty claim",
+  "specification": "OBJECT_INFORMATION_DECODING.md"
+}
