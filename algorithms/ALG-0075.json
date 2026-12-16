@@ -1,0 +1,37 @@
+{
+  "id": "ALG-0075",
+  "name": "deep_structural_analysis",
+  "goal": "Discover non-obvious grounded structures while preserving the requested answer type and explaining composition",
+  "preconditions": [
+    "Primary material with identifiable units and preserved order",
+    "Explicit output type and frozen acceptance criteria",
+    "Bounded search and independent evaluation plan"
+  ],
+  "steps": [
+    "Freeze contract, direct-object baseline and acceptance criteria",
+    "Verify primary source completeness and provenance",
+    "Independently annotate every unit with objects, roles, changes, formal features and locators",
+    "Build relation and transition matrices; identify repeated transformations and inversions",
+    "Generate competing candidates of the required output type and falsifiable expectations",
+    "Test against every substantial unit, title, order, and hardest counterexamples; distinguish missing evidence from contradiction",
+    "Compare counterfactual removal and reordering as heuristics",
+    "Change representation until additional grounded explanatory gain stops",
+    "Independently critique evidence, type fidelity and alternatives; revise within budget",
+    "Return concise evidence-backed answer or uncertainty; archive trace and regressions"
+  ],
+  "uses": [
+    "ALG-0001",
+    "ALG-0008",
+    "ALG-0020",
+    "ALG-0021",
+    "ALG-0022",
+    "ALG-0027",
+    "ALG-0032",
+    "ALG-0034",
+    "ALG-0053"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim",
+  "specification": "DEEP_STRUCTURAL_ANALYSIS.md"
+}
