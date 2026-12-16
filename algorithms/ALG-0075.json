@@ -20,7 +20,8 @@
     "Independently critique evidence, type fidelity and alternatives; revise within budget",
     "Return concise evidence-backed answer or uncertainty; archive trace and regressions",
     "Annotate transition triples (state before, action, state after), changes of goal, resource and evidence class; distinguish known-at-time from hindsight. Examine marginal resource effects, residual feasible actions, negative-result repurposing, representation drift and the human feedback boundary. Search across operation/component/system/workflow/meta levels; test composite candidates against constituent and simple baselines.",
-    "When explanation stalls, identify the first transition that the reader cannot predict (actor, input, action, output, condition). Test competing explanations: presentation defect, missing source, or missing architectural contract. Change the unit of analysis from block to action/responsibility, map back to exact contracts and test on an unseen input; do not infer a system defect solely from misunderstanding."
+    "When explanation stalls, identify the first transition that the reader cannot predict (actor, input, action, output, condition). Test competing explanations: presentation defect, missing source, or missing architectural contract. Change the unit of analysis from block to action/responsibility, map back to exact contracts and test on an unseen input; do not infer a system defect solely from misunderstanding.",
+    "For idea-evolution histories, annotate transitions between substantive episodes with preserved invariant, changed abstraction level/object/goal/knowledge state, observed trigger, operator and output; distinguish chronology from causality. Compare transition-edge extraction with endpoint-only and unordered-idea baselines, including shuffled traces and nonproductive transitions. Promote a meta-operator only after independent transfer tests; preserve alternative explanations."
   ],
   "uses": [
     "ALG-0001",
@@ -37,13 +38,15 @@
   "evidence": [
     "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/hidden-mechanisms.md",
     "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/deep-mechanisms.json",
-    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md"
+    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md",
+    "https://github.com/denis-linux/research/blob/main/studies/methodology-composition-and-attention/README.md"
   ],
   "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim 2026-12-17: deep structural qualitative audit; unvalidated candidate refinement.",
   "specification": "DEEP_STRUCTURAL_ANALYSIS.md",
   "test_plan": [
     "Replay synthetic histories with identical final symptoms but different missing transitions; compare localization against final-state-only analysis, include legitimate repeated verification as a negative control.",
     "Compare final-only versus full-trace extraction on independent annotated histories; reject invented causal links, duplicate mechanisms and unvalidated transfer.",
-    "Compare full and deliberately incomplete graphs across representations, measure true missing-contract detection and false positives."
+    "Compare full and deliberately incomplete graphs across representations, measure true missing-contract detection and false positives.",
+    "Held-out idea histories with known transition operators and shuffled-order controls: measure operator precision/recall, additional testable insights, false causal links and total cost against endpoint-only and unordered baselines."
   ]
 }
