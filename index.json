@@ -1,0 +1,95 @@
+{
+  "entrypoint": "ALG-0000",
+  "algorithms": [
+    {
+      "id": "ALG-0000",
+      "name": "create_algorithm",
+      "path": "algorithms/ALG-0000.json"
+    },
+    {
+      "id": "ALG-0001",
+      "name": "decompose",
+      "path": "algorithms/ALG-0001.json"
+    },
+    {
+      "id": "ALG-0002",
+      "name": "compose",
+      "path": "algorithms/ALG-0002.json"
+    },
+    {
+      "id": "ALG-0003",
+      "name": "transfer",
+      "path": "algorithms/ALG-0003.json"
+    },
+    {
+      "id": "ALG-0004",
+      "name": "constraint_elimination",
+      "path": "algorithms/ALG-0004.json"
+    },
+    {
+      "id": "ALG-0005",
+      "name": "reverse_planning",
+      "path": "algorithms/ALG-0005.json"
+    },
+    {
+      "id": "ALG-0006",
+      "name": "selection",
+      "path": "algorithms/ALG-0006.json"
+    },
+    {
+      "id": "ALG-0007",
+      "name": "deduplicate",
+      "path": "algorithms/ALG-0007.json"
+    },
+    {
+      "id": "ALG-0008",
+      "name": "validate",
+      "path": "algorithms/ALG-0008.json"
+    },
+    {
+      "id": "ALG-0009",
+      "name": "gap_detection",
+      "path": "algorithms/ALG-0009.json"
+    },
+    {
+      "id": "ALG-0010",
+      "name": "feedback",
+      "path": "algorithms/ALG-0010.json"
+    },
+    {
+      "id": "ALG-0011",
+      "name": "retrieve",
+      "path": "algorithms/ALG-0011.json"
+    },
+    {
+      "id": "ALG-0012",
+      "name": "generalize",
+      "path": "algorithms/ALG-0012.json"
+    },
+    {
+      "id": "ALG-0013",
+      "name": "divide_and_conquer",
+      "path": "algorithms/ALG-0013.json"
+    },
+    {
+      "id": "ALG-0014",
+      "name": "binary_search",
+      "path": "algorithms/ALG-0014.json"
+    },
+    {
+      "id": "ALG-0015",
+      "name": "memoization",
+      "path": "algorithms/ALG-0015.json"
+    },
+    {
+      "id": "ALG-0016",
+      "name": "exploration",
+      "path": "algorithms/ALG-0016.json"
+    },
+    {
+      "id": "ALG-0017",
+      "name": "meta_improvement",
+      "path": "algorithms/ALG-0017.json"
+    }
+  ]
+}
