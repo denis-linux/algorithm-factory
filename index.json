@@ -365,6 +365,16 @@
       "id": "ALG-0072",
       "name": "prospective_forecast_evaluation",
       "path": "algorithms/ALG-0072.json"
+    },
+    {
+      "id": "ALG-0073",
+      "name": "language_decoder_generator",
+      "path": "algorithms/ALG-0073.json"
+    },
+    {
+      "id": "ALG-0074",
+      "name": "numeric_language_translation",
+      "path": "algorithms/ALG-0074.json"
     }
   ]
 }
