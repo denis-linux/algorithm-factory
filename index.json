@@ -385,6 +385,11 @@
       "id": "ALG-0076",
       "name": "recursive_conceptual_crossover",
       "path": "algorithms/ALG-0076.json"
+    },
+    {
+      "id": "ALG-0077",
+      "name": "human_interaction_minimization",
+      "path": "algorithms/ALG-0077.json"
     }
   ]
 }
