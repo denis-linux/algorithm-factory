@@ -15,7 +15,8 @@
     "остановись когда уровень достаточен для изменения",
     "удаляй или заменяй по одному элементу",
     "проверь инварианты",
-    "собери удобную абстракцию и повтори тест"
+    "собери удобную абстракцию и повтори тест",
+    "Before removing an implementation, enumerate required output obligations and invariants, counterfactually remove the component, and identify an authorized owner for each surviving obligation. Reject a simplification that leaves obligations unowned; eliminate obligations only with explicit evidence they are unnecessary. Distinguish logical roles from physical executors."
   ],
   "uses": [
     "ALG-0001",
@@ -25,9 +26,14 @@
     "ALG-0008"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md"
+  ],
+  "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim 2026-12-17: deep structural qualitative audit, H01/H02/H10/H11; unvalidated candidate refinement.",
   "specification": "https://github.com/denis-linux/methodology/blob/main/fundamental-simplification.md",
   "example": "Программа обработки файла: оболочка вызывает скрипт, скрипт читает, преобразует и пишет; цель — корректный выходной файл. Убрать лишнюю промежуточную копию только если тесты подтверждают сохранение поведения.",
-  "validation": "Измерять сложность, число операций, время, память и корректность. Не всякая программа состоит из скриптов; ветвления, состояния, данные и параллельность сохраняются; не удалять проверки безопасности. Не всякая абстракция лишняя."
+  "validation": "Измерять сложность, число операций, время, память и корректность. Не всякая программа состоит из скриптов; ветвления, состояния, данные и параллельность сохраняются; не удалять проверки безопасности. Не всякая абстракция лишняя.",
+  "test_plan": [
+    "Inject missing obligations into a synthetic responsibility graph and compare removal-only and reassignment-aware simplification."
+  ]
 }
