@@ -17,3 +17,5 @@ Read both before creating or improving algorithms. JSON remains canonical for al
 Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation, ALG-0028 for budget allocation, ALG-0032 for grounded implicit implications and ALG-0033 for causal hypotheses. Discover other operators via index.json; all new seeds require independent validation. Preserve existing IDs.
 
 When given before/after states, use ALG-0034 and DIFFERENTIAL_ALGORITHM_EXTRACTION.md; validate inferred mechanisms before transfer to the improver.
+
+For scientific algorithm acquisition and cross-algorithm transfer, use ALG-0036 and CROSS_DISCIPLINARY_ALGORITHM_MINING.md. Preserve provenance, licenses and independent evaluation.
