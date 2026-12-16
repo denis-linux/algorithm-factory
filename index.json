@@ -185,6 +185,11 @@
       "id": "ALG-0036",
       "name": "cross_disciplinary_algorithm_mining",
       "path": "algorithms/ALG-0036.json"
+    },
+    {
+      "id": "ALG-0037",
+      "name": "impossibility_to_possibility",
+      "path": "algorithms/ALG-0037.json"
     }
   ]
 }
