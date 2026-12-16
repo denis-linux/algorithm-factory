@@ -160,6 +160,16 @@
       "id": "ALG-0031",
       "name": "open_ended_evolution",
       "path": "algorithms/ALG-0031.json"
+    },
+    {
+      "id": "ALG-0032",
+      "name": "implicit_meaning_extraction",
+      "path": "algorithms/ALG-0032.json"
+    },
+    {
+      "id": "ALG-0033",
+      "name": "causal_inference",
+      "path": "algorithms/ALG-0033.json"
     }
   ]
 }
