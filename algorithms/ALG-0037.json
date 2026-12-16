@@ -1,0 +1,33 @@
+{
+  "id": "ALG-0037",
+  "name": "impossibility_to_possibility",
+  "goal": "Diagnose and overcome conditional feasibility barriers with verified mechanisms",
+  "preconditions": [
+    "explicit goal and constraints",
+    "authorized safe experiments",
+    "budget and independent evaluation"
+  ],
+  "steps": [
+    "Collect impossibility claims and provenance",
+    "Classify impossibility and verify assumptions",
+    "Reproduce failure and isolate causal bottleneck",
+    "Select donor mechanisms and transformation operators",
+    "Test alternatives against unchanged success criteria",
+    "Record partial progress and changed assumptions separately",
+    "Validate feasibility and prior art",
+    "Assimilate proven mechanisms and checkpoint"
+  ],
+  "uses": [
+    "ALG-0004",
+    "ALG-0005",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0018",
+    "ALG-0021",
+    "ALG-0035",
+    "ALG-0036"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "IMPOSSIBILITY_TO_POSSIBILITY.md"
+}
