@@ -8,6 +8,7 @@
   ],
   "steps": [
     "Find gap",
+    "Apply ALG-0079 reuse-first optimization: search complete ready-made solutions and existing optimization mechanisms before new implementation; configure or compose, adapt to actual hardware and verify gains; implement only justified gaps within budget.",
     "retrieve relevant algorithms",
     "select operators",
     "compose candidate",
@@ -34,7 +35,8 @@
     "ALG-0014",
     "ALG-0015",
     "ALG-0016",
-    "ALG-0017"
+    "ALG-0017",
+    "ALG-0079"
   ],
   "status": "seed_unvalidated",
   "evidence": [],
