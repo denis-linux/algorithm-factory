@@ -1,0 +1,42 @@
+{
+  "id": "ALG-0078",
+  "name": "experience_replay_learning",
+  "goal": "Convert documented engineering trajectories into causal, parameter-driven practice and independently test transfer of skill",
+  "preconditions": [
+    "observable target capability and baseline test",
+    "authorized versioned sources and isolated reproducible environment or explicit synthetic substitute",
+    "bounded time and test budget",
+    "independent held-out evaluation"
+  ],
+  "steps": [
+    "Retrieve existing successful work and intermediate failures, reviews, commits, experiments and alternatives; score relevance, evidence coverage, reproducibility and cost",
+    "Reconstruct a dependency graph of states and actions with documented/inferred/synthetic/unknown provenance; preserve ambiguous alternatives and informative failures",
+    "Compile minimal reproducible labs with pinned environment, baseline, correctness invariants, safe rollback and open checks",
+    "For each controllable parameter construct X→mechanism→state→outcome cards with units, ranges, predicted effects, controls, trade-offs, uncertainty, boundary conditions and discriminating tests",
+    "Require learner prediction and causal explanation before revealing solution; run controlled intervention, capture actual measurements, compare with prediction; revise competing mechanisms",
+    "Vary one factor first, then bounded factorial combinations to expose interactions; repeat measurements and check reversibility where safe",
+    "Fade hints and test independent new tasks and delayed recall; diagnose deficits and select targeted experience if transfer fails",
+    "Persist evidence-tagged skill, causal map, prediction and measurement logs, and checkpoint; stop at verified transfer, exhausted budget or blocker"
+  ],
+  "uses": [
+    "ALG-0024",
+    "ALG-0060",
+    "ALG-0034",
+    "ALG-0033",
+    "ALG-0021",
+    "ALG-0022",
+    "ALG-0023",
+    "ALG-0030",
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "PRL v2.0 extension; user-proposed practical learning with explicit causal parameter effects; composition, no empirical or novelty claim",
+  "specification": "EXPERIENCE_REPLAY_LEARNING.md",
+  "test_plan": [
+    "Compare theory, worked solutions, replay, and replay with causal parameter maps under equal time and comparable tasks; use independent transfer and delayed tests",
+    "Test synthetic interaction, nonmonotonic response, confounded observation and missing historical edges; require calibrated uncertainty and correct provenance",
+    "Measure prediction accuracy, mechanism rubric, independent diagnosis, transfer, time, hints, correctness and safety; freeze holdout and evaluator"
+  ]
+}
