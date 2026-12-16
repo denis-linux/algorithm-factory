@@ -74,3 +74,8 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 
 ## Copy–Run–Feedback research
 [Protocol and operator mapping](COPY_RUN_FEEDBACK.md) — ALG-0063–0072. Research workflow seeds, not independently validated.
+
+## Universal numeric language translation
+- [ALG-0073](algorithms/ALG-0073.json): universal decoder generator.
+- [ALG-0074](algorithms/ALG-0074.json): numeric language translation into Russian.
+- [Research and specification](NUMERIC_LANGUAGE_TRANSLATION.md). Both are unvalidated seeds; no universal decoding guarantee.
