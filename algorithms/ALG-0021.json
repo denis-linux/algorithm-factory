@@ -1,0 +1,21 @@
+{
+  "id": "ALG-0021",
+  "name": "counterfactual_ablation",
+  "goal": "Measure contribution of a component",
+  "preconditions": [
+    "baseline and removable component"
+  ],
+  "steps": [
+    "Freeze benchmark",
+    "Remove or replace component",
+    "Compare matched runs",
+    "Record interactions and uncertainty"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
