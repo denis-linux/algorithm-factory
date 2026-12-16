@@ -26,3 +26,5 @@ For incomplete delegated tasks, use ALG-0038 and GOAL_PERSISTENCE_AND_EXECUTION_
 ## Goal-directed fundamental improvement / Целевое фундаментальное улучшение (16.12.2026)
 
 For a user task, use ALG-0039 to generate a short executable plan before action and diagnose causal failures. Use ALG-0043 to unwrap the system backward to operations and goal, ALG-0044 to route the transformation intention to explicit metrics and operators, ALG-0045 to compose the full cycle. ALG-0040 and ALG-0041 discover and transfer mechanisms only in authorized environments. ALG-0042 orchestrates bounded recursive improvement. Retrieve their canonical records via index.json; reuse existing skills, preserve invariants and independently test; unvalidated seeds are not verified skills.
+
+For practical shortcuts and lawful value/cost optimization, use ALG-0046 and UNIVERSAL_LIFEHACK_DISCOVERY.md; measure baseline, retrieve cross-domain mechanisms and independently test net benefits and risks.
