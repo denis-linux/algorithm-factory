@@ -23,7 +23,8 @@
     "When explanation stalls, identify the first transition that the reader cannot predict (actor, input, action, output, condition). Test competing explanations: presentation defect, missing source, or missing architectural contract. Change the unit of analysis from block to action/responsibility, map back to exact contracts and test on an unseen input; do not infer a system defect solely from misunderstanding.",
     "For idea-evolution histories, annotate transitions between substantive episodes with preserved invariant, changed abstraction level/object/goal/knowledge state, observed trigger, operator and output; distinguish chronology from causality. Compare transition-edge extraction with endpoint-only and unordered-idea baselines, including shuffled traces and nonproductive transitions. Promote a meta-operator only after independent transfer tests; preserve alternative explanations.",
     "For recursive audits freeze the source revision and cutoff before extraction; separate original events, derivative interpretations and newly observed execution evidence. Compare candidate mechanisms against prior canonical records; record only semantic deltas or genuinely independent evidence, then checkpoint. Treat an unchanged re-audit as a verified no-change, not additional independent evidence.",
-    "For repeated audits distinguish source/evidence delta from task-contract delta (including privacy or acceptance constraints). An unchanged source under changed contract warrants a scoped re-evaluation, not additional evidence or automatic new mechanisms. Test whether locally acceptable components fail a joint invariant; inspect interactions across information, publication, and verification layers."
+    "For repeated audits distinguish source/evidence delta from task-contract delta (including privacy or acceptance constraints). An unchanged source under changed contract warrants a scoped re-evaluation, not additional evidence or automatic new mechanisms. Test whether locally acceptable components fail a joint invariant; inspect interactions across information, publication, and verification layers.",
+    "After generating competing candidates, distinguish evidence compatible with multiple candidates from evidence that discriminates between them. Before targeted retrieval, freeze candidate-specific expected observations and identify high-impact disagreement units; prioritize inspecting primary evidence that could change the ranking, including hard-to-explain passages. Treat identical predictions as non-discriminating, preserve ambiguity when evidence cannot separate candidates, and complete the full-coverage and answer-type gates before delivery. Compare against coverage-first retrieval under equal budget; do not treat a greater number of supporting examples as proof of unique centrality."
   ],
   "uses": [
     "ALG-0001",
@@ -43,9 +44,10 @@
     "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md",
     "https://github.com/denis-linux/research/blob/main/studies/methodology-composition-and-attention/README.md",
     "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/hidden-mechanisms.md",
-    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/composition-fixtures.json"
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/composition-fixtures.json",
+    "https://github.com/denis-linux/research/blob/main/studies/contrastive-analysis-and-expert-feedback/README.md"
   ],
-  "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim 2026-12-17: deep structural qualitative audit; unvalidated candidate refinement.; 2026-12-17 candidate refinement from deep retrospective, independent efficacy untested.; anonymized synthetic composition fixtures, logical counterexamples observed; end-to-end efficacy unvalidated.",
+  "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim 2026-12-17: deep structural qualitative audit; unvalidated candidate refinement.; 2026-12-17 candidate refinement from deep retrospective, independent efficacy untested.; anonymized synthetic composition fixtures, logical counterexamples observed; end-to-end efficacy unvalidated.; contrastive evidence prioritization from anonymized qualitative retrospective, no independent efficacy claim.",
   "specification": "DEEP_STRUCTURAL_ANALYSIS.md",
   "test_plan": [
     "Replay synthetic histories with identical final symptoms but different missing transitions; compare localization against final-state-only analysis, include legitimate repeated verification as a negative control.",
@@ -53,6 +55,7 @@
     "Compare full and deliberately incomplete graphs across representations, measure true missing-contract detection and false positives.",
     "Held-out idea histories with known transition operators and shuffled-order controls: measure operator precision/recall, additional testable insights, false causal links and total cost against endpoint-only and unordered baselines.",
     "Audit an unchanged trace twice and then append a new independent event; require no duplicate mechanisms, correct evidence counts and preservation of the original chronology.",
-    "Four-case fixture crossing unchanged/changed evidence with unchanged/changed requirements; retain independent-evidence counts and re-evaluate applicable constraints. Include counterexamples where local pass does not imply joint pass."
+    "Four-case fixture crossing unchanged/changed evidence with unchanged/changed requirements; retain independent-evidence counts and re-evaluate applicable constraints. Include counterexamples where local pass does not imply joint pass.",
+    "Held-out source-based and diagnostic tasks: freeze alternative-specific predictions; compare coverage-first and disagreement-first evidence retrieval at equal budget, require final substantial-unit coverage, include identical-prediction and missing-evidence controls, measure correctness, discrimination and avoidable correction turns."
   ]
 }
