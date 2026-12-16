@@ -22,7 +22,8 @@
     "Annotate transition triples (state before, action, state after), changes of goal, resource and evidence class; distinguish known-at-time from hindsight. Examine marginal resource effects, residual feasible actions, negative-result repurposing, representation drift and the human feedback boundary. Search across operation/component/system/workflow/meta levels; test composite candidates against constituent and simple baselines.",
     "When explanation stalls, identify the first transition that the reader cannot predict (actor, input, action, output, condition). Test competing explanations: presentation defect, missing source, or missing architectural contract. Change the unit of analysis from block to action/responsibility, map back to exact contracts and test on an unseen input; do not infer a system defect solely from misunderstanding.",
     "For idea-evolution histories, annotate transitions between substantive episodes with preserved invariant, changed abstraction level/object/goal/knowledge state, observed trigger, operator and output; distinguish chronology from causality. Compare transition-edge extraction with endpoint-only and unordered-idea baselines, including shuffled traces and nonproductive transitions. Promote a meta-operator only after independent transfer tests; preserve alternative explanations.",
-    "For recursive audits freeze the source revision and cutoff before extraction; separate original events, derivative interpretations and newly observed execution evidence. Compare candidate mechanisms against prior canonical records; record only semantic deltas or genuinely independent evidence, then checkpoint. Treat an unchanged re-audit as a verified no-change, not additional independent evidence."
+    "For recursive audits freeze the source revision and cutoff before extraction; separate original events, derivative interpretations and newly observed execution evidence. Compare candidate mechanisms against prior canonical records; record only semantic deltas or genuinely independent evidence, then checkpoint. Treat an unchanged re-audit as a verified no-change, not additional independent evidence.",
+    "For repeated audits distinguish source/evidence delta from task-contract delta (including privacy or acceptance constraints). An unchanged source under changed contract warrants a scoped re-evaluation, not additional evidence or automatic new mechanisms. Test whether locally acceptable components fail a joint invariant; inspect interactions across information, publication, and verification layers."
   ],
   "uses": [
     "ALG-0001",
@@ -41,15 +42,17 @@
     "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/deep-mechanisms.json",
     "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md",
     "https://github.com/denis-linux/research/blob/main/studies/methodology-composition-and-attention/README.md",
-    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/hidden-mechanisms.md"
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/hidden-mechanisms.md",
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/composition-fixtures.json"
   ],
-  "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim 2026-12-17: deep structural qualitative audit; unvalidated candidate refinement.; 2026-12-17 candidate refinement from deep retrospective, independent efficacy untested.",
+  "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim 2026-12-17: deep structural qualitative audit; unvalidated candidate refinement.; 2026-12-17 candidate refinement from deep retrospective, independent efficacy untested.; anonymized synthetic composition fixtures, logical counterexamples observed; end-to-end efficacy unvalidated.",
   "specification": "DEEP_STRUCTURAL_ANALYSIS.md",
   "test_plan": [
     "Replay synthetic histories with identical final symptoms but different missing transitions; compare localization against final-state-only analysis, include legitimate repeated verification as a negative control.",
     "Compare final-only versus full-trace extraction on independent annotated histories; reject invented causal links, duplicate mechanisms and unvalidated transfer.",
     "Compare full and deliberately incomplete graphs across representations, measure true missing-contract detection and false positives.",
     "Held-out idea histories with known transition operators and shuffled-order controls: measure operator precision/recall, additional testable insights, false causal links and total cost against endpoint-only and unordered baselines.",
-    "Audit an unchanged trace twice and then append a new independent event; require no duplicate mechanisms, correct evidence counts and preservation of the original chronology."
+    "Audit an unchanged trace twice and then append a new independent event; require no duplicate mechanisms, correct evidence counts and preservation of the original chronology.",
+    "Four-case fixture crossing unchanged/changed evidence with unchanged/changed requirements; retain independent-evidence counts and re-evaluate applicable constraints. Include counterexamples where local pass does not imply joint pass."
   ]
 }
