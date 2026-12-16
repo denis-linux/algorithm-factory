@@ -1,0 +1,18 @@
+{
+  "id": "ALG-0007",
+  "name": "deduplicate",
+  "goal": "deduplicate",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Normalize goal and mechanism",
+    "compare existing records",
+    "reject equivalents"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
