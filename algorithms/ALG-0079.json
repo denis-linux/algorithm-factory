@@ -1,0 +1,37 @@
+{
+  "id": "ALG-0079",
+  "name": "reuse_first_optimization",
+  "goal": "Optimize existing systems by finding, configuring and composing ready-made solutions for actual hardware and requirements before implementing missing pieces",
+  "preconditions": [
+    "defined outcome, immutable quality requirements and target hardware/workload",
+    "authorized sources and bounded search/execution budget",
+    "baseline and independent evaluation"
+  ],
+  "steps": [
+    "Search existing complete solutions, built-in settings, optimization tools, libraries and research before new implementation",
+    "Measure working baseline and causal bottleneck on target hardware; refine search by mechanism and constraints",
+    "Rank ready-made candidates by functional compatibility, licensing, safety, maturity, integration and lifecycle cost",
+    "Prefer configure, reuse, replace or compose ready-made components; recursively search integration subproblems; implement only justified gaps",
+    "Predict parameter→mechanism→state→metric effect, test controlled interventions and compare matched-quality end-to-end costs including helper overhead",
+    "Accept only verified gains, preserve rollback and provenance; repeat within budget or stop with best validated baseline"
+  ],
+  "uses": [
+    "ALG-0011",
+    "ALG-0063",
+    "ALG-0002",
+    "ALG-0006",
+    "ALG-0033",
+    "ALG-0036",
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "CBA v0.2/RDI operational composition; user hypothesis 2026-12-17; no empirical or novelty claim",
+  "specification": "REUSE_FIRST_OPTIMIZATION.md",
+  "test_plan": [
+    "Compare build from scratch, configure existing, compose existing, and hybrid minimal implementation at matched quality and budget on held-out workloads",
+    "Measure search, integration, maintenance, latency, RAM, energy, correctness and regression; include cases where ready-made components are incompatible or costlier",
+    "Test LLM block selection vs ordinary decode including retrieval, misses, candidate generation and verification cost"
+  ]
+}
