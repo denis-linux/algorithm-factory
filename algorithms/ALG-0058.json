@@ -1,0 +1,24 @@
+{
+  "id": "ALG-0058",
+  "name": "semantic_grounding",
+  "goal": "Connect candidate units to independently observable referents",
+  "preconditions": [
+    "authorized observations",
+    "bounded resources",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Collect independent paired contexts and interventions",
+    "Fit competing mappings",
+    "Test predictions on new contexts",
+    "Return equivalence classes or UNKNOWN without anchors"
+  ],
+  "uses": [
+    "ALG-0051",
+    "ALG-0033",
+    "ALG-0052"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+}
