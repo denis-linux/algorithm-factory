@@ -64,3 +64,7 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Universal Pattern Discovery](UNIVERSAL_PATTERN_DISCOVERY.md) — ALG-0053.
 
 - [ALG-0054 — Out-of-core experience learning](algorithms/ALG-0054.json)
+
+## Primary entrypoints
+- [CREATE-ALGORITHM.md](CREATE-ALGORITHM.md) — universal creator.
+- [IMPROVE-ALGORITHM.md](IMPROVE-ALGORITHM.md) — recursive improver and geometric accumulation model.
