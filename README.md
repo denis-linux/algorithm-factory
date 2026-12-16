@@ -79,3 +79,6 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [ALG-0073](algorithms/ALG-0073.json): universal decoder generator.
 - [ALG-0074](algorithms/ALG-0074.json): numeric language translation into Russian.
 - [Research and specification](NUMERIC_LANGUAGE_TRANSLATION.md). Both are unvalidated seeds; no universal decoding guarantee.
+
+## Experience Replay Learning (ERL/1)
+- [Causal experience replay specification](EXPERIENCE_REPLAY_LEARNING.md) — reconstruct engineering trajectories, predict parameter interventions, measure mechanisms and independently test transfer. Canonical [ALG-0078](algorithms/ALG-0078.json); unvalidated seed. [PRL v2.0 methodology](https://github.com/denis-linux/methodology/blob/main/path-reconstruction-learning.md).
