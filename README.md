@@ -30,3 +30,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Differential Algorithm Extraction](DIFFERENTIAL_ALGORITHM_EXTRACTION.md) — ALG-0034, learn from before/after transformations.
 
 - [Cross-disciplinary Algorithm Mining](CROSS_DISCIPLINARY_ALGORITHM_MINING.md) — ALG-0036.
+
+- [Impossibility-to-Possibility](IMPOSSIBILITY_TO_POSSIBILITY.md) — ALG-0037.
