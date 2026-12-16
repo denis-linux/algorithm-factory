@@ -10,16 +10,23 @@
     "Collect validated input pairs",
     "Generate one non-destructive command",
     "Batch model calls",
-    "Emit structured output and useful errors"
+    "Emit structured output and useful errors",
+    "For an extensible class of recurring operations, replace a hard-coded task list with trusted registration/discovery under a stable module contract. Enumerate and validate all eligible modules before execution; resolve explicit dependencies and versions (numeric order only for a linear chain), exclude self/symlinks/untrusted files, stop on conflict or error, record per-module postconditions, support idempotent rerun and checkpoint. Pin trusted source revisions for deployment; do not execute arbitrary neighboring scripts. Test insertion of a future module without modifying the dispatcher, order 1/2/10, syntax failure and partial completion."
   ],
   "uses": [
     "ALG-0008",
-    "ALG-0010"
+    "ALG-0010",
+    "ALG-0070",
+    "ALG-0077"
   ],
   "status": "seed_unvalidated",
   "evidence": [
     "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
-    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md",
+    {
+      "source": "https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/README.md",
+      "scope": "Qualitative dialogue reconstruction; proposed refinement, independent efficacy untested."
+    }
   ],
   "specification": "COPY_RUN_FEEDBACK.md"
 }
