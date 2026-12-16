@@ -1,0 +1,42 @@
+{
+  "id": "ALG-0000",
+  "name": "create_algorithm",
+  "goal": "create algorithm",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Find gap",
+    "retrieve relevant algorithms",
+    "select operators",
+    "compose candidate",
+    "deduplicate",
+    "independently test",
+    "save lineage and evidence",
+    "update index",
+    "repeat until budget or external stop"
+  ],
+  "uses": [
+    "ALG-0001",
+    "ALG-0002",
+    "ALG-0003",
+    "ALG-0004",
+    "ALG-0005",
+    "ALG-0006",
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0010",
+    "ALG-0011",
+    "ALG-0012",
+    "ALG-0013",
+    "ALG-0014",
+    "ALG-0015",
+    "ALG-0016",
+    "ALG-0017"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
