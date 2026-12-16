@@ -11,7 +11,8 @@
     "Test against reference procedure",
     "Register tool with version and rollback",
     "For reusable agent skills, store a versioned recipe separately from the executable and index both independently. Prefer the recipe for composed tasks; if either representation is missing or stale, recover only the missing part from trusted metadata or a bounded teacher. Test and publish consistent versions atomically, then re-enter the ordinary execution path. Cache procedures, not volatile observations; recheck prerequisites and collect fresh inputs on every invocation.",
-    "Before acquiring an externally demonstrated skill, compare repeated authorized delegation against acquisition, independent validation, execution and maintenance over an explicit horizon. Under equal quality and transferable permissions, use N(d-s)>K+M as a conditional break-even test (N expected repetitions, d delegated cost, s own execution cost, K acquisition and validation, M maintenance). Use uncertainty ranges, retain a fallback and decline acquisition if permissions or safety constraints are incompatible. Test on independent workloads; no measured benefit implied."
+    "Before acquiring an externally demonstrated skill, compare repeated authorized delegation against acquisition, independent validation, execution and maintenance over an explicit horizon. Under equal quality and transferable permissions, use N(d-s)>K+M as a conditional break-even test (N expected repetitions, d delegated cost, s own execution cost, K acquisition and validation, M maintenance). Use uncertainty ranges, retain a fallback and decline acquisition if permissions or safety constraints are incompatible. Test on independent workloads; no measured benefit implied.",
+    "Treat inverse recipe reconstruction as potentially ambiguous: filter independent trusted candidates by contract, version, permissions and postconditions; if evidence cannot discriminate, abstain or request only the missing constraint. Test shared failure domains. Before normal-path replay classify side effects; use stable operation identity and reconcile uncertain outcomes before retry. A confirmed effect returns its receipt rather than executing again. Measure total creation, validation and maintenance cost against reuse at matched correctness."
   ],
   "uses": [
     "ALG-0000",
@@ -23,6 +24,7 @@
   ],
   "provenance": "OIE design extension; no novelty or performance claim",
   "test_plan": [
-    "Fault injection: missing recipe, missing executable, incompatible version, unavailable teacher, unsafe candidate and changed live input; healthy repeat must need zero teacher calls. Compare with tool-first and direct reasoning at matched correctness."
+    "Fault injection: missing recipe, missing executable, incompatible version, unavailable teacher, unsafe candidate and changed live input; healthy repeat must need zero teacher calls. Compare with tool-first and direct reasoning at matched correctness.",
+    "Independent fault injection: ambiguous approved candidates, common-mode corruption, lost acknowledgement after a real side effect, confirmed and not-applied effects; compare against naive existence-only recovery and blind retry. Synthetic decision-table checks are illustrative, not independent validation."
   ]
 }
