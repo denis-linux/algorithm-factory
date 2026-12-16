@@ -9,8 +9,8 @@
   ],
   "steps": [
     "Search video lectures books dissertations papers interviews patents and code with logged queries",
-    "Extract explicit procedures and reconstruct documented paths separately from hypotheses For historical continuation, link the documented constraint and its evidence span to the last supported result, later work, present capability and proposed discriminating experiment; distinguish unresolved from not found and separate generation speed from validation cost.",
-    "Normalize contracts and deduplicate mechanisms",
+    "Extract explicit procedures and reconstruct documented paths separately from hypotheses For historical continuation, link the documented constraint and its evidence span to the last supported result, later work, present capability and proposed discriminating experiment; distinguish unresolved from not found and separate generation speed from validation cost. For each contribution retain separate typed fields for object, method, data, conditions, result and supporting evidence; preserve claim-level source locators and evidence status through normalization and aggregation. A change of representation or successful publication must not upgrade evidential status.",
+    "Normalize contracts and deduplicate mechanisms Compare novelty at the level of each field and their combination; distinguish method novelty from application and result novelty. Treat unoccupied combinations as candidates only, filter for substantive value and search mechanism-equivalent prior art.",
     "Measure source coverage and stop at budget or saturation Preserve an explicit source-level evidence status and do not infer exhaustive coverage or scientific novelty from a bibliography.",
     "Send catalog to independent evaluation"
   ],
@@ -22,13 +22,15 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [],
-  "provenance": "User concept; specialization and composition of existing discovery methods; no novelty claim; 2026-12-17 candidate refinement from research workflow retrospective; independent validation pending",
+  "provenance": "User concept; specialization and composition of existing discovery methods; no novelty claim; 2026-12-17 candidate refinement from research workflow retrospective; independent validation pending; candidate typed contribution and evidence-preservation refinement, no measured gain",
   "specification": "https://github.com/denis-linux/methodology/blob/main/novelty-method-corpus-mining.md",
   "test_plan": [
-    "On a frozen paper corpus containing already-solved, documented resource-limited and unknown-cause cases, compare against ordinary gap search; independently label constraint accuracy, later-work detection, feasibility and total validation cost."
+    "On a frozen paper corpus containing already-solved, documented resource-limited and unknown-cause cases, compare against ordinary gap search; independently label constraint accuracy, later-work detection, feasibility and total validation cost.",
+    "On independently annotated corpora with known methods applied to new objects, compare typed contribution extraction with untyped summaries; inject unsupported claims and verify that aggregation preserves evidence labels, and measure false novelty and type errors."
   ],
   "sources": [
     "https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md",
-    "https://github.com/denis-linux/research/blob/main/studies/universe-research-evidence-and-workflow/record.json"
+    "https://github.com/denis-linux/research/blob/main/studies/universe-research-evidence-and-workflow/record.json",
+    "https://github.com/denis-linux/research/blob/main/studies/scientific-method-mining/hidden-mechanisms.md"
   ]
 }
