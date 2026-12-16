@@ -1,0 +1,21 @@
+{
+  "id": "ALG-0022",
+  "name": "counterexample_generation",
+  "goal": "Expose boundaries of a mechanism",
+  "preconditions": [
+    "algorithm contract"
+  ],
+  "steps": [
+    "Extract assumptions",
+    "Generate boundary and adversarial cases",
+    "Execute against oracle",
+    "Record minimal failures"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0009"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
