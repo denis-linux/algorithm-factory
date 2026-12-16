@@ -15,7 +15,8 @@
     "Compare offspring against each parent, simple composition and strongest available baseline on independent tests; use ablation to isolate contribution.",
     "Search prior art by mechanism and function; distinguish new combination from demonstrated scientific contribution.",
     "Archive useful verified offspring for subsequent crossover; retain failed attempts separately and untested candidates as seeds.",
-    "Repeat within budget, checkpoint after each attempt; diversify donors at plateau and stop on budget, error or external request."
+    "Repeat within budget, checkpoint after each attempt; diversify donors at plateau and stop on budget, error or external request.",
+    "For a bounded crossover candidate, combine counterfactual removal with a real-world functional analogy: remove a component in the model, identify the violated postcondition, retrieve a donor mechanism that fulfills it, map interfaces and constraints back, compare with simple replacement and ablate donor contribution. Do not equate metaphor with physical feasibility."
   ],
   "uses": [
     "ALG-0001",
@@ -31,8 +32,10 @@
     "ALG-0036"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "provenance": "User dialogue 2026-12-17; specialization of ALG-0035 and ALG-0002, not a claim of a new crossover principle.",
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md"
+  ],
+  "provenance": "User dialogue 2026-12-17; specialization of ALG-0035 and ALG-0002, not a claim of a new crossover principle. 2026-12-17: deep structural qualitative audit; unvalidated candidate refinement.",
   "sources": [
     "https://doi.org/10.1016/j.cognition.2015.08.008",
     "https://arxiv.org/abs/1504.04909",
@@ -41,7 +44,8 @@
   "test_plan": [
     "Reject biologically or technically incompatible donor interfaces; analogies alone do not establish feasibility.",
     "Compare hybrid retrieval plus early stopping against retrieval-only, early-stopping-only and ordinary composition at equal quality and budget.",
-    "Reject renamed duplicates and candidates that only improve training metrics; require independent holdout and provenance."
+    "Reject renamed duplicates and candidates that only improve training metrics; require independent holdout and provenance.",
+    "Compare removal-only, analogy-only and composed operator on held-out graphs with seeded missing responsibilities."
   ],
   "complexity": "For n distinct donors, exhaustive unordered pairs n(n-1)/2 before interface variants and evaluation; bounded sampling for large pools.",
   "lineage": [
