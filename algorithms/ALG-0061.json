@@ -1,0 +1,26 @@
+{
+  "id": "ALG-0061",
+  "name": "cross_domain_experience_improvement",
+  "goal": "Improve existing algorithms using validated mechanisms from arbitrary experience",
+  "preconditions": [
+    "authorized observations",
+    "bounded resources",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Select target bottleneck and baseline",
+    "Map source invariant to target interfaces and constraints",
+    "Generate bounded candidate modifications",
+    "Test equal-budget held-out performance and regressions",
+    "Accept version or rollback and record negative results"
+  ],
+  "uses": [
+    "ALG-0003",
+    "ALG-0010",
+    "ALG-0030",
+    "ALG-0042"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+}
