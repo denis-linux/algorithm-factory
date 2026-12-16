@@ -16,7 +16,8 @@
     "прими только допустимый выигрыш",
     "собери систему обратно",
     "запиши опыт, выбери следующую цель и повтори в рамках бюджета",
-    "Separate function contract, implementation and deployment host. Compare intra-task DAG parallelism, inter-request pipeline and monolithic replication at matched resources and quality; use bounded queues, critical path and end-to-end metrics. When local improvement plateaus, test adjacent abstraction levels before adding complexity."
+    "Separate function contract, implementation and deployment host. Compare intra-task DAG parallelism, inter-request pipeline and monolithic replication at matched resources and quality; use bounded queues, critical path and end-to-end metrics. When local improvement plateaus, test adjacent abstraction levels before adding complexity.",
+    "When a transformation changes both system capability and access to that capability, define separate technical and user-path acceptance criteria. Account for removed, transferred and newly introduced work including maintenance, recovery and mandatory approvals. Compare a 2×2 factorial design (baseline/improved implementation × baseline/improved interface) at matched conditions; measure interactions and full lifecycle cost rather than attributing all gains to one layer. Preserve safety, accessibility and informed control; no gain is established without independent tests."
   ],
   "uses": [
     "ALG-0043",
