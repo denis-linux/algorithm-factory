@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0006",
+  "name": "selection",
+  "goal": "selection",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Extract task features",
+    "filter by preconditions",
+    "rank by evidence",
+    "test"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
