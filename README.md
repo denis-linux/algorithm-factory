@@ -60,3 +60,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Object Information Decoding (OID/1)](OBJECT_INFORMATION_DECODING.md): active observation, competing hypotheses, validated feature-state mapping. [ALG-0051](algorithms/ALG-0051.json). Unvalidated.
 
 - [Unknown Language and Signal Discovery (ULSD/1)](UNKNOWN_LANGUAGE_DISCOVERY.md): statistical learning, grounding, active observation and verification. [ALG-0052](algorithms/ALG-0052.json). Unvalidated.
+
+- [Universal Pattern Discovery](UNIVERSAL_PATTERN_DISCOVERY.md) — ALG-0053.
