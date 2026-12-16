@@ -1,0 +1,24 @@
+{
+  "id": "ALG-0059",
+  "name": "universal_decipherment",
+  "goal": "Compare candidate interpretations of unknown signals",
+  "preconditions": [
+    "authorized observations",
+    "bounded resources",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Classify noise physical process encoding and communication hypotheses",
+    "Retrieve known encodings and physical models",
+    "Infer candidate grammar and grounded mappings",
+    "Compare held-out predictions and null controls",
+    "Report ambiguity and evidence without claiming sender"
+  ],
+  "uses": [
+    "ALG-0052",
+    "ALG-0053"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+}
