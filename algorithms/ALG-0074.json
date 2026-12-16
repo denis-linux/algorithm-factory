@@ -1,0 +1,32 @@
+{
+  "id": "ALG-0074",
+  "name": "numeric_language_translation",
+  "goal": "Infer candidate generating mechanisms and translate grounded numeric observations into Russian",
+  "preconditions": [
+    "numeric observations with preserved representation",
+    "authorized data",
+    "bounded search",
+    "context or explicit ambiguity"
+  ],
+  "steps": [
+    "Preserve raw digits, separators, leading zeros and metadata",
+    "Test known encodings, integer sequences, time series, physical models, protocols and noise as competing hypotheses",
+    "Retrieve OEIS/LODA, symbolic regression, known encoding and domain references",
+    "Fit candidate mechanisms on training data; test predictions on withheld data",
+    "Ground units and meanings using independent observations or known encoding standards",
+    "Translate structured claims to Russian with assumptions, evidence and alternatives",
+    "If competing meanings remain, request or acquire discriminating observation; otherwise UNKNOWN",
+    "Archive and feed failure to ALG-0073"
+  ],
+  "uses": [
+    "ALG-0073",
+    "ALG-0053",
+    "ALG-0058",
+    "ALG-0059",
+    "ALG-0060"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "AI Feynman DOI 10.1126/sciadv.aay2631; LODA https://loda-lang.org/; Deep Symbolic Regression for Recurrent Sequences ICML 2022; Shannon perfect secrecy",
+  "specification": "NUMERIC_LANGUAGE_TRANSLATION.md"
+}
