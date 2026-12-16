@@ -10,6 +10,7 @@
   "steps": [
     "Align states and measure quality",
     "Extract structural and semantic differences",
+    "When an ordered trace exists, align each goal, pre-state, action, observed post-state, correction and next decision; compare local repair with generator-level repair and reconstruct missing transitions only as competing hypotheses. Extract a minimal acceptance predicate from corrections, retain counterexamples and compare trace-based extraction against endpoint-only extraction on held-out known-mechanism and noise cases.",
     "Generate competing transformation hypotheses",
     "Reverse plan and replay candidates",
     "Ablate and validate causal contributions",
@@ -29,7 +30,9 @@
     "ALG-0033"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/hidden-mechanisms.md"
+  ],
   "specification": "DIFFERENTIAL_ALGORITHM_EXTRACTION.md",
   "provenance": "User before/after concept; no novelty claim"
 }
