@@ -1,0 +1,18 @@
+{
+  "id": "ALG-0011",
+  "name": "retrieve",
+  "goal": "retrieve",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Define function",
+    "search library and authorized sources",
+    "verify provenance"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
