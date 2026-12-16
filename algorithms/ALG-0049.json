@@ -1,0 +1,30 @@
+{
+  "id": "ALG-0049",
+  "name": "novelty_method_plateau_transfer",
+  "goal": "Improve novelty-search algorithms using arbitrary external sources after diagnosed plateau",
+  "preconditions": [
+    "authorized sources",
+    "independent evaluation criteria",
+    "bounded budget"
+  ],
+  "steps": [
+    "Freeze baseline tasks metrics and budget",
+    "Improve existing algorithms and diagnose local plateau",
+    "Extract transferable structures from a different authorized source",
+    "Compare extracted mechanisms against all compatible indexed target methods",
+    "Test concrete transfers and archive positive and negative outcomes",
+    "Switch source or stop at budget"
+  ],
+  "uses": [
+    "ALG-0003",
+    "ALG-0008",
+    "ALG-0017",
+    "ALG-0028",
+    "ALG-0032",
+    "ALG-0036"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User concept; specialization and composition of existing discovery methods; no novelty claim",
+  "specification": "https://github.com/denis-linux/methodology/blob/main/novelty-method-plateau-transfer.md"
+}
