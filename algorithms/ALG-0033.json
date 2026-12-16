@@ -1,0 +1,21 @@
+{
+  "id": "ALG-0033",
+  "name": "causal_inference",
+  "goal": "Identify testable causal mechanisms",
+  "preconditions": [
+    "observations and candidate variables"
+  ],
+  "steps": [
+    "Map competing causal hypotheses",
+    "Identify confounders",
+    "Design intervention or quasi-experiment",
+    "Compare predictions with observations"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0009"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension"
+}
