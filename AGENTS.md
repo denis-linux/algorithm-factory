@@ -38,3 +38,6 @@ For impossibility claims and unsolved tasks use ALG-0037 / IMPOSSIBILITY_TO_POSS
 For pattern discovery use ALG-0053 / UNIVERSAL_PATTERN_DISCOVERY.md; test against null models and untouched data, distinguish association from causation.
 
 For large corpus ingestion and skill learning use ALG-0054; preserve originals, coverage and bounded context, independently test skill transfer.
+
+## Primary entrypoints
+Read CREATE-ALGORITHM.md and IMPROVE-ALGORITHM.md before any creation/improvement session. Use full index as searchable pool, preserve JSON canonical records and independent evaluator. Resume from checkpoint within authorized budget.
