@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0014",
+  "name": "binary_search",
+  "goal": "binary search",
+  "preconditions": [
+    "ordered domain",
+    "monotone predicate"
+  ],
+  "steps": [
+    "Check ordered domain and monotone predicate",
+    "test midpoint",
+    "narrow bounds",
+    "repeat"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
