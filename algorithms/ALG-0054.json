@@ -16,6 +16,7 @@
     "Use bounded recursive read search map reduce",
     "Verify coverage conflicts and held-out skill transfer",
     "Checkpoint and improve under frozen evaluation",
+    "Distinguish source-level coverage from claim-level evidence: record original message, compressed summary, repository receipt, raw execution log, reconstructed fixture or inference; preserve missing spans. Separate publication, execution and transfer gates; recompute available fixtures without claiming historical execution. Use versioned claim IDs and reconcile the destination manifest against the latest branch before promotion.",
     "Separate immutable function/goal and pinned evidence from replaceable experience; propose KEEP/EVICT/LOAD, validate authorized IDs, versions, actual formatted token budget and pins before rebuilding context. Eviction removes from prompt, not archive. Compare direct retrieval with a context manager on held-out tasks; preserve unknown and conflicts."
   ],
   "uses": [
@@ -29,5 +30,8 @@
     "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md"
   ],
   "specification": "https://github.com/denis-linux/AGI/blob/main/OUT_OF_CORE_EXPERIENCE_LEARNING.md",
-  "provenance": " 2026-12-17: qualitative FNA dialogue audit; candidate refinement, no independent efficacy measurement."
+  "provenance": " 2026-12-17: qualitative FNA dialogue audit; candidate refinement, no independent efficacy measurement.; 2026-12-17 candidate refinement from https://github.com/denis-linux/research/blob/main/studies/agi-methodology-evolution-2026-12-17/README.md; independent evaluation pending.",
+  "test_plan": [
+    "Replay a truncated conversation with a reported benchmark but no raw log, a reconstructed fixture, a missing index entry and concurrent repository edits. Require explicit partial coverage, no promotion of report-only results, no duplicate record and verified destination readback."
+  ]
 }
