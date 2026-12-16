@@ -265,6 +265,11 @@
       "id": "ALG-0052",
       "name": "unknown_language_signal_discovery",
       "path": "algorithms/ALG-0052.json"
+    },
+    {
+      "id": "ALG-0053",
+      "name": "universal_pattern_discovery",
+      "path": "algorithms/ALG-0053.json"
     }
   ]
 }
