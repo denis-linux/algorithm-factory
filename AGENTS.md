@@ -10,3 +10,5 @@ Read index.json and algorithms/ALG-0000.json. Use the entire index as searchable
 Read both before creating or improving algorithms. JSON remains canonical for algorithm records; these files specify the orchestration protocol. External bounded controller required.
 
 - [ALGORITHM_ASSIMILATOR.md](ALGORITHM_ASSIMILATOR.md): read, normalize, rehearse, link, independently test and load algorithm skills. Use before creation or improvement; retain source records and load relevant skills on demand.
+
+- [INFINITE_RESPONSE_GENERATION.md](INFINITE_RESPONSE_GENERATION.md): IRG/1 — experience retrieval, response alternatives, intention-driven revision, bounded iteration and actual feedback. [ALG-0019](algorithms/ALG-0019.json). Unvalidated specification.
