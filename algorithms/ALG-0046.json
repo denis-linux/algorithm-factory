@@ -1,0 +1,44 @@
+{
+  "id": "ALG-0046",
+  "name": "universal_lifehack_discovery",
+  "goal": "Discover and validate lawful cross-domain shortcuts that increase practical value or reduce total cost",
+  "preconditions": [
+    "defined goal and measurable baseline",
+    "authorized sources and actions",
+    "budget and independent criteria"
+  ],
+  "steps": [
+    "Define desired result and constraints",
+    "Measure current process and costs",
+    "Diagnose bottlenecks",
+    "Retrieve mechanisms across domains",
+    "Map and compose compatible candidates",
+    "Filter for legality safety and consent",
+    "Rank by net benefit cost and risk",
+    "Test against baseline and retain verified improvements",
+    "Change strategy at plateau and checkpoint"
+  ],
+  "uses": [
+    "ALG-0001",
+    "ALG-0002",
+    "ALG-0003",
+    "ALG-0004",
+    "ALG-0005",
+    "ALG-0006",
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0010",
+    "ALG-0011",
+    "ALG-0015",
+    "ALG-0017",
+    "ALG-0024",
+    "ALG-0026",
+    "ALG-0028",
+    "ALG-0036"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User concept; specialization of cross-disciplinary mining and algorithm improvement; no performance claim",
+  "specification": "UNIVERSAL_LIFEHACK_DISCOVERY.md"
+}
