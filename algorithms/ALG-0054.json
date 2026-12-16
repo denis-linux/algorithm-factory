@@ -15,7 +15,8 @@
     "Index and link evidence across chunks",
     "Use bounded recursive read search map reduce",
     "Verify coverage conflicts and held-out skill transfer",
-    "Checkpoint and improve under frozen evaluation"
+    "Checkpoint and improve under frozen evaluation",
+    "Separate immutable function/goal and pinned evidence from replaceable experience; propose KEEP/EVICT/LOAD, validate authorized IDs, versions, actual formatted token budget and pins before rebuilding context. Eviction removes from prompt, not archive. Compare direct retrieval with a context manager on held-out tasks; preserve unknown and conflicts."
   ],
   "uses": [
     "ALG-0008",
@@ -24,6 +25,9 @@
     "ALG-0053"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "specification": "https://github.com/denis-linux/AGI/blob/main/OUT_OF_CORE_EXPERIENCE_LEARNING.md"
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md"
+  ],
+  "specification": "https://github.com/denis-linux/AGI/blob/main/OUT_OF_CORE_EXPERIENCE_LEARNING.md",
+  "provenance": " 2026-12-17: qualitative FNA dialogue audit; candidate refinement, no independent efficacy measurement."
 }
