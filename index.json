@@ -170,6 +170,11 @@
       "id": "ALG-0033",
       "name": "causal_inference",
       "path": "algorithms/ALG-0033.json"
+    },
+    {
+      "id": "ALG-0034",
+      "name": "differential_algorithm_extraction",
+      "path": "algorithms/ALG-0034.json"
     }
   ]
 }
