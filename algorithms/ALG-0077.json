@@ -12,16 +12,16 @@
     "Retrieve established user preferences, prior decisions, approved destinations and task state; do not ask for known information. Distinguish standing authorization from mere preference and current explicit constraints.",
     "Discover available built-in tools, connectors, APIs, execution environments and permissions. Match contracts to task; try relevant authorized alternatives on failure, not every unrelated tool.",
     "Search for ready results and existing implementations before development; inventory existing resources.",
-    "Select the shortest authorized end-to-end route by human effort, reliability and total cost; prefer direct connector actions over generating scripts, and scripts over repeated manual commands. Reuse prior artifacts and avoid duplicate side effects.",
+    "Select the shortest authorized end-to-end route by human effort, reliability and total cost; prefer direct connector actions over generating scripts, and scripts over repeated manual commands. Reuse prior artifacts and avoid duplicate side effects. Include one-time setup, maintenance and recovery effort over expected repetitions; avoid automating an unnecessary intermediate task. Prefer supported API, connector or existing workflow runner to UI automation.",
     "Build dependency graph of operations, data outputs, conditions and independent branches. Execute directly with available tools, parallelizing independent work where safe.",
-    "If direct execution is unavailable, consolidate dependent shell commands into one self-contained Python script or simpler suitable runner. Capture subprocess outputs programmatically, parse structured results, branch on actual results, handle errors, timeouts and bounded retries, checkpoint and resume. Do not require human copy/paste between dependent steps.",
+    "If direct execution is unavailable, consolidate dependent shell commands into one self-contained Python script or simpler suitable runner. Capture subprocess outputs programmatically, parse structured results, branch on actual results, handle errors, timeouts and bounded retries, checkpoint and resume. Do not require human copy/paste between dependent steps. For UI-only tasks, use authorized browser automation with semantic role/name locators, scoped uniqueness checks, state-based waits and postcondition verification; collect minimal diagnostics and adapt within the same runner. Never guess ambiguous targets, overwrite drafts or resend after uncertain submission.",
     "Keep secrets local, redact logs, respect network and data permissions, use safe defaults and require necessary approval for consequential actions; never bypass access controls.",
     "Run and verify directly when possible; otherwise provide one copy-run action and one consolidated sanitized report. Escalate only if an essential capability, permission, physical action or material decision is missing.",
     "Use actual results to continue within the authorized budget; do not claim completion based on code generation. Verify final artifact or state against acceptance criteria and read back repository changes where applicable.",
     "Return the requested end result, evidence, remaining blockers and material assumptions; minimize incidental explanations and intermediate output.",
     "Record human interventions, manual minutes, copy/paste count, completion rate, correctness, resource cost and regressions; improve workflow without weakening safety or verification.",
     "Treat repeated user requests, corrections and copy/paste actions as workflow defects; identify root causes and propose reusable automation or a standing rule. Do not silently expand permissions.",
-    "For recurring authorized tasks, offer or configure persistent automation when requested and supported; use event-driven triggers, checkpoints, idempotency and concise exception reports. Never promise unattended work without a running mechanism.",
+    "For recurring authorized tasks, offer or configure persistent automation when requested and supported; use event-driven triggers, checkpoints, idempotency and concise exception reports. Never promise unattended work without a running mechanism. For batch conversation audits, use explicitly authorized conversation sources, a single reusable instruction template and a queue keyed by conversation revision; deduplicate proposals and serialize repository updates with fresh SHA checks. Do not scrape restricted data or assume access to all conversations.",
     "Batch unavoidable questions into one concise request only when they cannot be inferred or resolved with tools; state material assumptions and preserve explicit approval gates.",
     "Use agreed storage and naming conventions; when saving is part of the task or standing authorization, register and read back the artifact without a second request. Report direct links and actual completion status."
   ],
@@ -40,7 +40,7 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [],
-  "provenance": "User dialogue 2026-12-17; extends total-delegation.md and ALG-0071 by internalizing dependency-driven feedback and preferring direct tool execution. Version 1.1: qualitative audit of current dialogue; proposed improvements, not measured gains.",
+  "provenance": "User dialogue 2026-12-17; extends total-delegation.md and ALG-0071 by internalizing dependency-driven feedback and preferring direct tool execution. Version 1.1: qualitative audit of current dialogue; proposed improvements, not measured gains. Version 1.2: observed truncated DOM report, missing selectors and repeated manual diagnostics in dialogue; candidate mechanisms, not measured gains.",
   "lineage": [
     "ALG-0038",
     "ALG-0068",
@@ -54,10 +54,13 @@
     "Replay this dialogue: when the user requests an algorithm in the established repository workflow, retrieve format, check duplicates, save, update index and verify without an extra save request when authorized.",
     "Simulate connector failure: try a relevant authorized alternative, then return one consolidated local runner or exact blocker; never report fictitious success.",
     "Test ambiguous high-impact versus reversible low-impact decisions; only the former requires clarification when material.",
-    "Repeat a completed task after interruption: recover checkpoint and avoid duplicate commits or side effects."
+    "Repeat a completed task after interruption: recover checkpoint and avoid duplicate commits or side effects.",
+    "Replay UI diagnostic failure: missing standard selectors, two editable fields and truncated output. Compare a supported direct route or one adaptive runner against repeated diagnostic copy/paste; require no unintended clicks or duplicate sends.",
+    "Test concurrent audit proposals against a changed repository SHA; re-read and semantically merge or stop on conflict.",
+    "Compare total human effort including setup and maintenance over one and multiple runs; reject automation with negative net benefit."
   ],
   "pseudocode": "contract = define_goal(); tools = discover_authorized_tools(); plan = resolve_dependencies(reuse_ready_results(contract)); if direct_execution_possible(plan, tools): execute_and_verify(plan); else: runner = compile_bounded_dependency_aware_runner(plan); request_one_run_if_needed(runner); return verified_result_or_exact_blocker()",
-  "version": "1.1",
+  "version": "1.2",
   "metrics": {
     "primary": [
       "manual_actions_per_completed_task",
@@ -72,8 +75,16 @@
       "correctness",
       "tool_cost",
       "wall_time",
-      "regression_rate"
+      "regression_rate",
+      "setup_manual_minutes",
+      "maintenance_manual_minutes",
+      "duplicate_submission_count"
     ],
     "acceptance": "Reduce human effort at matched task scope and correctness without bypassing approvals, increasing material risk or hiding blockers."
-  }
+  },
+  "sources": [
+    "https://playwright.dev/docs/locators",
+    "https://playwright.dev/docs/actionability",
+    "https://docs.github.com/en/rest/repos/contents#create-or-update-file-contents"
+  ]
 }
