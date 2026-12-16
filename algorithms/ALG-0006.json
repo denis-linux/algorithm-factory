@@ -10,10 +10,16 @@
     "Extract task features",
     "filter by preconditions",
     "rank by evidence",
-    "test"
+    "test",
+    "When candidates have different strengths by workload phase, measure conditional cost/quality surfaces and derive switching boundaries rather than a universal rank. Include no-use and fallback, actual residual capacity, coordination cost, and uncertainty. Compare tuned and matched-budget baselines; require end-to-end holdout before deployment."
   ],
   "uses": [],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "provenance": "curated initial seed; no novelty claim"
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/deep-mechanisms.json"
+  ],
+  "provenance": "curated initial seed; no novelty claim",
+  "test_plan": [
+    "Replay short ASM measurements: derive illustrative G/P=4.60088 for ASM4 vs llama8; do not promote as runtime threshold until matched-work holdout. Test a shared-resource counterexample where residual configured threads do not improve aggregate throughput."
+  ]
 }
