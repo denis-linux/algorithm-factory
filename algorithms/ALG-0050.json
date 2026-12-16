@@ -1,0 +1,29 @@
+{
+  "id": "ALG-0050",
+  "name": "novelty_method_meta_evolution",
+  "goal": "Orchestrate recursive improvement of methods for scientific discovery",
+  "preconditions": [
+    "authorized sources",
+    "independent evaluation criteria",
+    "bounded budget"
+  ],
+  "steps": [
+    "Collect novelty methods into versioned corpus",
+    "Iteratively improve methods and their combinations",
+    "At plateau mine arbitrary sources and map compatible transfers",
+    "Validate candidate discoveries against prior art and experiments",
+    "Meta-improve extractor and improver on independent tasks",
+    "Checkpoint and return evidence"
+  ],
+  "uses": [
+    "ALG-0048",
+    "ALG-0049",
+    "ALG-0018",
+    "ALG-0017",
+    "ALG-0028"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User concept; specialization and composition of existing discovery methods; no novelty claim",
+  "specification": "https://github.com/denis-linux/methodology/blob/main/novelty-method-meta-evolution.md"
+}
