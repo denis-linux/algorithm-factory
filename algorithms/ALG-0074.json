@@ -14,8 +14,8 @@
     "Retrieve OEIS/LODA, symbolic regression, known encoding and domain references",
     "Fit candidate mechanisms on training data; test predictions on withheld data",
     "Ground units and meanings using independent observations or known encoding standards",
-    "Translate structured claims to Russian with assumptions, evidence and alternatives",
-    "If competing meanings remain, request or acquire discriminating observation; otherwise UNKNOWN",
+    "Translate typed claims to Russian; preserve separate evidence for observed representation, inferred structure, predictive generator and grounded referent. A round trip or predictive fit does not establish semantic intent.",
+    "If competing meanings remain, use ALG-0024 to select an authorized discriminating observation; if none is available or ambiguity persists, return conditional alternatives or UNKNOWN at the semantic layer while retaining verified lower-layer results.",
     "Archive and feed failure to ALG-0073"
   ],
   "uses": [
@@ -23,10 +23,16 @@
     "ALG-0053",
     "ALG-0058",
     "ALG-0059",
-    "ALG-0060"
+    "ALG-0060",
+    "ALG-0024"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/numeric-decoding-and-goal-continuation/README.md"
+  ],
   "provenance": "AI Feynman DOI 10.1126/sciadv.aay2631; LODA https://loda-lang.org/; Deep Symbolic Regression for Recurrent Sequences ICML 2022; Shannon perfect secrecy",
-  "specification": "NUMERIC_LANGUAGE_TRANSLATION.md"
+  "specification": "NUMERIC_LANGUAGE_TRANSLATION.md",
+  "test_plan": [
+    "Compare identical digit payloads with distinct known codebooks and missing anchors; require semantic abstention even when round-trip and prediction tests pass. Compare typed output against flat translation on held-out tasks."
+  ]
 }
