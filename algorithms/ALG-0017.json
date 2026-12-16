@@ -1,0 +1,20 @@
+{
+  "id": "ALG-0017",
+  "name": "meta_improvement",
+  "goal": "meta improvement",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Freeze evaluator",
+    "identify generator failures",
+    "propose change",
+    "compare equal budgets on held-out tasks",
+    "adopt only evidenced improvement"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
