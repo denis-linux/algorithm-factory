@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0001",
+  "name": "decompose",
+  "goal": "decompose",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Define goal",
+    "split into testable subtasks",
+    "order dependencies",
+    "combine results"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
