@@ -11,7 +11,8 @@
     "Generate one non-destructive command",
     "Batch model calls",
     "Emit structured output and useful errors",
-    "For an extensible class of recurring operations, replace a hard-coded task list with trusted registration/discovery under a stable module contract. Enumerate and validate all eligible modules before execution; resolve explicit dependencies and versions (numeric order only for a linear chain), exclude self/symlinks/untrusted files, stop on conflict or error, record per-module postconditions, support idempotent rerun and checkpoint. Pin trusted source revisions for deployment; do not execute arbitrary neighboring scripts. Test insertion of a future module without modifying the dispatcher, order 1/2/10, syntax failure and partial completion."
+    "For an extensible class of recurring operations, replace a hard-coded task list with trusted registration/discovery under a stable module contract. Enumerate and validate all eligible modules before execution; resolve explicit dependencies and versions (numeric order only for a linear chain), exclude self/symlinks/untrusted files, stop on conflict or error, record per-module postconditions, support idempotent rerun and checkpoint. Pin trusted source revisions for deployment; do not execute arbitrary neighboring scripts. Test insertion of a future module without modifying the dispatcher, order 1/2/10, syntax failure and partial completion.",
+    "Reuse one canonical admission predicate for mode selection, discovery and execution, or test their equivalence. If a deliberately broad discovery filter precedes a strict admission filter, choose the execution mode only after strict admission. Bind admitted files to the authorized source/version; filename convention is not authorization. Regression fixture: a filename with a digit followed by letters before the separator passes a broad glob but fails numeric-prefix admission; it must not suppress the intended fallback."
   ],
   "uses": [
     "ALG-0008",
@@ -26,6 +27,10 @@
     {
       "source": "https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/README.md",
       "scope": "Qualitative dialogue reconstruction; proposed refinement, independent efficacy untested."
+    },
+    {
+      "source": "https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/second-pass.md",
+      "scope": "Executed synthetic predicate counterexample; transfer and full deployment unvalidated."
     }
   ],
   "specification": "COPY_RUN_FEEDBACK.md"
