@@ -395,6 +395,11 @@
       "id": "ALG-0078",
       "name": "experience_replay_learning",
       "path": "algorithms/ALG-0078.json"
+    },
+    {
+      "id": "ALG-0079",
+      "name": "reuse_first_optimization",
+      "path": "algorithms/ALG-0079.json"
     }
   ]
 }
