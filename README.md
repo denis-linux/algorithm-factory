@@ -1,7 +1,7 @@
 # algorithm-factory
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 18 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 19 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
@@ -19,3 +19,5 @@ Read both before creating or improving algorithms. JSON remains canonical for al
 - [ALGORITHM_ASSIMILATOR.md](ALGORITHM_ASSIMILATOR.md): read, normalize, rehearse, link, independently test and load algorithm skills. Use before creation or improvement; retain source records and load relevant skills on demand.
 
 - [OPEN_ENDED_INTELLIGENCE_EVOLUTION.md](OPEN_ENDED_INTELLIGENCE_EVOLUTION.md): external experience extraction, skill composition and independently tested meta-evolution.
+
+- [SCIENTIFIC_NOVELTY_ALGORITHM.md](SCIENTIFIC_NOVELTY_ALGORITHM.md): SNA/1 — diagnose limits, change perspectives, transfer mechanisms, search prior art and independently test research hypotheses. Canonical record: [ALG-0018](algorithms/ALG-0018.json). Unvalidated methodology.
