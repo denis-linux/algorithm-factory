@@ -1,0 +1,21 @@
+{
+  "id": "ALG-0027",
+  "name": "uncertainty_calibration",
+  "goal": "Calibrate confidence and abstention",
+  "preconditions": [
+    "predictions and verified outcomes"
+  ],
+  "steps": [
+    "Record confidence before evaluation",
+    "Measure calibration and errors",
+    "Adjust thresholds on development data",
+    "Evaluate on untouched tasks"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
