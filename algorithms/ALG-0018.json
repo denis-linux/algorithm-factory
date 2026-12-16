@@ -17,7 +17,8 @@
     "Search nearest prior art and formulate falsifiable difference",
     "Run controlled experiments and independent validation",
     "Archive evidence and formulate contribution with limitations",
-    "Repeat within budget or checkpoint"
+    "Repeat within budget or checkpoint",
+    "For meta-level improvement invoke novelty method corpus mining and plateau transfer; evaluate discovery methods independently"
   ],
   "uses": [
     "ALG-0000",
@@ -33,7 +34,9 @@
     "ALG-0010",
     "ALG-0011",
     "ALG-0016",
-    "ALG-0017"
+    "ALG-0017",
+    "ALG-0048",
+    "ALG-0049"
   ],
   "status": "seed_unvalidated",
   "evidence": [],
