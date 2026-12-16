@@ -62,3 +62,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Unknown Language and Signal Discovery (ULSD/1)](UNKNOWN_LANGUAGE_DISCOVERY.md): statistical learning, grounding, active observation and verification. [ALG-0052](algorithms/ALG-0052.json). Unvalidated.
 
 - [Universal Pattern Discovery](UNIVERSAL_PATTERN_DISCOVERY.md) — ALG-0053.
+
+- [ALG-0054 — Out-of-core experience learning](algorithms/ALG-0054.json)
