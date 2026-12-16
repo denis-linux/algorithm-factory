@@ -17,7 +17,8 @@
     "измени минимальный причинный шаг",
     "повтори тест на отдельных задачах",
     "сохрани версию и доказательства либо откати",
-    "Before changing weights or planning prompts, freeze the model and distinguish knowledge/reasoning deficit from missing action, observation, feedback or tool-interface capability. For the latter, improve the agent harness: expose minimal authorized actions, readable errors, independent acceptance tests and bounded recovery. Route missing facts to retrieval, known actions to verified functions, analysis to the single Assist model, and unresolved reasoning/specialist needs to Advisor under the tier contract; high risk may require earlier expert review. Compare unchanged weights and frozen tasks, not larger models by default."
+    "Before changing weights or planning prompts, freeze the model and distinguish knowledge/reasoning deficit from missing action, observation, feedback or tool-interface capability. For the latter, improve the agent harness: expose minimal authorized actions, readable errors, independent acceptance tests and bounded recovery. Route missing facts to retrieval, known actions to verified functions, analysis to the single Assist model, and unresolved reasoning/specialist needs to Advisor under the tier contract; high risk may require earlier expert review. Compare unchanged weights and frozen tasks, not larger models by default.",
+    "Before rejecting or optimizing a candidate, map each claimed mechanism to an activation precondition and observable signal. Verify that the actual benchmark activates it; distinguish reset, retained and restored state, and ablate adaptation when supported. Preserve the original failed task verdict; evaluate alternative roles under separate frozen contracts and inexpensive baselines. Do not equate transient state adaptation with durable skill acquisition."
   ],
   "uses": [
     "ALG-0019",
@@ -39,6 +40,10 @@
     {
       "source": "https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/README.md",
       "scope": "Qualitative dialogue reconstruction; proposed refinement, independent efficacy untested."
+    },
+    {
+      "source": "https://github.com/denis-linux/research/blob/main/studies/adaptive-model-role-discovery/README.md",
+      "scope": "Qualitative reconstruction; activation and lifecycle gate candidate, independent tests pending."
     }
   ],
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
