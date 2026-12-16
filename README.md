@@ -9,3 +9,9 @@ AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorith
 
 ## External algorithm libraries
 [Static extractor](tools/analyze_algorithms.py) | [TheAlgorithms/Python import](imports/thealgorithms-python/README.md). Imported metadata is not canonical verified knowledge.
+
+
+## Recursive algorithm factory — entry points
+- [ALGORITHM_CREATOR.md](ALGORITHM_CREATOR.md): goal, retrieval, composition, independent validation and registration.
+- [ALGORITHM_IMPROVER.md](ALGORITHM_IMPROVER.md): iterative improvement, geometric compounding hypothesis, plateau escape and meta-improvement.
+Read both before creating or improving algorithms. JSON remains canonical for algorithm records; these files specify the orchestration protocol. External bounded controller required.
