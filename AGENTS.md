@@ -2,3 +2,9 @@ Read index.json and algorithms/ALG-0000.json. Use the entire index as searchable
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
 [Каноническая спецификация FNA/1](https://github.com/denis-linux/AGI/blob/main/FUNCTIONAL-NEUROPROCESSOR-ARCHITECTURE.md). Нейропроцессор сохраняет основную функцию и проверенные базовые навыки, но получает новый доступный опыт. LLM2 управляет рабочей памятью: KEEP/EVICT/LOAD, выбор источников, детализация, поиск пробелов. Контроллер проверяет права, оригиналы, закреплённые факты и бюджет. EVICT исключает из prompt, не удаляет архив. Для недостатка информации — запрос памяти, для недостатка способности — обращение к специалисту. Простой поиск и проверенный алгоритм могут использовать программный fast path. Это способ снабжения текущих алгоритмов опытом, не изменение их назначения, не изменение весов и не новая реализация. Проверка кандидатов и ограничения остаются обязательными.
+
+
+## Recursive algorithm factory — entry points
+- [ALGORITHM_CREATOR.md](ALGORITHM_CREATOR.md): goal, retrieval, composition, independent validation and registration.
+- [ALGORITHM_IMPROVER.md](ALGORITHM_IMPROVER.md): iterative improvement, geometric compounding hypothesis, plateau escape and meta-improvement.
+Read both before creating or improving algorithms. JSON remains canonical for algorithm records; these files specify the orchestration protocol. External bounded controller required.
