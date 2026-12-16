@@ -43,3 +43,7 @@ return best_verified
 Научные аналоги — направления для изучения, не доказательство эффективности объединенной системы.
 ## Инструкция ИИ
 Каждый цикл: измерь, найди ограничение, найди готовое, измени, проверь, сохрани, повтори. Улучшай и сам способ улучшения. Не выдавай изменение текста за измеренный прогресс.
+
+## Goal-directed fundamental improvement / Целевое фундаментальное улучшение (16.12.2026)
+
+For a user task, use ALG-0039 to generate a short executable plan before action and diagnose causal failures. Use ALG-0043 to unwrap the system backward to operations and goal, ALG-0044 to route the transformation intention to explicit metrics and operators, ALG-0045 to compose the full cycle. ALG-0040 and ALG-0041 discover and transfer mechanisms only in authorized environments. ALG-0042 orchestrates bounded recursive improvement. Retrieve their canonical records via index.json; reuse existing skills, preserve invariants and independently test; unvalidated seeds are not verified skills.
