@@ -14,7 +14,8 @@
     "Generate executable candidates with explicit assumptions and counterexamples",
     "Compare on hidden languages, novel contexts and noise; penalize false confident translations",
     "Select Pareto candidates or UNKNOWN; archive provenance and failures",
-    "Apply improver to weakest stage and checkpoint; automatically proceed to next domain within budget"
+    "Apply improver to weakest stage and checkpoint; automatically proceed to next domain within budget",
+    "Couple inverse decoder with forward predictive generator, but require independent grounding: latent-label permutation can preserve cycle reconstruction while changing meaning. Test external reference pairs, negative controls and held-out predictions; return equivalence classes or UNKNOWN when not identifiable."
   ],
   "uses": [
     "ALG-0000",
@@ -24,7 +25,12 @@
     "ALG-0062"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/decoder-generator-meta-retrospective.md"
+  ],
   "provenance": "Composition extending ALG-0059 with decoder synthesis and evaluation; no novelty claim",
-  "specification": "NUMERIC_LANGUAGE_TRANSLATION.md"
+  "specification": "NUMERIC_LANGUAGE_TRANSLATION.md",
+  "test_plan": [
+    "Compare decoder-only, cycle consistency, and cycle plus independent anchors on synthetic label permutations and noise at equal budgets; measure semantic accuracy and false confidence."
+  ]
 }
