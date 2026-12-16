@@ -1,0 +1,30 @@
+{
+  "id": "ALG-0035",
+  "name": "transformational_novelty_search",
+  "goal": "Generate and validate new functional properties by transforming existing authorized solutions",
+  "preconditions": [
+    "source provenance and permissions",
+    "baseline and evaluation budget"
+  ],
+  "steps": [
+    "Describe source properties and invariants",
+    "Choose transformation level: representation parameters components relations mechanism function or search rules",
+    "Select operators from TRIZ SCAMPER morphology and evolutionary search",
+    "Generate compatible candidates and preserve lineage",
+    "Evaluate functional properties and costs against baselines",
+    "Search prior art and distinguish behavioral diversity from scientific novelty",
+    "Archive evidence and transfer useful operators to improver",
+    "Change transformation level at plateau and checkpoint"
+  ],
+  "uses": [
+    "ALG-0002",
+    "ALG-0003",
+    "ALG-0008",
+    "ALG-0016",
+    "ALG-0018",
+    "ALG-0034"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "https://github.com/denis-linux/methodology/blob/main/novelty-algorithm.md"
+}
