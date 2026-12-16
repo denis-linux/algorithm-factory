@@ -9,10 +9,17 @@
   "steps": [
     "Normalize goal and mechanism",
     "compare existing records",
-    "reject equivalents"
+    "reject equivalents",
+    "Distinguish semantic equivalence from abstraction or privacy-projection collisions. Compare authorized internal contracts (goal, causal operation, preconditions, outputs, failure modes, distinguishing tests) before merging. Compare public projections separately at their stated abstraction level; do not merge internal mechanisms solely because their sanitized descriptions coincide. If a necessary distinction cannot safely be published, withhold it or retain only the supported coarse principle without claiming equivalence. Preserve uncertainty and never publish private linkage maps or fingerprints."
   ],
   "uses": [],
   "status": "seed_unvalidated",
   "evidence": [],
-  "provenance": "curated initial seed; no novelty claim"
+  "provenance": "curated initial seed; no novelty claim",
+  "test_plan": [
+    "Use synthetic paraphrases, distinct mechanisms mapped to the same coarse label, and omitted necessary predicates. Compare false merges/splits, decision-boundary errors and disclosure separately; exact toy enumeration is not independent validation."
+  ],
+  "sources": [
+    "https://github.com/denis-linux/research/blob/main/studies/recursive-improvement-dialogue-mining/abstraction-boundary-tests.md"
+  ]
 }
