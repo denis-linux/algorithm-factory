@@ -11,7 +11,7 @@
     "Select target bottleneck and baseline",
     "Map source invariant to target interfaces and constraints",
     "Generate bounded candidate modifications",
-    "Test equal-budget held-out performance and regressions",
+    "Test equal-budget held-out performance and regressions To isolate the value of a source of experience, match search operators, candidate spaces, seeds and total compute including extraction across source-guided and source-free controls; keep final evaluation untouched.",
     "Accept version or rollback and record negative results"
   ],
   "uses": [
@@ -22,5 +22,8 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [],
-  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md",
+  "sources": [
+    "https://github.com/denis-linux/research/blob/main/studies/research-tool-trajectory-learning/README.md"
+  ]
 }
