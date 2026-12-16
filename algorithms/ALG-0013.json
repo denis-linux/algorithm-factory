@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0013",
+  "name": "divide_and_conquer",
+  "goal": "divide and conquer",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Check base case",
+    "split smaller instances",
+    "solve",
+    "combine"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
