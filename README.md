@@ -1,7 +1,7 @@
 # algorithm-factory
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 39 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 46 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
@@ -34,3 +34,16 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Impossibility-to-Possibility](IMPOSSIBILITY_TO_POSSIBILITY.md) — ALG-0037.
 
 - [Goal Persistence and Execution Control (GPEC/1)](GOAL_PERSISTENCE_AND_EXECUTION_CONTROL.md): verified completion, bounded corrective feedback and authorized escalation. [ALG-0038](algorithms/ALG-0038.json). Unvalidated.
+
+
+## Goal-directed fundamental improvement / Целевое фундаментальное улучшение (16.12.2026)
+
+- [Улучшение слабой нейросети (ALG-0039)](algorithms/ALG-0039.json) — План до исполнения, причинная диагностика ошибок и проверка малых моделей 2B–4B.
+- [Поиск глитчей и скрытых возможностей (ALG-0040)](algorithms/ALG-0040.json) — Контролируемый поиск аномалий, альтернативных маршрутов и воспроизводимых механизмов.
+- [Перенос игровых алгоритмов (ALG-0041)](algorithms/ALG-0041.json) — Извлечение переносимых операторов из игр и проверка в реальных системах.
+- [Рекурсивное улучшение интеллектуальной системы (ALG-0042)](algorithms/ALG-0042.json) — Накопление проверенных алгоритмов и метаулучшение без обязательной смены весов.
+- [Фундаментальное упрощение (ALG-0043)](algorithms/ALG-0043.json) — Обратное раскрытие программы до действий, алгоритма и цели; удаление лишнего и обратная сборка.
+- [Выбор фундаментальной цели (ALG-0044)](algorithms/ALG-0044.json) — Маршрутизация намерений улучшить, ускорить, оптимизировать и других к метрикам и операторам.
+- [Универсальное преобразование систем (ALG-0045)](algorithms/ALG-0045.json) — Композиция декомпозиции, выбора цели, поиска алгоритмов и проверенного преобразования.
+
+Цель → подбор алгоритма → исполнение → независимая проверка → исправление причины → сохранение опыта. Статус: спецификации, экспериментальные измерения отсутствуют.
