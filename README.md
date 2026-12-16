@@ -1,7 +1,7 @@
 # algorithm-factory
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 51 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 52 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
@@ -56,3 +56,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [ALG-0048 — novelty_method_corpus_mining](algorithms/ALG-0048.json): Collect and normalize documented methods of creating scientific novelty. [Methodology](https://github.com/denis-linux/methodology/blob/main/novelty-method-corpus-mining.md). Unvalidated.
 - [ALG-0049 — novelty_method_plateau_transfer](algorithms/ALG-0049.json): Improve novelty-search algorithms using arbitrary external sources after diagnosed plateau. [Methodology](https://github.com/denis-linux/methodology/blob/main/novelty-method-plateau-transfer.md). Unvalidated.
 - [ALG-0050 — novelty_method_meta_evolution](algorithms/ALG-0050.json): Orchestrate recursive improvement of methods for scientific discovery. [Methodology](https://github.com/denis-linux/methodology/blob/main/novelty-method-meta-evolution.md). Unvalidated.
+
+- [Object Information Decoding (OID/1)](OBJECT_INFORMATION_DECODING.md): active observation, competing hypotheses, validated feature-state mapping. [ALG-0051](algorithms/ALG-0051.json). Unvalidated.
