@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0003",
+  "name": "transfer",
+  "goal": "transfer",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Extract invariant",
+    "map to new domain",
+    "check assumptions",
+    "test"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
