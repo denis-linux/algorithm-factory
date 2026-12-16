@@ -1,0 +1,23 @@
+{
+  "id": "ALG-0056",
+  "name": "symbol_discovery",
+  "goal": "Discover candidate discrete units without assuming a language",
+  "preconditions": [
+    "authorized observations",
+    "bounded resources",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Compare continuous and discrete models",
+    "Segment and cluster features across scales",
+    "Test stability against shuffled and physical nulls",
+    "Retain alternative alphabets or UNKNOWN"
+  ],
+  "uses": [
+    "ALG-0052",
+    "ALG-0053"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+}
