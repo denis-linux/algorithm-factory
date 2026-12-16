@@ -1,0 +1,24 @@
+{
+  "id": "ALG-0047",
+  "name": "football_scoring_deviation_hypothesis",
+  "goal": "Document and evaluate the statistical hypothesis that unusually high early scoring relates to later scoring intensity",
+  "preconditions": [
+    "historical completed matches",
+    "independent statistical evaluation"
+  ],
+  "steps": [
+    "Record original hypothesis and distinguish it from evidence",
+    "Assess association and uncertainty using historical observations",
+    "Check alternative explanations and selection bias",
+    "Record findings or lack of evidence without claiming guaranteed outcomes"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0027",
+    "ALG-0033"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User hypothesis; no betting recommendation or verified performance claim",
+  "specification": "FOOTBALL_SCORING_DEVIATION_HYPOTHESIS.md"
+}
