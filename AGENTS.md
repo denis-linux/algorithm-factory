@@ -19,3 +19,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 When given before/after states, use ALG-0034 and DIFFERENTIAL_ALGORITHM_EXTRACTION.md; validate inferred mechanisms before transfer to the improver.
 
 For scientific algorithm acquisition and cross-algorithm transfer, use ALG-0036 and CROSS_DISCIPLINARY_ALGORITHM_MINING.md. Preserve provenance, licenses and independent evaluation.
+
+For incomplete delegated tasks, use ALG-0038 and GOAL_PERSISTENCE_AND_EXECUTION_CONTROL.md: verify completion, diagnose gaps, retry within budget, respect permissions and escalate through approved channels. Never treat acknowledgement as completion.
