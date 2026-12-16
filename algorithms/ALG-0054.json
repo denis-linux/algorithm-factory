@@ -1,0 +1,29 @@
+{
+  "id": "ALG-0054",
+  "name": "out_of_core_experience_learning",
+  "goal": "Process arbitrary finite corpora with bounded working context and validate reusable skills",
+  "preconditions": [
+    "authorized corpus",
+    "external storage",
+    "bounded budget",
+    "independent evaluator"
+  ],
+  "steps": [
+    "Stream originals to versioned storage",
+    "Partition with actual tokenizer and track coverage",
+    "Extract facts patterns and skill candidates per chunk",
+    "Index and link evidence across chunks",
+    "Use bounded recursive read search map reduce",
+    "Verify coverage conflicts and held-out skill transfer",
+    "Checkpoint and improve under frozen evaluation"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0030",
+    "ALG-0036",
+    "ALG-0053"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "https://github.com/denis-linux/AGI/blob/main/OUT_OF_CORE_EXPERIENCE_LEARNING.md"
+}
