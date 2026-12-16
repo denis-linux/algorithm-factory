@@ -10,11 +10,12 @@
   "steps": [
     "Define desired result and constraints",
     "Measure current process and costs",
+    "Separate desired outcome from customary route; classify prerequisites as mandatory or replaceable and test an authorized independent route.",
     "Diagnose bottlenecks",
     "Retrieve mechanisms across domains",
     "Map and compose compatible candidates",
     "Filter for legality safety and consent",
-    "Rank by net benefit cost and risk",
+    "Rank feasible trajectories by direct outcome and executor state transitions over a common horizon: capability, health, time, assets, wear, liabilities and external effects; consider compatible goal bundling, rest and maintenance; preserve hard constraints and avoid double counting or invented weights.",
     "Test against baseline and retain verified improvements",
     "Change strategy at plateau and checkpoint"
   ],
@@ -35,10 +36,18 @@
     "ALG-0024",
     "ALG-0026",
     "ALG-0028",
-    "ALG-0036"
+    "ALG-0036",
+    "ALG-0021",
+    "ALG-0061",
+    "ALG-0070"
   ],
   "status": "seed_unvalidated",
   "evidence": [],
   "provenance": "User concept; specialization of cross-disciplinary mining and algorithm improvement; no performance claim",
-  "specification": "UNIVERSAL_LIFEHACK_DISCOVERY.md"
+  "specification": "UNIVERSAL_LIFEHACK_DISCOVERY.md",
+  "test_plan": [
+    "Compare immediate-output selection against trajectory-aware selection at equal budget and mandatory quality on held-out tasks; include delayed costs, conflicting goals, uncertain outcomes and no-transfer controls.",
+    "Test bidirectional transfer independently; reject apparent benefits caused by extra practice or unequal budgets."
+  ],
+  "related_research": "https://github.com/denis-linux/research/blob/main/studies/activity-state-transition/README.md"
 }
