@@ -11,6 +11,7 @@
     "Define desired result and constraints",
     "Measure current process and costs",
     "Separate desired outcome from customary route; classify prerequisites as mandatory or replaceable and test an authorized independent route.",
+    "When a new resource or opportunity is observed, intersect verified capabilities with the frozen goal and actual demand; check authorization, readiness and total cost; run a reversible pilot or defer. Salience and coincidence are not causal evidence.",
     "Diagnose bottlenecks",
     "Retrieve mechanisms across domains",
     "Map and compose compatible candidates",
@@ -47,7 +48,11 @@
   "specification": "UNIVERSAL_LIFEHACK_DISCOVERY.md",
   "test_plan": [
     "Compare immediate-output selection against trajectory-aware selection at equal budget and mandatory quality on held-out tasks; include delayed costs, conflicting goals, uncertain outcomes and no-transfer controls.",
-    "Test bidirectional transfer independently; reject apparent benefits caused by extra practice or unequal budgets."
+    "Test bidirectional transfer independently; reject apparent benefits caused by extra practice or unequal budgets.",
+    "Compare fixed-route and adaptive opportunity-gated selection at equal budget, including unavailable resources, false leads, low executor readiness and failed outcomes."
   ],
-  "related_research": "https://github.com/denis-linux/research/blob/main/studies/activity-state-transition/README.md"
+  "related_research": "https://github.com/denis-linux/research/blob/main/studies/activity-state-transition/README.md",
+  "related_research_additional": [
+    "https://github.com/denis-linux/research/blob/main/studies/declarative-goals-and-adaptive-opportunity/README.md"
+  ]
 }
