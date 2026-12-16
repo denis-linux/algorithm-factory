@@ -6,3 +6,6 @@ AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorith
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
 [Каноническая спецификация FNA/1](https://github.com/denis-linux/AGI/blob/main/FUNCTIONAL-NEUROPROCESSOR-ARCHITECTURE.md). Нейропроцессор сохраняет основную функцию и проверенные базовые навыки, но получает новый доступный опыт. LLM2 управляет рабочей памятью: KEEP/EVICT/LOAD, выбор источников, детализация, поиск пробелов. Контроллер проверяет права, оригиналы, закреплённые факты и бюджет. EVICT исключает из prompt, не удаляет архив. Для недостатка информации — запрос памяти, для недостатка способности — обращение к специалисту. Простой поиск и проверенный алгоритм могут использовать программный fast path. Это способ снабжения текущих алгоритмов опытом, не изменение их назначения, не изменение весов и не новая реализация. Проверка кандидатов и ограничения остаются обязательными.
+
+## External algorithm libraries
+[Static extractor](tools/analyze_algorithms.py) | [TheAlgorithms/Python import](imports/thealgorithms-python/README.md). Imported metadata is not canonical verified knowledge.
