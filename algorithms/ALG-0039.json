@@ -16,7 +16,8 @@
     "классифицируй ошибку (данные, план, исполнение, память, способность)",
     "измени минимальный причинный шаг",
     "повтори тест на отдельных задачах",
-    "сохрани версию и доказательства либо откати"
+    "сохрани версию и доказательства либо откати",
+    "Before changing weights or planning prompts, freeze the model and distinguish knowledge/reasoning deficit from missing action, observation, feedback or tool-interface capability. For the latter, improve the agent harness: expose minimal authorized actions, readable errors, independent acceptance tests and bounded recovery. Route missing facts to retrieval, known actions to verified functions, analysis to the single Assist model, and unresolved reasoning/specialist needs to Advisor under the tier contract; high risk may require earlier expert review. Compare unchanged weights and frozen tasks, not larger models by default."
   ],
   "uses": [
     "ALG-0019",
@@ -34,6 +35,10 @@
     {
       "source": "https://github.com/denis-linux/research/blob/main/studies/agi-autonomous-scaling/hidden-mechanisms.md",
       "scope": "H1 qualitative reconstruction; factorial experiment pending"
+    },
+    {
+      "source": "https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/README.md",
+      "scope": "Qualitative dialogue reconstruction; proposed refinement, independent efficacy untested."
     }
   ],
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
