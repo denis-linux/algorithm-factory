@@ -9,7 +9,8 @@
     "Identify redundant instructions",
     "Compress while retaining constraints",
     "Compare held-out execution and token cost",
-    "Accept or revert"
+    "Accept or revert",
+    "When compressing experience, compare learner-proposed representations against an independently fixed representation and a raw-retrieval control using the same model, held-out tasks and total resource budget including conversion and retrieval; preserve source links, correction order and rare exceptions; reject regressions."
   ],
   "uses": [
     "ALG-0007",
@@ -17,6 +18,11 @@
     "ALG-0010"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "provenance": "OIE design extension; no novelty or performance claim"
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/README.md"
+  ],
+  "provenance": "OIE design extension; no novelty or performance claim; 2026-12-17 qualitative experience audit, candidate refinement only, independent efficacy untested.",
+  "test_plan": [
+    "Replay a corpus containing a superseded rule and rare exception; freeze test labels; compare no-memory, raw retrieval, fixed cards and learner-proposed format; report accuracy, token cost and latency, with no claimed gain until measured."
+  ]
 }
