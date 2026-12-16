@@ -13,7 +13,8 @@
     "compare equal budgets on held-out tasks",
     "adopt only evidenced improvement",
     "Before changing a generator, searcher or evaluation procedure, attribute errors using a labeled diagnostic set: missing valid candidates, poor transformations, false acceptance and false rejection. Estimate downstream reuse and cost of each failure; compare investments in search, generation and evaluation at equal total budgets. Improve the most useful node, not automatically the evaluator. Keep the independent final acceptance criterion frozen; improvements to an internal evaluator are candidates, never permission to redefine success.",
-    "Schedule validation debt by consequence, reuse, uncertainty, dependencies and total test cost; test overlapping rules individually and jointly against a frozen evaluator before promoting combinations. Use risk-based interaction coverage and stop expansion if validation capacity is insufficient."
+    "Schedule validation debt by consequence, reuse, uncertainty, dependencies and total test cost; test overlapping rules individually and jointly against a frozen evaluator before promoting combinations. Use risk-based interaction coverage and stop expansion if validation capacity is insufficient.",
+    "When repeated meta-improvement adds overlapping rules, compare append, semantics-preserving consolidation and no-change under the same independent evaluator. Measure total interpretation and maintenance cost; preserve distinct exceptions, provenance and regression fixtures. Do not equate rule count with capability."
   ],
   "uses": [],
   "status": "seed_unvalidated",
@@ -21,10 +22,12 @@
   "provenance": "curated initial seed; no novelty claim",
   "test_plan": [
     "Ablate search, generation and internal evaluator investment on independent algorithm-improvement tasks at equal total budget; measure verified useful improvements per cost, false accept/reject and uncertainty.",
-    "Compare generate-first and test-prioritized schedules; evaluate baseline/A/B/A+B on overlapping triggers, held-out tasks and equal total budgets."
+    "Compare generate-first and test-prioritized schedules; evaluate baseline/A/B/A+B on overlapping triggers, held-out tasks and equal total budgets.",
+    "Compare append-only, consolidation and no-change on held-out policy cases with duplicate predicates, distinct exceptions and conflicting constraints; measure correctness and total cost, reject lost exceptions."
   ],
   "sources": [
     "https://github.com/denis-linux/research/blob/main/studies/recursive-improvement-dialogue-mining/hidden-mechanisms.md",
-    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/second-order-learning-audit.md"
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/second-order-learning-audit.md",
+    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/recursive-audit-delta.md"
   ]
 }
