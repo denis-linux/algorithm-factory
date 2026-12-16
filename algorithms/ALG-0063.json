@@ -9,7 +9,8 @@
   "steps": [
     "List data, models, code and access",
     "Check schema, coverage, timestamps and versions",
-    "Identify gaps and reuse candidates"
+    "Identify gaps and reuse candidates",
+    "For hardware-aware execution, distinguish advertised, enabled, allocated and measured capabilities; inspect physical cores versus SMT siblings, NUMA, active memory channels and shared bandwidth. Profile isolated and concurrent representative operations before choosing task placement; report theoretical bounds separately from measurements. Do not export private topology or identifiers without authorization."
   ],
   "uses": [
     "ALG-0008",
@@ -18,7 +19,11 @@
   "status": "seed_unvalidated",
   "evidence": [
     "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
-    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md",
+    "https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/record.json"
   ],
-  "specification": "COPY_RUN_FEEDBACK.md"
+  "specification": "COPY_RUN_FEEDBACK.md",
+  "test_plan": [
+    "Compare two memory-bound workers alone and together; verify thread counts are not treated as physical cores and unknown channel configuration is not inferred from module count."
+  ]
 }
