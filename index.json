@@ -100,6 +100,66 @@
       "id": "ALG-0019",
       "name": "infinite_response_generation",
       "path": "algorithms/ALG-0019.json"
+    },
+    {
+      "id": "ALG-0020",
+      "name": "contradiction_detection",
+      "path": "algorithms/ALG-0020.json"
+    },
+    {
+      "id": "ALG-0021",
+      "name": "counterfactual_ablation",
+      "path": "algorithms/ALG-0021.json"
+    },
+    {
+      "id": "ALG-0022",
+      "name": "counterexample_generation",
+      "path": "algorithms/ALG-0022.json"
+    },
+    {
+      "id": "ALG-0023",
+      "name": "task_generation",
+      "path": "algorithms/ALG-0023.json"
+    },
+    {
+      "id": "ALG-0024",
+      "name": "active_experience_selection",
+      "path": "algorithms/ALG-0024.json"
+    },
+    {
+      "id": "ALG-0025",
+      "name": "skill_compression",
+      "path": "algorithms/ALG-0025.json"
+    },
+    {
+      "id": "ALG-0026",
+      "name": "skill_automation",
+      "path": "algorithms/ALG-0026.json"
+    },
+    {
+      "id": "ALG-0027",
+      "name": "uncertainty_calibration",
+      "path": "algorithms/ALG-0027.json"
+    },
+    {
+      "id": "ALG-0028",
+      "name": "evolution_controller",
+      "path": "algorithms/ALG-0028.json"
+    },
+    {
+      "id": "ALG-0029",
+      "name": "world_model_update",
+      "path": "algorithms/ALG-0029.json"
+    },
+    {
+      "id": "ALG-0030",
+      "name": "algorithm_assimilation",
+      "path": "algorithms/ALG-0030.json"
+    },
+    {
+      "id": "ALG-0031",
+      "name": "open_ended_evolution",
+      "path": "algorithms/ALG-0031.json"
     }
   ]
 }
