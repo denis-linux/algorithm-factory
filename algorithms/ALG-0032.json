@@ -1,0 +1,23 @@
+{
+  "id": "ALG-0032",
+  "name": "implicit_meaning_extraction",
+  "goal": "Extract grounded implicit implications",
+  "preconditions": [
+    "source with identifiable passages"
+  ],
+  "steps": [
+    "Extract explicit claims and cite passages",
+    "Infer assumptions and implications separately",
+    "Generate alternative interpretations and counterexamples",
+    "Label facts deductions and hypotheses",
+    "Test useful implications"
+  ],
+  "uses": [
+    "ALG-0003",
+    "ALG-0008",
+    "ALG-0012"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension"
+}
