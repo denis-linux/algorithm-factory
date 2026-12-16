@@ -19,7 +19,8 @@
     "Distinguish source-level coverage from claim-level evidence: record original message, compressed summary, repository receipt, raw execution log, reconstructed fixture or inference; preserve missing spans. Separate publication, execution and transfer gates; recompute available fixtures without claiming historical execution. Use versioned claim IDs and reconcile the destination manifest against the latest branch before promotion.",
     "Separate immutable function/goal and pinned evidence from replaceable experience; propose KEEP/EVICT/LOAD, validate authorized IDs, versions, actual formatted token budget and pins before rebuilding context. Eviction removes from prompt, not archive. Compare direct retrieval with a context manager on held-out tasks; preserve unknown and conflicts.",
     "For temporally dependent dialogue episodes use prefix-only replay: load current memory version, predict/reconstruct behavior before revealing next event, classify feedback, propose minimal rule delta, test and persist candidate plus event checkpoint; do not expose future messages or held-out answers. Skip no-change events with coverage receipt; compare chronology to summary and shuffled alternatives at matched total budget.",
-    "Route each unresolved mandatory dependency as a scoped question to the shard holding candidate evidence; distinguish YES with source locator, NO limited to inspected scope, and UNKNOWN. Compare two-stage probe/fetch against one-shot bounded evidence retrieval and deterministic routing at equal total prefill, generation and communication budgets. Maintain AND/OR dependency frontier and verify the assembled path forward; reserve formatted context overhead and measure unique coverage rather than nominal sum of overlapping shards."
+    "Route each unresolved mandatory dependency as a scoped question to the shard holding candidate evidence; distinguish YES with source locator, NO limited to inspected scope, and UNKNOWN. Compare two-stage probe/fetch against one-shot bounded evidence retrieval and deterministic routing at equal total prefill, generation and communication budgets. Maintain AND/OR dependency frontier and verify the assembled path forward; reserve formatted context overhead and measure unique coverage rather than nominal sum of overlapping shards.",
+    "Separate authorization to inspect a shard from authorization to disclose query content, existence, locators, excerpts or derived results. Check both dispatch and reply against recipient and purpose; when existence itself is protected, use a policy-neutral unavailable response rather than YES/NO. Consider timing, routing metadata and cumulative adaptive queries; do not claim noninterference from status equality alone."
   ],
   "uses": [
     "ALG-0008",
@@ -31,13 +32,15 @@
   "evidence": [
     "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md",
     "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/dialogue-feedback-retrospective.md",
-    "https://github.com/denis-linux/research/blob/main/studies/distributed-context-and-minimal-state-change/record.json"
+    "https://github.com/denis-linux/research/blob/main/studies/distributed-context-and-minimal-state-change/record.json",
+    "https://github.com/denis-linux/research/blob/main/studies/distributed-context-and-minimal-state-change/privacy-aware-query-fixtures.json"
   ],
   "specification": "https://github.com/denis-linux/AGI/blob/main/OUT_OF_CORE_EXPERIENCE_LEARNING.md",
   "provenance": " 2026-12-17: qualitative FNA dialogue audit; candidate refinement, no independent efficacy measurement.; 2026-12-17 candidate refinement from https://github.com/denis-linux/research/blob/main/studies/agi-methodology-evolution-2026-12-17/README.md; independent evaluation pending.; 2026-12-17 dialogue retrospective candidate refinement, no independent efficacy test.",
   "test_plan": [
     "Replay a truncated conversation with a reported benchmark but no raw log, a reconstructed fixture, a missing index entry and concurrent repository edits. Require explicit partial coverage, no promotion of report-only results, no duplicate record and verified destination readback.",
     "Compare no-memory, whole-chat summary, chronological replay, shuffled replay and frozen memory on independent tasks; ablate feedback classification and retrieval; measure transfer, repeated errors, total token/time cost and regression.",
-    "Test synthetic multi-shard AND/OR evidence chains with absent, inaccessible, contradictory and rare facts; compare ordinary RAG, graph retrieval without agents, agent retrieval without dependency frontier and combined approach, including probe versus one-shot cost."
+    "Test synthetic multi-shard AND/OR evidence chains with absent, inaccessible, contradictory and rare facts; compare ordinary RAG, graph retrieval without agents, agent retrieval without dependency frontier and combined approach, including probe versus one-shot cost.",
+    "Synthetic protected-present/protected-absent pair: read-only policy distinguishes existence; response-aware status does not, while authorized YES/NO controls remain. Extend to timing, metadata and adaptive query combinations; full validation pending."
   ]
 }
