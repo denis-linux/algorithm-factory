@@ -15,7 +15,8 @@
     "минимизируй последовательность",
     "установи механизм и отличи дефект от полезного свойства",
     "проверь безопасность, допустимость и полезность",
-    "сохрани воспроизводимый маршрут либо отчёт о дефекте"
+    "сохрани воспроизводимый маршрут либо отчёт о дефекте",
+    "Before promoting an anomaly, independently classify it as measurement artifact, defect, contract-preserving opportunity or unresolved. Minimize reproduction, test alternative causes and enforce frozen invariants. Route defects to regression tests, opportunities to transfer, and unknown cases to isolation; never use unauthorized bypasses."
   ],
   "uses": [
     "ALG-0016",
@@ -29,5 +30,11 @@
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
   "specification": "https://github.com/denis-linux/methodology/blob/main/system-glitch-discovery.md",
   "example": "В собственной игре сравнить два разрешённых маршрута к цели, найти лишний переход и проверить более короткий маршрут на разных начальных состояниях.",
-  "validation": "Измерять покрытие состояний, уникальные воспроизводимые аномалии, длину маршрута, регрессии. Только собственные или явно разрешённые среды; не обходить права, защиту, оплату или правила других систем. Ошибка может требовать исправления, а не использования."
+  "validation": "Измерять покрытие состояний, уникальные воспроизводимые аномалии, длину маршрута, регрессии. Только собственные или явно разрешённые среды; не обходить права, защиту, оплату или правила других систем. Ошибка может требовать исправления, а не использования.",
+  "test_plan": [
+    "Внести в игрушечный автомат артефакт счётчика, реальный короткий маршрут и нарушение инварианта; сравнить отбор по скорости и классификацию по контракту."
+  ],
+  "sources": [
+    "https://github.com/denis-linux/research/blob/main/studies/recursive-improvement-dialogue-mining/goal-operator-feedback.md"
+  ]
 }
