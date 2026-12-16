@@ -17,7 +17,8 @@
     "Keep source coverage by revision and inspected ranges; if retrieval is truncated, re-fetch bounded sections and mark remaining gaps. Distinguish reported numerical claims, analytic calculations, measured results and actual negative experiments; preserve missing raw evidence explicitly. Verify each committed artifact by content readback.",
     "Reconcile original artifact manifest against existing canonical records; store only missing evidence or reference prior records. Keep archive fingerprint, allowlisted raw samples and reproducible transformations; exclude local paths, private logs and secrets.",
     "Check every requested deliverable by reading target branch; distinguish verified persistence from execution, correctness and rendering; preserve next-action dependencies and blocked status.",
-    "For multi-study research memory, reconcile stable study IDs across actual directories, index, pending task queues and checkpoints; preserve unrelated pending tasks when adding a study. Distinguish an indexed subset from complete repository coverage."
+    "For multi-study research memory, reconcile stable study IDs across actual directories, index, pending task queues and checkpoints; preserve unrelated pending tasks when adding a study. Distinguish an indexed subset from complete repository coverage.",
+    "Reconcile actual study inventory with index and classify unindexed records; preserve unrelated study checkpoints using study-local continuation. On stale SHA or occupied ID, refresh and merge unrelated entries, retry within budget; never overwrite another writer's work."
   ],
   "uses": [
     "ALG-0008",
@@ -32,14 +33,16 @@
     "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md",
     "https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/record.json",
     "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/record.json",
-    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/record.json"
+    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/record.json",
+    "https://github.com/denis-linux/research/blob/main/studies/algorithm-library-evolution/record.json"
   ],
   "specification": "COPY_RUN_FEEDBACK.md",
   "test_plan": [
     "Replay missing file, wrong content at expected path, missing index, and unchanged-state fixtures; require detection of all seeded failures and no duplicate mutation.",
     "Inject overwritten refs, missing external payload and inaccessible optional resource; verify old and current state reconstruction or report exact coverage gap.",
     "Replay an oversized source and a theoretical bandwidth calculation: recover missing ranges or mark partial, retain assumptions and never label a calculation as a physical measurement.",
-    "Add a new study to a fixture with existing pending tasks and an unindexed study; require no lost tasks, no duplicate IDs and explicit index coverage gap."
+    "Add a new study to a fixture with existing pending tasks and an unindexed study; require no lost tasks, no duplicate IDs and explicit index coverage gap.",
+    "Inject stale SHA, occupied ID, orphan study and unrelated active checkpoint; require no lost entries, no overwritten checkpoint and idempotent replay."
   ],
   "provenance": "; 2026-12-17 qualitative experience audit, candidate refinement only, independent efficacy untested. 2026-12-17: qualitative FNA dialogue audit; candidate refinement, no independent efficacy measurement."
 }
