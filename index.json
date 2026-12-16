@@ -95,6 +95,11 @@
       "id": "ALG-0018",
       "name": "scientific_novelty_algorithm",
       "path": "algorithms/ALG-0018.json"
+    },
+    {
+      "id": "ALG-0019",
+      "name": "infinite_response_generation",
+      "path": "algorithms/ALG-0019.json"
     }
   ]
 }
