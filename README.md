@@ -1,7 +1,7 @@
 # algorithm-factory
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 52 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 53 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
@@ -58,3 +58,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [ALG-0050 — novelty_method_meta_evolution](algorithms/ALG-0050.json): Orchestrate recursive improvement of methods for scientific discovery. [Methodology](https://github.com/denis-linux/methodology/blob/main/novelty-method-meta-evolution.md). Unvalidated.
 
 - [Object Information Decoding (OID/1)](OBJECT_INFORMATION_DECODING.md): active observation, competing hypotheses, validated feature-state mapping. [ALG-0051](algorithms/ALG-0051.json). Unvalidated.
+
+- [Unknown Language and Signal Discovery (ULSD/1)](UNKNOWN_LANGUAGE_DISCOVERY.md): statistical learning, grounding, active observation and verification. [ALG-0052](algorithms/ALG-0052.json). Unvalidated.
