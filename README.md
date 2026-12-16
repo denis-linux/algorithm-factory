@@ -1,7 +1,7 @@
 # algorithm-factory
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 46 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 47 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
@@ -47,3 +47,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Универсальное преобразование систем (ALG-0045)](algorithms/ALG-0045.json) — Композиция декомпозиции, выбора цели, поиска алгоритмов и проверенного преобразования.
 
 Цель → подбор алгоритма → исполнение → независимая проверка → исправление причины → сохранение опыта. Статус: спецификации, экспериментальные измерения отсутствуют.
+
+- [Universal Lifehack Discovery (ULH/1)](UNIVERSAL_LIFEHACK_DISCOVERY.md): cross-domain practical optimization, verified net benefit and lawful income-process improvement. [ALG-0046](algorithms/ALG-0046.json). Unvalidated.
