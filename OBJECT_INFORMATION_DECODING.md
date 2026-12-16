@@ -23,3 +23,6 @@ while budget_remaining() and not sufficient(evidence):
 return validated_mapping_or_UNKNOWN()
 ```
 Пример: рельеф, минеральные зерна и слои камня помогают сформулировать гипотезы о его формировании; не дают ответа о личных событиях. Сопоставление с независимым эталоном обязательно. Научные основания: active perception, information theory, semiotics, inverse problems, symbolic regression, SINDy. Не обещать применимость любого метода к любому объекту. Для проверки A — один ракурс; B — фиксированные ракурсы; C — активный выбор измерения при равном бюджете. Метрики: точность, ложные интерпретации, калибровка и стоимость. Эксперименты еще не проводились.
+
+## Extension
+Use [ULSD/1](UNKNOWN_LANGUAGE_DISCOVERY.md) (ALG-0052) for learning recurring units and grounded mappings across contexts; OID remains the active observation module.
