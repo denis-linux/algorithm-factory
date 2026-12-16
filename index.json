@@ -235,6 +235,11 @@
       "id": "ALG-0046",
       "name": "universal_lifehack_discovery",
       "path": "algorithms/ALG-0046.json"
+    },
+    {
+      "id": "ALG-0047",
+      "name": "football_scoring_deviation_hypothesis",
+      "path": "algorithms/ALG-0047.json"
     }
   ]
 }
