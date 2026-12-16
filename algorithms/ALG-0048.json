@@ -1,0 +1,27 @@
+{
+  "id": "ALG-0048",
+  "name": "novelty_method_corpus_mining",
+  "goal": "Collect and normalize documented methods of creating scientific novelty",
+  "preconditions": [
+    "authorized sources",
+    "independent evaluation criteria",
+    "bounded budget"
+  ],
+  "steps": [
+    "Search video lectures books dissertations papers interviews patents and code with logged queries",
+    "Extract explicit procedures and reconstruct documented paths separately from hypotheses",
+    "Normalize contracts and deduplicate mechanisms",
+    "Measure source coverage and stop at budget or saturation",
+    "Send catalog to independent evaluation"
+  ],
+  "uses": [
+    "ALG-0011",
+    "ALG-0007",
+    "ALG-0032",
+    "ALG-0036"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User concept; specialization and composition of existing discovery methods; no novelty claim",
+  "specification": "https://github.com/denis-linux/methodology/blob/main/novelty-method-corpus-mining.md"
+}
