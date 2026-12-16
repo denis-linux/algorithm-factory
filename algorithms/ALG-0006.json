@@ -11,15 +11,18 @@
     "filter by preconditions",
     "rank by evidence",
     "test",
-    "When candidates have different strengths by workload phase, measure conditional cost/quality surfaces and derive switching boundaries rather than a universal rank. Include no-use and fallback, actual residual capacity, coordination cost, and uncertainty. Compare tuned and matched-budget baselines; require end-to-end holdout before deployment."
+    "When candidates have different strengths by workload phase, measure conditional cost/quality surfaces and derive switching boundaries rather than a universal rank. Include no-use and fallback, actual residual capacity, coordination cost, and uncertainty. Compare tuned and matched-budget baselines; require end-to-end holdout before deployment.",
+    "For multi-objective human decisions, retain no-change and unknown effects, hard constraints and non-dominated alternatives; separate setup, first-run, repeated and maintenance costs. If uncertainty can reverse choice, consider a bounded reversible information-gathering test. Freeze predictions before execution; compare actual outcomes and calibrate on held-out tasks. Test combined candidates factorially instead of adding scores. Present concise decision packet with expandable evidence; ask only unresolved preference."
   ],
   "uses": [],
   "status": "seed_unvalidated",
   "evidence": [
-    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/deep-mechanisms.json"
+    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/deep-mechanisms.json",
+    "https://github.com/denis-linux/research/tree/main/studies/agi-engineering-progress-map"
   ],
   "provenance": "curated initial seed; no novelty claim",
   "test_plan": [
-    "Replay short ASM measurements: derive illustrative G/P=4.60088 for ASM4 vs llama8; do not promote as runtime threshold until matched-work holdout. Test a shared-resource counterexample where residual configured threads do not improve aggregate throughput."
+    "Replay short ASM measurements: derive illustrative G/P=4.60088 for ASM4 vs llama8; do not promote as runtime threshold until matched-work holdout. Test a shared-resource counterexample where residual configured threads do not improve aggregate throughput.",
+    "Compare ordinary advice vs vector decision packet vs packet with information gate on matched tasks; measure human time, constraint violations, regret and prediction error. Test baseline/A/D/A+D interaction and unknown-effect counterexample. No empirical result yet."
   ]
 }
