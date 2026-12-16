@@ -41,3 +41,6 @@ For large corpus ingestion and skill learning use ALG-0054; preserve originals, 
 
 ## Primary entrypoints
 Read CREATE-ALGORITHM.md and IMPROVE-ALGORITHM.md before any creation/improvement session. Use full index as searchable pool, preserve JSON canonical records and independent evaluator. Resume from checkpoint within authorized budget.
+
+
+Use ALG-0062 to coordinate ALG-0055–0061; distinguish physical structure from language and require independent grounding.
