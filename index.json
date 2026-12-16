@@ -380,6 +380,11 @@
       "id": "ALG-0075",
       "name": "deep_structural_analysis",
       "path": "algorithms/ALG-0075.json"
+    },
+    {
+      "id": "ALG-0076",
+      "name": "recursive_conceptual_crossover",
+      "path": "algorithms/ALG-0076.json"
     }
   ]
 }
