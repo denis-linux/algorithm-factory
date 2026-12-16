@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0015",
+  "name": "memoization",
+  "goal": "memoization",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Define complete key",
+    "check cache",
+    "compute on miss",
+    "store with invalidation"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
