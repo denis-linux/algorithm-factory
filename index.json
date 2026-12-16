@@ -190,6 +190,11 @@
       "id": "ALG-0037",
       "name": "impossibility_to_possibility",
       "path": "algorithms/ALG-0037.json"
+    },
+    {
+      "id": "ALG-0038",
+      "name": "goal_persistence_and_execution_control",
+      "path": "algorithms/ALG-0038.json"
     }
   ]
 }
