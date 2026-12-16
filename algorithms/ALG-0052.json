@@ -1,0 +1,38 @@
+{
+  "id": "ALG-0052",
+  "name": "unknown_language_signal_discovery",
+  "goal": "Learn testable structure and grounded meanings or physical states from unfamiliar signals",
+  "preconditions": [
+    "concrete observable question",
+    "authorized data and measurements",
+    "independent anchors or explicit uncertainty",
+    "bounded budget"
+  ],
+  "steps": [
+    "Define target and collect multimodal observations via OID",
+    "Test structure against noise baseline",
+    "Segment discrete signals or extract continuous features",
+    "Compare noise physical process code and communication hypotheses",
+    "Ground candidate units in independent contexts and reference data",
+    "Infer transition rules or physical models",
+    "Choose informative observation and update competing hypotheses",
+    "Validate on holdout and negative controls",
+    "Store conditional mappings or UNKNOWN",
+    "Transfer validated mechanisms and checkpoint"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0011",
+    "ALG-0027",
+    "ALG-0029",
+    "ALG-0032",
+    "ALG-0033",
+    "ALG-0036",
+    "ALG-0049",
+    "ALG-0051"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User concept; synthesis of infant statistical learning, grounding, decipherment and physical system identification; no novelty claim",
+  "specification": "UNKNOWN_LANGUAGE_DISCOVERY.md"
+}
