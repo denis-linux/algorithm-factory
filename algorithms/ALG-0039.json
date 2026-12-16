@@ -26,9 +26,14 @@
     "ALG-0008"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    {
+      "source": "https://github.com/denis-linux/research/blob/main/studies/local-tool-routing-and-passage-retrieval/README.md",
+      "scope": "Observed failure mode and diagnostic fixture; plan-first improvement remains untested."
+    }
+  ],
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
   "specification": "https://github.com/denis-linux/methodology/blob/main/weak-neural-network-improvement.md",
   "example": "Вопрос о неизвестном факте: вместо догадки план требует поиска источника и проверки цитаты; если источника нет, сообщить неопределённость. Для арифметики вызвать калькулятор.",
-  "validation": "Сравнить прямой ответ, plan-first, plan+retrieval, plan+tools, plan+verification, накопление опыта на одной модели и одинаковом бюджете; измерять точность, неподтверждённые утверждения, завершение, latency, токены и стоимость. План не гарантирует правильность, малой модели может понадобиться внешний контроллер или специалист."
+  "validation": "Сравнить прямой ответ, plan-first, plan+retrieval, plan+tools, plan+verification, накопление опыта на одной модели и одинаковом бюджете; измерять точность, неподтверждённые утверждения, завершение, latency, токены и стоимость. План не гарантирует правильность, малой модели может понадобиться внешний контроллер или специалист. Для маршрутизатора фиксируй парные запросы при смене каталога. Отдельно оцени поддерживаемые действия, отказ, валидность аргумента, успех вызова и семантический результат. Отказ валидатора после ошибочного выбора остаётся ошибкой маршрутизации. Детерминированный smoke-тест не учитывай в точности модели."
 }
