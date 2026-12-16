@@ -11,12 +11,17 @@
     "test held-out cases; when a candidate is selected by a simulator or proxy, test with an independent evaluator that does not merely recompute the selection score. Include a counterexample where the proxy improves but the end-to-end objective worsens.",
     "record failures and costs; report missing primary evidence and prohibit promotion from summary or analytic prediction to measured result.",
     "For performance comparisons, retain primary samples at original precision and timing units, record workload/seed/cache/timed-pass equivalence, and distinguish matched-resource from separately tuned best-vs-best baselines. Do not rank unmatched workloads as equivalent; verify quality and end-to-end/concurrent benefit before assigning a component role.",
-    "For artifact-backed claims, reopen original bytes when accessible, hash and allowlist public fields, independently recompute aggregates and explicitly label source coverage. For copied documentation verify target canonical invariants, dependencies and rendering separately from successful Git write."
+    "For artifact-backed claims, reopen original bytes when accessible, hash and allowlist public fields, independently recompute aggregates and explicitly label source coverage. For copied documentation verify target canonical invariants, dependencies and rendering separately from successful Git write.",
+    "For artifact mapping and capability-policy validation, check semantic field alignment against named source sections, not only JSON shape, count or data type. Keep limitations, validation plan and observed results separate. Test field swaps even when every field remains syntactically valid. For policy boundaries, evaluate reachable helper dependencies and their actual execution types and permissions (including indirect calls); an opaque or unknown dependency is unverified, not automatically compliant. Distinguish an explicitly permitted escalation from hidden delegation."
   ],
   "uses": [],
   "status": "seed_unvalidated",
   "evidence": [
-    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/record.json"
+    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/record.json",
+    {
+      "source": "https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/second-pass.md",
+      "scope": "Observed semantic field mapping defect; proposed broader validation, independent efficacy untested."
+    }
   ],
   "provenance": "curated initial seed; no novelty claim; candidate refinement from https://github.com/denis-linux/research/blob/main/studies/agi-autonomous-scaling/record.json (independent efficacy test pending)",
   "regression_tests": [
