@@ -12,7 +12,8 @@
     "Fit competing symbolic statistical and physical models",
     "Simulate and compare unseen observations",
     "Use safe interventions to distinguish alternatives",
-    "Register conditional mechanism and limitations"
+    "Register conditional mechanism and limitations",
+    "When reconstructing from a known end and explicit start, distinguish mandatory conjunctive prerequisites from alternative routes and chronological links from material or causal dependencies. Turn each unresolved required input into a scoped research question; represent cycles with explicit prior state or initial conditions and verify the reconstructed route forward without assuming the actual historical path is unique."
   ],
   "uses": [
     "ALG-0033",
@@ -20,6 +21,11 @@
     "ALG-0053"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/distributed-context-and-minimal-state-change/record.json"
+  ],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md",
+  "test_plan": [
+    "Use hidden-edge graphs with AND/OR branches, cyclic initial states and coincident chronology; compare linear reconstruction with typed dependency frontier and forward validation."
+  ]
 }
