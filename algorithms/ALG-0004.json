@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0004",
+  "name": "constraint_elimination",
+  "goal": "constraint elimination",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Identify blocker",
+    "find cause",
+    "search alternatives",
+    "test"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
