@@ -32,3 +32,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Cross-disciplinary Algorithm Mining](CROSS_DISCIPLINARY_ALGORITHM_MINING.md) — ALG-0036.
 
 - [Impossibility-to-Possibility](IMPOSSIBILITY_TO_POSSIBILITY.md) — ALG-0037.
+
+- [Goal Persistence and Execution Control (GPEC/1)](GOAL_PERSISTENCE_AND_EXECUTION_CONTROL.md): verified completion, bounded corrective feedback and authorized escalation. [ALG-0038](algorithms/ALG-0038.json). Unvalidated.
