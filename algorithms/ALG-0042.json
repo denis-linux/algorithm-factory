@@ -1,0 +1,33 @@
+{
+  "id": "ALG-0042",
+  "name": "recursive_intelligence_improvement",
+  "goal": "Использовать проверенный опыт, генерацию алгоритмов и независимую оценку для улучшения системы без обязательного изменения весов.",
+  "preconditions": [
+    "Задачи, библиотека, контроллер, baseline, независимые тесты, бюджет",
+    "Frozen acceptance criteria, authorized scope and bounded resources"
+  ],
+  "steps": [
+    "Выбери дефицит способности",
+    "загрузи релевантные алгоритмы",
+    "создай план и выполни",
+    "проверь результат",
+    "локализуй причину ошибок",
+    "создай альтернативные алгоритмы",
+    "оцени на независимых задачах при равном бюджете",
+    "сохрани улучшение и версии или откати",
+    "поставь следующую цель или метазадачу",
+    "checkpoint и остановка по бюджету"
+  ],
+  "uses": [
+    "ALG-0017",
+    "ALG-0028",
+    "ALG-0031",
+    "ALG-0008"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
+  "specification": "https://github.com/denis-linux/methodology/blob/main/recursive-intelligence-improvement.md",
+  "example": "После ошибок маленькой LLM добавить проверяемый retrieval и затем проверить перенос на новые вопросы, а не только исходный пример.",
+  "validation": "Сравнить V0 direct, V1 planning, V2 library, V3 verification, V4 discovery, V5 recursive на held-out задачах. Не обещать бесконечный рост; оценщик и права неизменяемы."
+}
