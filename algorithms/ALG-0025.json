@@ -1,0 +1,22 @@
+{
+  "id": "ALG-0025",
+  "name": "skill_compression",
+  "goal": "Reduce skill representation cost",
+  "preconditions": [
+    "versioned skill and tests"
+  ],
+  "steps": [
+    "Identify redundant instructions",
+    "Compress while retaining constraints",
+    "Compare held-out execution and token cost",
+    "Accept or revert"
+  ],
+  "uses": [
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
