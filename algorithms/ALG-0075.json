@@ -18,7 +18,8 @@
     "Compare counterfactual removal and reordering as heuristics",
     "Change representation until additional grounded explanatory gain stops",
     "Independently critique evidence, type fidelity and alternatives; revise within budget",
-    "Return concise evidence-backed answer or uncertainty; archive trace and regressions"
+    "Return concise evidence-backed answer or uncertainty; archive trace and regressions",
+    "Annotate transition triples (state before, action, state after), changes of goal, resource and evidence class; distinguish known-at-time from hindsight. Examine marginal resource effects, residual feasible actions, negative-result repurposing, representation drift and the human feedback boundary. Search across operation/component/system/workflow/meta levels; test composite candidates against constituent and simple baselines."
   ],
   "uses": [
     "ALG-0001",
@@ -33,11 +34,13 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [
-    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/hidden-mechanisms.md"
+    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/hidden-mechanisms.md",
+    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/deep-mechanisms.json"
   ],
   "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim",
   "specification": "DEEP_STRUCTURAL_ANALYSIS.md",
   "test_plan": [
-    "Replay synthetic histories with identical final symptoms but different missing transitions; compare localization against final-state-only analysis, include legitimate repeated verification as a negative control."
+    "Replay synthetic histories with identical final symptoms but different missing transitions; compare localization against final-state-only analysis, include legitimate repeated verification as a negative control.",
+    "Compare final-only versus full-trace extraction on independent annotated histories; reject invented causal links, duplicate mechanisms and unvalidated transfer."
   ]
 }
