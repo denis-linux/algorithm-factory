@@ -21,3 +21,8 @@ When given before/after states, use ALG-0034 and DIFFERENTIAL_ALGORITHM_EXTRACTI
 For scientific algorithm acquisition and cross-algorithm transfer, use ALG-0036 and CROSS_DISCIPLINARY_ALGORITHM_MINING.md. Preserve provenance, licenses and independent evaluation.
 
 For incomplete delegated tasks, use ALG-0038 and GOAL_PERSISTENCE_AND_EXECUTION_CONTROL.md: verify completion, diagnose gaps, retry within budget, respect permissions and escalate through approved channels. Never treat acknowledgement as completion.
+
+
+## Goal-directed fundamental improvement / Целевое фундаментальное улучшение (16.12.2026)
+
+For a user task, use ALG-0039 to generate a short executable plan before action and diagnose causal failures. Use ALG-0043 to unwrap the system backward to operations and goal, ALG-0044 to route the transformation intention to explicit metrics and operators, ALG-0045 to compose the full cycle. ALG-0040 and ALG-0041 discover and transfer mechanisms only in authorized environments. ALG-0042 orchestrates bounded recursive improvement. Retrieve their canonical records via index.json; reuse existing skills, preserve invariants and independently test; unvalidated seeds are not verified skills.
