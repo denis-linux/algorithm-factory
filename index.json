@@ -240,6 +240,21 @@
       "id": "ALG-0047",
       "name": "football_scoring_deviation_hypothesis",
       "path": "algorithms/ALG-0047.json"
+    },
+    {
+      "id": "ALG-0048",
+      "name": "novelty_method_corpus_mining",
+      "path": "algorithms/ALG-0048.json"
+    },
+    {
+      "id": "ALG-0049",
+      "name": "novelty_method_plateau_transfer",
+      "path": "algorithms/ALG-0049.json"
+    },
+    {
+      "id": "ALG-0050",
+      "name": "novelty_method_meta_evolution",
+      "path": "algorithms/ALG-0050.json"
     }
   ]
 }
