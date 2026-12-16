@@ -1,0 +1,37 @@
+{
+  "id": "ALG-0038",
+  "name": "goal_persistence_and_execution_control",
+  "goal": "Maintain authorized task ownership until verified completion or explicit terminal status",
+  "preconditions": [
+    "explicit goal and acceptance criteria",
+    "authorized executor and escalation route",
+    "bounded attempts and deadline"
+  ],
+  "steps": [
+    "Freeze task contract and ownership",
+    "Submit concrete request with evidence",
+    "Verify outcome against acceptance criteria",
+    "Diagnose exact gap without assuming motives",
+    "Select bounded corrective action or authorized escalation",
+    "Deduplicate and respect deadlines, refusal and permissions",
+    "Reassign or stop on plateau",
+    "Record verified completion or explicit blocker and evidence"
+  ],
+  "uses": [
+    "ALG-0004",
+    "ALG-0006",
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0010",
+    "ALG-0016",
+    "ALG-0020",
+    "ALG-0027",
+    "ALG-0028",
+    "ALG-0037"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "Generalized user experience; no novelty or performance claim",
+  "specification": "GOAL_PERSISTENCE_AND_EXECUTION_CONTROL.md"
+}
