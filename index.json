@@ -90,6 +90,11 @@
       "id": "ALG-0017",
       "name": "meta_improvement",
       "path": "algorithms/ALG-0017.json"
+    },
+    {
+      "id": "ALG-0018",
+      "name": "scientific_novelty_algorithm",
+      "path": "algorithms/ALG-0018.json"
     }
   ]
 }
