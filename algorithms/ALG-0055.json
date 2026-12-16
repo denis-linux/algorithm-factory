@@ -1,0 +1,23 @@
+{
+  "id": "ALG-0055",
+  "name": "universal_representation",
+  "goal": "Represent observable systems as measurable data",
+  "preconditions": [
+    "authorized observations",
+    "bounded resources",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Define question and measurement channels",
+    "Preserve raw observations units uncertainty and provenance",
+    "Encode spatial temporal and relational features",
+    "Compare representations on held-out prediction"
+  ],
+  "uses": [
+    "ALG-0051",
+    "ALG-0053"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+}
