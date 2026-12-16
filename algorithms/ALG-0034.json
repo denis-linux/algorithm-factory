@@ -1,0 +1,35 @@
+{
+  "id": "ALG-0034",
+  "name": "differential_algorithm_extraction",
+  "goal": "Infer and validate transferable transformations from before and after states",
+  "preconditions": [
+    "comparable states or explicitly independent samples",
+    "quality criteria",
+    "authorized data"
+  ],
+  "steps": [
+    "Align states and measure quality",
+    "Extract structural and semantic differences",
+    "Generate competing transformation hypotheses",
+    "Reverse plan and replay candidates",
+    "Ablate and validate causal contributions",
+    "Generalize supported operator with constraints",
+    "Assimilate and deduplicate",
+    "Apply operator via algorithm improver and test transfer",
+    "Checkpoint and improve extractor"
+  ],
+  "uses": [
+    "ALG-0003",
+    "ALG-0005",
+    "ALG-0008",
+    "ALG-0012",
+    "ALG-0021",
+    "ALG-0030",
+    "ALG-0032",
+    "ALG-0033"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "DIFFERENTIAL_ALGORITHM_EXTRACTION.md",
+  "provenance": "User before/after concept; no novelty claim"
+}
