@@ -8,7 +8,7 @@
   ],
   "steps": [
     "Определи цель и критерии",
-    "найди готовые алгоритмы",
+    "найди готовые алгоритмы; before increasing model capability, partition the task into deterministic operations, evidence retrieval and residual uncertain decisions. Reuse verified tools and measure the residual capability requirement; preserve fallback for unsupported cases.",
     "составь план с входами, действиями, зависимостями и проверками",
     "проверь план на пропуски",
     "исполни шаги с внешними инструментами",
@@ -30,10 +30,14 @@
     {
       "source": "https://github.com/denis-linux/research/blob/main/studies/local-tool-routing-and-passage-retrieval/README.md",
       "scope": "Observed failure mode and diagnostic fixture; plan-first improvement remains untested."
+    },
+    {
+      "source": "https://github.com/denis-linux/research/blob/main/studies/agi-autonomous-scaling/hidden-mechanisms.md",
+      "scope": "H1 qualitative reconstruction; factorial experiment pending"
     }
   ],
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
   "specification": "https://github.com/denis-linux/methodology/blob/main/weak-neural-network-improvement.md",
   "example": "Вопрос о неизвестном факте: вместо догадки план требует поиска источника и проверки цитаты; если источника нет, сообщить неопределённость. Для арифметики вызвать калькулятор.",
-  "validation": "Сравнить прямой ответ, plan-first, plan+retrieval, plan+tools, plan+verification, накопление опыта на одной модели и одинаковом бюджете; измерять точность, неподтверждённые утверждения, завершение, latency, токены и стоимость. План не гарантирует правильность, малой модели может понадобиться внешний контроллер или специалист. Для маршрутизатора фиксируй парные запросы при смене каталога. Отдельно оцени поддерживаемые действия, отказ, валидность аргумента, успех вызова и семантический результат. Отказ валидатора после ошибочного выбора остаётся ошибкой маршрутизации. Детерминированный smoke-тест не учитывай в точности модели."
+  "validation": "Сравнить прямой ответ, plan-first, plan+retrieval, plan+tools, plan+verification, накопление опыта на одной модели и одинаковом бюджете; измерять точность, неподтверждённые утверждения, завершение, latency, токены и стоимость. План не гарантирует правильность, малой модели может понадобиться внешний контроллер или специалист. Для маршрутизатора фиксируй парные запросы при смене каталога. Отдельно оцени поддерживаемые действия, отказ, валидность аргумента, успех вызова и семантический результат. Отказ валидатора после ошибочного выбора остаётся ошибкой маршрутизации. Детерминированный smoke-тест не учитывай в точности модели. Factorial comparison of model size × task environment (with/without verified tools and retrieval), fixed held-out tasks and quality; include total memory, energy, latency, fallback and tool failure costs. Do not infer reduced required intelligence from weight size alone."
 }
