@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0010",
+  "name": "feedback",
+  "goal": "feedback",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Measure baseline",
+    "propose bounded change",
+    "compare",
+    "retain or revert"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
