@@ -17,3 +17,7 @@ https://github.com/denis-linux/methodology/blob/main/recursive-incremental-devel
 https://github.com/denis-linux/algorithmic-ai/blob/main/algorithm-improvement.md
 FunSearch https://www.nature.com/articles/s41586-023-06924-6 ; AlphaDev https://www.nature.com/articles/s41586-023-06004-9 ; TheAlgorithms/Python — внешний каталог, не проверенная библиотека.
 Статус: спецификация, не работающий автономный контроллер.
+
+## Fundamental reuse-first optimization policy / RFO/1
+**НЕТ СМЫСЛА НИЧЕГО ДЕЛАТЬ С НУЛЯ. БЕРИ ГОТОВОЕ И ОПТИМИЗИРУЙ ПОД СВОИ НУЖДЫ, ПАРАМЕТРЫ И ЖЕЛЕЗО.**
+Use [ALG-0079](algorithms/ALG-0079.json) and [RFO specification](REUSE_FIRST_OPTIMIZATION.md) before proposing new implementation or optimization. Search full solutions, built-in settings and external ready-made mechanisms, then configure, replace or compose; write only justified missing code. Search recursively for integration tasks within budget. Measure causal bottlenecks on actual hardware and validate end-to-end gains at matched quality; respect licenses, security and constraints. A failed search is not proof of novelty or impossibility. Preserve baseline and rollback.
