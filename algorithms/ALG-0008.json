@@ -9,10 +9,18 @@
   "steps": [
     "Freeze baseline and success criteria; freeze evidence class and artifact manifest (analytic derivation, simulation, measured runtime, or summary).",
     "test held-out cases; when a candidate is selected by a simulator or proxy, test with an independent evaluator that does not merely recompute the selection score. Include a counterexample where the proxy improves but the end-to-end objective worsens.",
-    "record failures and costs; report missing primary evidence and prohibit promotion from summary or analytic prediction to measured result."
+    "record failures and costs; report missing primary evidence and prohibit promotion from summary or analytic prediction to measured result.",
+    "For performance comparisons, retain primary samples at original precision and timing units, record workload/seed/cache/timed-pass equivalence, and distinguish matched-resource from separately tuned best-vs-best baselines. Do not rank unmatched workloads as equivalent; verify quality and end-to-end/concurrent benefit before assigning a component role.",
+    "For artifact-backed claims, reopen original bytes when accessible, hash and allowlist public fields, independently recompute aggregates and explicitly label source coverage. For copied documentation verify target canonical invariants, dependencies and rendering separately from successful Git write."
   ],
   "uses": [],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "provenance": "curated initial seed; no novelty claim; candidate refinement from https://github.com/denis-linux/research/blob/main/studies/agi-autonomous-scaling/record.json (independent efficacy test pending)"
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/record.json"
+  ],
+  "provenance": "curated initial seed; no novelty claim; candidate refinement from https://github.com/denis-linux/research/blob/main/studies/agi-autonomous-scaling/record.json (independent efficacy test pending)",
+  "regression_tests": [
+    "Replay ASM samples: distinguish +44.84% at 18 threads from +3.175% best-vs-best; flag 63 vs 64 timed passes and different batching; reject universal speedup or CPU-time reduction from thread counts.",
+    "Replay source artifact unavailable, rounded summary, private path and stale SVG label fixtures; reject unsupported measurement, retain original numeric precision, omit private fields and flag invariant violation. Independent transfer tests pending."
+  ]
 }
