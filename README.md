@@ -15,3 +15,5 @@ AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorith
 - [ALGORITHM_CREATOR.md](ALGORITHM_CREATOR.md): goal, retrieval, composition, independent validation and registration.
 - [ALGORITHM_IMPROVER.md](ALGORITHM_IMPROVER.md): iterative improvement, geometric compounding hypothesis, plateau escape and meta-improvement.
 Read both before creating or improving algorithms. JSON remains canonical for algorithm records; these files specify the orchestration protocol. External bounded controller required.
+
+- [ALGORITHM_ASSIMILATOR.md](ALGORITHM_ASSIMILATOR.md): read, normalize, rehearse, link, independently test and load algorithm skills. Use before creation or improvement; retain source records and load relevant skills on demand.
