@@ -10,7 +10,8 @@
     "Estimate acquisition cost",
     "Select diverse high-value sources",
     "Measure realized benefit",
-    "Before requesting new experience, identify competing feasible decisions and predict which possible observations would change the selected action. Prefer authorized retrieval; rank discriminating observations by expected reduction in decision loss minus total acquisition and evaluation cost, or scenario-based ordinal estimates when probabilities are unavailable. Preserve mandatory safety and permission checks regardless of estimated value; stop asking when additional information cannot materially change the authorized decision."
+    "Before requesting new experience, identify competing feasible decisions and predict which possible observations would change the selected action. Prefer authorized retrieval; rank discriminating observations by expected reduction in decision loss minus total acquisition and evaluation cost, or scenario-based ordinal estimates when probabilities are unavailable. Preserve mandatory safety and permission checks regardless of estimated value; stop asking when additional information cannot materially change the authorized decision.",
+    "When individual observations have little or zero decision value, consider bounded bundles or contingent sequences of complementary observations before stopping. Estimate joint expected loss reduction minus total cost, compare against singleton selection and keep mandatory checks. Use interaction hints and finite beam/pair search; avoid exhaustive exponential growth. The XOR fixture demonstrates singleton net value -0.1 each versus pair +0.3 under stated synthetic assumptions, not a model benchmark."
   ],
   "uses": [
     "ALG-0006",
@@ -22,10 +23,12 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [
-    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/hidden-mechanisms.md"
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/hidden-mechanisms.md",
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/composition-fixtures.json"
   ],
-  "provenance": "OIE design extension; no novelty or performance claim; 2026-12-17 candidate refinement from deep retrospective, independent efficacy untested.",
+  "provenance": "OIE design extension; no novelty or performance claim; 2026-12-17 candidate refinement from deep retrospective, independent efficacy untested.; anonymized synthetic composition fixtures, logical counterexamples observed; end-to-end efficacy unvalidated.",
   "test_plan": [
-    "Compare relevance-only selection with decision-discriminating selection on synthetic cases with known informative and distractor fields; measure decision accuracy, total cost, unnecessary queries and missed mandatory checks."
+    "Compare relevance-only selection with decision-discriminating selection on synthetic cases with known informative and distractor fields; measure decision accuracy, total cost, unnecessary queries and missed mandatory checks.",
+    "Synthetic XOR exact enumeration: verify singleton rejection, positive pair value, and compare bounded bundle selection with singleton-greedy selection under fixed costs; include independent, redundant and costly bundles."
   ]
 }
