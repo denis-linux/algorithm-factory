@@ -14,7 +14,8 @@
     "выбери алгоритмы по цели",
     "при конфликте целей сохрани Pareto-варианты или запроси приоритет",
     "выполни проверку",
-    "сохрани цель и следующий шаг"
+    "сохрани цель и следующий шаг",
+    "Compress the decision boundary rather than merely shortening the report: filter infeasible and dominated alternatives, execute routine reversible choices within authorized policy, and ask the human only for material unresolved preference conflicts or mandatory approval. Present up to three distinct actionable options plus status quo where relevant; show common metrics, evidence status, uncertainty, reversibility and significant losses. Do not conceal a superior fourth option, manufacture percentages or treat three options as mandatory when fewer suffice."
   ],
   "uses": [
     "ALG-0006",
@@ -27,5 +28,11 @@
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
   "specification": "https://github.com/denis-linux/methodology/blob/main/fundamental-goal-selection.md",
   "example": "Упростить → убрать лишние операции; ускорить → latency; оптимизировать → ресурсы при заданном качестве; улучшить → качество; автоматизировать → ручные шаги; исправить → причина дефекта; расширить → возможности; стабилизировать → воспроизводимость; обучить → перенос навыка; изобрести → новый проверяемый способ.",
-  "validation": "Не считать намерение метрикой само по себе; не менять критерии после теста. Проверять качество, затраты и побочные эффекты."
+  "validation": "Не считать намерение метрикой само по себе; не менять критерии после теста. Проверять качество, затраты и побочные эффекты.",
+  "test_plan": [
+    "Compare full report, fixed A/B/C and adaptive decision interface on frozen alternatives, including dominant, fourth-best and unknown-effect cases; measure decision quality, avoidable interactions, missed alternatives and mandatory approval compliance."
+  ],
+  "sources": [
+    "https://github.com/denis-linux/research/blob/main/studies/recursive-improvement-dialogue-mining/hidden-mechanisms.md"
+  ]
 }
