@@ -1,0 +1,25 @@
+{
+  "id": "ALG-0068",
+  "name": "batch_execution",
+  "goal": "Replace repetitive manual input",
+  "preconditions": [
+    "authorized data and execution",
+    "defined evaluation and bounded resources"
+  ],
+  "steps": [
+    "Collect validated input pairs",
+    "Generate one non-destructive command",
+    "Batch model calls",
+    "Emit structured output and useful errors"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+  ],
+  "specification": "COPY_RUN_FEEDBACK.md"
+}

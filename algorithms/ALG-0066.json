@@ -1,0 +1,25 @@
+{
+  "id": "ALG-0066",
+  "name": "chronological_rolling_forecast",
+  "goal": "Construct past-only rolling forecasts",
+  "preconditions": [
+    "authorized data and execution",
+    "defined evaluation and bounded resources"
+  ],
+  "steps": [
+    "Sort by event date",
+    "Build features using strictly earlier groups",
+    "Predict before appending current group",
+    "Compare windows on identical events"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+  ],
+  "specification": "COPY_RUN_FEEDBACK.md"
+}

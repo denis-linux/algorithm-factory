@@ -1,0 +1,26 @@
+{
+  "id": "ALG-0072",
+  "name": "prospective_forecast_evaluation",
+  "goal": "Evaluate unseen forecast outcomes",
+  "preconditions": [
+    "authorized data and execution",
+    "defined evaluation and bounded resources"
+  ],
+  "steps": [
+    "Verify schedule and actual outcomes independently",
+    "Join frozen predictions to matched events",
+    "Compute MAE RMSE bias and winner accuracy",
+    "Report missing data and uncertainty",
+    "Do not claim profitability from prediction accuracy"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+  ],
+  "specification": "COPY_RUN_FEEDBACK.md"
+}

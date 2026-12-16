@@ -1,0 +1,25 @@
+{
+  "id": "ALG-0070",
+  "name": "git_verified_research_memory",
+  "goal": "Persist verified experiment records",
+  "preconditions": [
+    "authorized data and execution",
+    "defined evaluation and bounded resources"
+  ],
+  "steps": [
+    "Record inputs outputs failures provenance and limitations",
+    "Commit date-based records without secrets",
+    "Read back committed files",
+    "Append outcomes separately; preserve original forecasts"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+  ],
+  "specification": "COPY_RUN_FEEDBACK.md"
+}

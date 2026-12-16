@@ -315,6 +315,56 @@
       "id": "ALG-0062",
       "name": "universal_experience_evolution",
       "path": "algorithms/ALG-0062.json"
+    },
+    {
+      "id": "ALG-0063",
+      "name": "resource_inventory",
+      "path": "algorithms/ALG-0063.json"
+    },
+    {
+      "id": "ALG-0064",
+      "name": "model_smoke_test",
+      "path": "algorithms/ALG-0064.json"
+    },
+    {
+      "id": "ALG-0065",
+      "name": "baseline_statistical_analysis",
+      "path": "algorithms/ALG-0065.json"
+    },
+    {
+      "id": "ALG-0066",
+      "name": "chronological_rolling_forecast",
+      "path": "algorithms/ALG-0066.json"
+    },
+    {
+      "id": "ALG-0067",
+      "name": "checkpoint_regression_comparison",
+      "path": "algorithms/ALG-0067.json"
+    },
+    {
+      "id": "ALG-0068",
+      "name": "batch_execution",
+      "path": "algorithms/ALG-0068.json"
+    },
+    {
+      "id": "ALG-0069",
+      "name": "prospective_prediction_freeze",
+      "path": "algorithms/ALG-0069.json"
+    },
+    {
+      "id": "ALG-0070",
+      "name": "git_verified_research_memory",
+      "path": "algorithms/ALG-0070.json"
+    },
+    {
+      "id": "ALG-0071",
+      "name": "copy_run_feedback",
+      "path": "algorithms/ALG-0071.json"
+    },
+    {
+      "id": "ALG-0072",
+      "name": "prospective_forecast_evaluation",
+      "path": "algorithms/ALG-0072.json"
     }
   ]
 }

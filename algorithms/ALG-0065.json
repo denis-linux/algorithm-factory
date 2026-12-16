@@ -1,0 +1,24 @@
+{
+  "id": "ALG-0065",
+  "name": "baseline_statistical_analysis",
+  "goal": "Establish measurable baseline",
+  "preconditions": [
+    "authorized data and execution",
+    "defined evaluation and bounded resources"
+  ],
+  "steps": [
+    "Define target and benchmark",
+    "Compute MAE RMSE bias and distribution",
+    "Report coverage and temporal strata"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+  ],
+  "specification": "COPY_RUN_FEEDBACK.md"
+}

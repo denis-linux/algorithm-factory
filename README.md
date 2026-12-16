@@ -71,3 +71,6 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 
 
 [UEE — ALG-0055–0062](UNIVERSAL_EXPERIENCE_EVOLUTION.md)
+
+## Copy–Run–Feedback research
+[Protocol and operator mapping](COPY_RUN_FEEDBACK.md) — ALG-0063–0072. Research workflow seeds, not independently validated.
