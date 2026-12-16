@@ -195,6 +195,41 @@
       "id": "ALG-0038",
       "name": "goal_persistence_and_execution_control",
       "path": "algorithms/ALG-0038.json"
+    },
+    {
+      "id": "ALG-0039",
+      "name": "weak_neural_network_improvement",
+      "path": "algorithms/ALG-0039.json"
+    },
+    {
+      "id": "ALG-0040",
+      "name": "system_glitch_discovery",
+      "path": "algorithms/ALG-0040.json"
+    },
+    {
+      "id": "ALG-0041",
+      "name": "game_algorithm_transfer",
+      "path": "algorithms/ALG-0041.json"
+    },
+    {
+      "id": "ALG-0042",
+      "name": "recursive_intelligence_improvement",
+      "path": "algorithms/ALG-0042.json"
+    },
+    {
+      "id": "ALG-0043",
+      "name": "fundamental_simplification",
+      "path": "algorithms/ALG-0043.json"
+    },
+    {
+      "id": "ALG-0044",
+      "name": "fundamental_goal_selection",
+      "path": "algorithms/ALG-0044.json"
+    },
+    {
+      "id": "ALG-0045",
+      "name": "universal_system_transformation",
+      "path": "algorithms/ALG-0045.json"
     }
   ]
 }
