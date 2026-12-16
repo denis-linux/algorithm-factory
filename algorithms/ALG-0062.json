@@ -1,0 +1,28 @@
+{
+  "id": "ALG-0062",
+  "name": "universal_experience_evolution",
+  "goal": "Orchestrate open-ended acquisition and improvement",
+  "preconditions": [
+    "authorized observations",
+    "bounded resources",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Select source and measurable target gap",
+    "Represent and discover patterns",
+    "Only if supported infer symbols grammar and semantics; otherwise model physical mechanism",
+    "Validate and assimilate mechanism",
+    "Transfer and test improvements",
+    "Checkpoint and select next source or meta-improvement"
+  ],
+  "uses": [
+    "ALG-0051",
+    "ALG-0052",
+    "ALG-0053",
+    "ALG-0054",
+    "ALG-0042"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+}
