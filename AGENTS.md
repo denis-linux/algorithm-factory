@@ -34,3 +34,5 @@ For information extraction from physical objects, use ALG-0051 and OBJECT_INFORM
 For learning unfamiliar signal systems use ALG-0052 and UNKNOWN_LANGUAGE_DISCOVERY.md; distinguish physical processes from communication, ground meanings in independent observations, abstain when evidence is insufficient.
 
 For impossibility claims and unsolved tasks use ALG-0037 / IMPOSSIBILITY_TO_POSSIBILITY.md with ALG-0036 donor mining. Distinguish proven limits from engineering barriers and preserve original success criteria.
+
+For pattern discovery use ALG-0053 / UNIVERSAL_PATTERN_DISCOVERY.md; test against null models and untouched data, distinguish association from causation.
