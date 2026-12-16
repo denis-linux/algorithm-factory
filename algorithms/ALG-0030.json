@@ -1,0 +1,23 @@
+{
+  "id": "ALG-0030",
+  "name": "algorithm_assimilation",
+  "goal": "Turn algorithm records into retrievable tested skills",
+  "preconditions": [
+    "versioned algorithm library"
+  ],
+  "steps": [
+    "Read ALGORITHM_ASSIMILATOR.md",
+    "Normalize contracts and explain steps",
+    "Rehearse traces and counterexamples",
+    "Link skills and independently test",
+    "Persist compact index and full records"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0011",
+    "ALG-0012"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
