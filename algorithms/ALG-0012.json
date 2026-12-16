@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0012",
+  "name": "generalize",
+  "goal": "generalize",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Compare examples",
+    "extract invariant",
+    "state counterexamples",
+    "test"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
