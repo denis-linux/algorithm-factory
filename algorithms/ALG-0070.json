@@ -18,7 +18,8 @@
     "Reconcile original artifact manifest against existing canonical records; store only missing evidence or reference prior records. Keep archive fingerprint, allowlisted raw samples and reproducible transformations; exclude local paths, private logs and secrets.",
     "Check every requested deliverable by reading target branch; distinguish verified persistence from execution, correctness and rendering; preserve next-action dependencies and blocked status.",
     "For multi-study research memory, reconcile stable study IDs across actual directories, index, pending task queues and checkpoints; preserve unrelated pending tasks when adding a study. Distinguish an indexed subset from complete repository coverage.",
-    "Reconcile actual study inventory with index and classify unindexed records; preserve unrelated study checkpoints using study-local continuation. On stale SHA or occupied ID, refresh and merge unrelated entries, retry within budget; never overwrite another writer's work."
+    "Reconcile actual study inventory with index and classify unindexed records; preserve unrelated study checkpoints using study-local continuation. On stale SHA or occupied ID, refresh and merge unrelated entries, retry within budget; never overwrite another writer's work.",
+    "Before claiming an indexed research archive complete, enumerate authorized canonical study directories on the target branch and reconcile the complete set of IDs with index.json, including pre-existing records not referenced by the partial index; preserve unrelated queue/state entries during incremental updates. Check each expected payload by revision-scoped content readback, not merely path existence. Treat any directory/index mismatch as incomplete even if all newly requested files were committed. On concurrent edits refetch the current blob and merge the semantic delta; never replace the whole shared index from a stale snapshot. A repeated no-change audit must leave Git unchanged. Record the observed 2026-12-17 research-index defect (2 of 11 indexed initially; intermediate 5, followed by 14 of 14) as an observed coverage gap, not missing underlying studies or model-skill improvement."
   ],
   "uses": [
     "ALG-0008",
@@ -34,7 +35,8 @@
     "https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/record.json",
     "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/record.json",
     "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/record.json",
-    "https://github.com/denis-linux/research/blob/main/studies/algorithm-library-evolution/record.json"
+    "https://github.com/denis-linux/research/blob/main/studies/algorithm-library-evolution/record.json",
+    "https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/README.md"
   ],
   "specification": "COPY_RUN_FEEDBACK.md",
   "test_plan": [
@@ -42,7 +44,8 @@
     "Inject overwritten refs, missing external payload and inaccessible optional resource; verify old and current state reconstruction or report exact coverage gap.",
     "Replay an oversized source and a theoretical bandwidth calculation: recover missing ranges or mark partial, retain assumptions and never label a calculation as a physical measurement.",
     "Add a new study to a fixture with existing pending tasks and an unindexed study; require no lost tasks, no duplicate IDs and explicit index coverage gap.",
-    "Inject stale SHA, occupied ID, orphan study and unrelated active checkpoint; require no lost entries, no overwritten checkpoint and idempotent replay."
+    "Inject stale SHA, occupied ID, orphan study and unrelated active checkpoint; require no lost entries, no overwritten checkpoint and idempotent replay.",
+    "Synthetic directory/index fixtures: missing study ID, orphan index ID, wrong content, stale branch head and no-change repeat; compare to index-only count and verify no lost earlier queue entries. Test does not constitute independent empirical efficacy."
   ],
   "provenance": "; 2026-12-17 qualitative experience audit, candidate refinement only, independent efficacy untested. 2026-12-17: qualitative FNA dialogue audit; candidate refinement, no independent efficacy measurement."
 }
