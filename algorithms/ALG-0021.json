@@ -9,13 +9,19 @@
     "Freeze benchmark",
     "Remove or replace component",
     "Compare matched runs",
-    "Record interactions and uncertainty"
+    "Record interactions and uncertainty",
+    "For components competing for a shared resource, use a factorial baseline/A/B/A+B comparison at matched quality and total resource budget. Measure isolated and concurrent marginal effects; reject additive predictions when joint effects differ. Distinguish infeasible joint admission from slower feasible execution; test changing load and uncertainty."
   ],
   "uses": [
     "ALG-0008",
     "ALG-0010"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "provenance": "OIE design extension; no novelty or performance claim"
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/hidden-mechanisms.md"
+  ],
+  "provenance": "OIE design extension; no novelty or performance claim",
+  "test_plan": [
+    "Synthetic capacity 10, two indivisible tasks each requiring 7 units: reject simultaneous admission although each passes alone. Include a noninterfering pair and a feasible but slower pair. Then compare actual co-run profiles before claiming a hardware gain."
+  ]
 }
