@@ -1,7 +1,11 @@
 # algorithm-factory
+
+# НЕТ СМЫСЛА НИЧЕГО ДЕЛАТЬ С НУЛЯ. БЕРИ ГОТОВОЕ И ОПТИМИЗИРУЙ ПОД СВОИ НУЖДЫ, ПАРАМЕТРЫ И ЖЕЛЕЗО.
+
+**Фундаментальный алгоритм:** [RFO/1](REUSE_FIRST_OPTIMIZATION.md) · [ALG-0079](algorithms/ALG-0079.json). Перед созданием или оптимизацией найди готовые решения и инструменты; настрой и соедини готовое с готовым; разработай только обоснованный пробел. Проверяй на целевом железе, с учётом всех затрат и качества. [Методология](https://github.com/denis-linux/methodology/blob/main/constraint-based-adaptation.md).
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 53 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). Versioned algorithm records; see index for current inventory. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
