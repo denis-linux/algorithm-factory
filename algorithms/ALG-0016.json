@@ -1,0 +1,19 @@
+{
+  "id": "ALG-0016",
+  "name": "exploration",
+  "goal": "exploration",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Allocate budget",
+    "sample diverse and promising candidates",
+    "evaluate",
+    "update allocation"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
