@@ -1,0 +1,18 @@
+{
+  "id": "ALG-0008",
+  "name": "validate",
+  "goal": "validate",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Freeze baseline and success criteria",
+    "test held-out cases",
+    "record failures and costs"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
