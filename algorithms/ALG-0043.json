@@ -16,7 +16,8 @@
     "удаляй или заменяй по одному элементу",
     "проверь инварианты",
     "собери удобную абстракцию и повтори тест",
-    "Before removing an implementation, enumerate required output obligations and invariants, counterfactually remove the component, and identify an authorized owner for each surviving obligation. Reject a simplification that leaves obligations unowned; eliminate obligations only with explicit evidence they are unnecessary. Distinguish logical roles from physical executors."
+    "Before removing an implementation, enumerate required output obligations and invariants, counterfactually remove the component, and identify an authorized owner for each surviving obligation. Reject a simplification that leaves obligations unowned; eliminate obligations only with explicit evidence they are unnecessary. Distinguish logical roles from physical executors.",
+    "Choose the abstraction descent using decision value: at each level list feasible operators and blocking unknowns; descend selectively if new evidence can materially change the choice or is needed to verify mandatory invariants. Test at the shallowest sufficient level, then re-abstract; compare exhaustive, shallow and adaptive descent on multi-level faults."
   ],
   "uses": [
     "ALG-0001",
@@ -34,6 +35,10 @@
   "example": "Программа обработки файла: оболочка вызывает скрипт, скрипт читает, преобразует и пишет; цель — корректный выходной файл. Убрать лишнюю промежуточную копию только если тесты подтверждают сохранение поведения.",
   "validation": "Измерять сложность, число операций, время, память и корректность. Не всякая программа состоит из скриптов; ветвления, состояния, данные и параллельность сохраняются; не удалять проверки безопасности. Не всякая абстракция лишняя.",
   "test_plan": [
-    "Inject missing obligations into a synthetic responsibility graph and compare removal-only and reassignment-aware simplification."
+    "Inject missing obligations into a synthetic responsibility graph and compare removal-only and reassignment-aware simplification.",
+    "Сравнить полное раскрытие, поверхностное изменение и адаптивный спуск на задачах с дефектами разных уровней; измерить успех, время диагностики, пропущенные инварианты и стоимость исследования."
+  ],
+  "sources": [
+    "https://github.com/denis-linux/research/blob/main/studies/recursive-improvement-dialogue-mining/goal-operator-feedback.md"
   ]
 }
