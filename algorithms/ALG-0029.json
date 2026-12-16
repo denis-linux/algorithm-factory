@@ -1,0 +1,22 @@
+{
+  "id": "ALG-0029",
+  "name": "world_model_update",
+  "goal": "Maintain a testable model of system state",
+  "preconditions": [
+    "observations and current model"
+  ],
+  "steps": [
+    "Separate observations from assumptions",
+    "Update entities and relationships",
+    "Predict consequences",
+    "Compare predictions and revise"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0010",
+    "ALG-0012"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
