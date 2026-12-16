@@ -10,6 +10,7 @@
     "Начни с конечного результата",
     "примени фундаментальное упрощение",
     "выбери цель преобразования и критерии",
+    "Apply ALG-0079 reuse-first optimization: search complete ready-made solutions and existing optimization mechanisms before new implementation; configure or compose, adapt to actual hardware and verify gains; implement only justified gaps within budget.",
     "найди подходящие алгоритмы в библиотеке",
     "предложи минимальные альтернативы",
     "проверь на baseline и независимых тестах",
@@ -25,7 +26,8 @@
     "ALG-0006",
     "ALG-0011",
     "ALG-0008",
-    "ALG-0017"
+    "ALG-0017",
+    "ALG-0079"
   ],
   "status": "seed_unvalidated",
   "evidence": [],
