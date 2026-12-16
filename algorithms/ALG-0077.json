@@ -1,0 +1,50 @@
+{
+  "id": "ALG-0077",
+  "name": "human_interaction_minimization",
+  "goal": "Deliver the requested verified end result with minimum necessary human actions, rather than instructions or intermediate artifacts unless those are the requested result.",
+  "preconditions": [
+    "User goal and authorized scope",
+    "Discoverable tools or an authorized human execution environment",
+    "Bounded time, resource and retry budgets"
+  ],
+  "steps": [
+    "Define final deliverable and acceptance criteria; infer reversible defaults and ask only essential questions.",
+    "Discover available built-in tools, connectors, APIs, execution environments and permissions. Match contracts to task; try relevant authorized alternatives on failure, not every unrelated tool.",
+    "Search for ready results and existing implementations before development; inventory existing resources.",
+    "Build dependency graph of operations, data outputs, conditions and independent branches. Execute directly with available tools, parallelizing independent work where safe.",
+    "If direct execution is unavailable, consolidate dependent shell commands into one self-contained Python script or simpler suitable runner. Capture subprocess outputs programmatically, parse structured results, branch on actual results, handle errors, timeouts and bounded retries, checkpoint and resume. Do not require human copy/paste between dependent steps.",
+    "Keep secrets local, redact logs, respect network and data permissions, use safe defaults and require necessary approval for consequential actions; never bypass access controls.",
+    "Run and verify directly when possible; otherwise provide one copy-run action and one consolidated sanitized report. Escalate only if an essential capability, permission, physical action or material decision is missing.",
+    "Use actual results to continue within the authorized budget; do not claim completion based on code generation. Verify final artifact or state against acceptance criteria and read back repository changes where applicable.",
+    "Return the requested end result, evidence, remaining blockers and material assumptions; minimize incidental explanations and intermediate output.",
+    "Record human interventions, manual minutes, copy/paste count, completion rate, correctness, resource cost and regressions; improve workflow without weakening safety or verification."
+  ],
+  "uses": [
+    "ALG-0001",
+    "ALG-0005",
+    "ALG-0008",
+    "ALG-0011",
+    "ALG-0026",
+    "ALG-0028",
+    "ALG-0038",
+    "ALG-0063",
+    "ALG-0068",
+    "ALG-0070",
+    "ALG-0071"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User dialogue 2026-12-17; extends total-delegation.md and ALG-0071 by internalizing dependency-driven feedback and preferring direct tool execution.",
+  "lineage": [
+    "ALG-0038",
+    "ALG-0068",
+    "ALG-0071"
+  ],
+  "test_plan": [
+    "Given a connected repository, create and verify requested file without asking user to run git.",
+    "Given dependent local diagnostics, produce one runner that selects next action based on captured output and emits one report; test success, missing dependency and timeout.",
+    "Given missing authorization, stop or request only the necessary permission; do not bypass it.",
+    "Compare manual interactions and task correctness against copy-run-feedback baseline on matched tasks."
+  ],
+  "pseudocode": "contract = define_goal(); tools = discover_authorized_tools(); plan = resolve_dependencies(reuse_ready_results(contract)); if direct_execution_possible(plan, tools): execute_and_verify(plan); else: runner = compile_bounded_dependency_aware_runner(plan); request_one_run_if_needed(runner); return verified_result_or_exact_blocker()"
+}
