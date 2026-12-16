@@ -270,6 +270,11 @@
       "id": "ALG-0053",
       "name": "universal_pattern_discovery",
       "path": "algorithms/ALG-0053.json"
+    },
+    {
+      "id": "ALG-0054",
+      "name": "out_of_core_experience_learning",
+      "path": "algorithms/ALG-0054.json"
     }
   ]
 }
