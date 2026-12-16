@@ -275,6 +275,46 @@
       "id": "ALG-0054",
       "name": "out_of_core_experience_learning",
       "path": "algorithms/ALG-0054.json"
+    },
+    {
+      "id": "ALG-0055",
+      "name": "universal_representation",
+      "path": "algorithms/ALG-0055.json"
+    },
+    {
+      "id": "ALG-0056",
+      "name": "symbol_discovery",
+      "path": "algorithms/ALG-0056.json"
+    },
+    {
+      "id": "ALG-0057",
+      "name": "grammar_induction",
+      "path": "algorithms/ALG-0057.json"
+    },
+    {
+      "id": "ALG-0058",
+      "name": "semantic_grounding",
+      "path": "algorithms/ALG-0058.json"
+    },
+    {
+      "id": "ALG-0059",
+      "name": "universal_decipherment",
+      "path": "algorithms/ALG-0059.json"
+    },
+    {
+      "id": "ALG-0060",
+      "name": "mechanism_reconstruction",
+      "path": "algorithms/ALG-0060.json"
+    },
+    {
+      "id": "ALG-0061",
+      "name": "cross_domain_experience_improvement",
+      "path": "algorithms/ALG-0061.json"
+    },
+    {
+      "id": "ALG-0062",
+      "name": "universal_experience_evolution",
+      "path": "algorithms/ALG-0062.json"
     }
   ]
 }
