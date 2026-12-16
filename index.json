@@ -255,6 +255,11 @@
       "id": "ALG-0050",
       "name": "novelty_method_meta_evolution",
       "path": "algorithms/ALG-0050.json"
+    },
+    {
+      "id": "ALG-0051",
+      "name": "object_information_decoding",
+      "path": "algorithms/ALG-0051.json"
     }
   ]
 }
