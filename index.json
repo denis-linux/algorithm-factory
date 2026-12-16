@@ -180,6 +180,11 @@
       "id": "ALG-0035",
       "name": "transformational_novelty_search",
       "path": "algorithms/ALG-0035.json"
+    },
+    {
+      "id": "ALG-0036",
+      "name": "cross_disciplinary_algorithm_mining",
+      "path": "algorithms/ALG-0036.json"
     }
   ]
 }
