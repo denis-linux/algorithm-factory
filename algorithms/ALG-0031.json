@@ -1,0 +1,24 @@
+{
+  "id": "ALG-0031",
+  "name": "open_ended_evolution",
+  "goal": "Expand capabilities using external experience",
+  "preconditions": [
+    "baseline, authorized sources and budget"
+  ],
+  "steps": [
+    "Read OPEN_ENDED_INTELLIGENCE_EVOLUTION.md",
+    "Find capability gap",
+    "Acquire and extract external mechanisms",
+    "Assimilate compose and improve candidates",
+    "Evaluate independently and checkpoint"
+  ],
+  "uses": [
+    "ALG-0000",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0017"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
