@@ -9,7 +9,8 @@
     "Separate observations from assumptions",
     "Update entities and relationships",
     "Predict consequences",
-    "Compare predictions and revise"
+    "Compare predictions and revise",
+    "When new evidence conflicts with prior knowledge, preserve it in a bounded provenance-tagged hypothesis buffer; compare alternative explanations and independent tests before revising. Distinguish acceptance for review from acceptance as truth; measure false acceptance and false rejection on verified reversals."
   ],
   "uses": [
     "ALG-0008",
@@ -18,5 +19,6 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [],
-  "provenance": "OIE design extension; no novelty or performance claim"
+  "provenance": "OIE design extension; no novelty or performance claim",
+  "research_candidate_source": "https://github.com/denis-linux/research/blob/main/studies/agi-distributed-pipeline-plasticity/README.md"
 }
