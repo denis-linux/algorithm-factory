@@ -1,0 +1,22 @@
+{
+  "id": "ALG-0024",
+  "name": "active_experience_selection",
+  "goal": "Choose informative external experience",
+  "preconditions": [
+    "capability gaps and candidate sources"
+  ],
+  "steps": [
+    "Estimate relevance and novelty",
+    "Estimate acquisition cost",
+    "Select diverse high-value sources",
+    "Measure realized benefit"
+  ],
+  "uses": [
+    "ALG-0006",
+    "ALG-0011",
+    "ALG-0016"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
