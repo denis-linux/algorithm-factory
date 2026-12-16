@@ -390,6 +390,11 @@
       "id": "ALG-0077",
       "name": "human_interaction_minimization",
       "path": "algorithms/ALG-0077.json"
+    },
+    {
+      "id": "ALG-0078",
+      "name": "experience_replay_learning",
+      "path": "algorithms/ALG-0078.json"
     }
   ]
 }
