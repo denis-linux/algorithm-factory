@@ -30,3 +30,5 @@ For a user task, use ALG-0039 to generate a short executable plan before action 
 For practical shortcuts and lawful value/cost optimization, use ALG-0046 and UNIVERSAL_LIFEHACK_DISCOVERY.md; measure baseline, retrieve cross-domain mechanisms and independently test net benefits and risks.
 
 For information extraction from physical objects, use ALG-0051 and OBJECT_INFORMATION_DECODING.md; distinguish observations, causal hypotheses and intentional communication, return UNKNOWN when not identifiable.
+
+For learning unfamiliar signal systems use ALG-0052 and UNKNOWN_LANGUAGE_DISCOVERY.md; distinguish physical processes from communication, ground meanings in independent observations, abstain when evidence is insufficient.
