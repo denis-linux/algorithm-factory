@@ -9,9 +9,9 @@
   ],
   "steps": [
     "Search video lectures books dissertations papers interviews patents and code with logged queries",
-    "Extract explicit procedures and reconstruct documented paths separately from hypotheses",
+    "Extract explicit procedures and reconstruct documented paths separately from hypotheses For historical continuation, link the documented constraint and its evidence span to the last supported result, later work, present capability and proposed discriminating experiment; distinguish unresolved from not found and separate generation speed from validation cost.",
     "Normalize contracts and deduplicate mechanisms",
-    "Measure source coverage and stop at budget or saturation",
+    "Measure source coverage and stop at budget or saturation Preserve an explicit source-level evidence status and do not infer exhaustive coverage or scientific novelty from a bibliography.",
     "Send catalog to independent evaluation"
   ],
   "uses": [
@@ -22,6 +22,13 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [],
-  "provenance": "User concept; specialization and composition of existing discovery methods; no novelty claim",
-  "specification": "https://github.com/denis-linux/methodology/blob/main/novelty-method-corpus-mining.md"
+  "provenance": "User concept; specialization and composition of existing discovery methods; no novelty claim; 2026-12-17 candidate refinement from research workflow retrospective; independent validation pending",
+  "specification": "https://github.com/denis-linux/methodology/blob/main/novelty-method-corpus-mining.md",
+  "test_plan": [
+    "On a frozen paper corpus containing already-solved, documented resource-limited and unknown-cause cases, compare against ordinary gap search; independently label constraint accuracy, later-work detection, feasibility and total validation cost."
+  ],
+  "sources": [
+    "https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md",
+    "https://github.com/denis-linux/research/blob/main/studies/universe-research-evidence-and-workflow/record.json"
+  ]
 }
