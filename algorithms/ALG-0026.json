@@ -9,13 +9,19 @@
     "Specify inputs outputs and permissions",
     "Implement in sandbox",
     "Test against reference procedure",
-    "Register tool with version and rollback"
+    "Register tool with version and rollback",
+    "For reusable agent skills, store a versioned recipe separately from the executable and index both independently. Prefer the recipe for composed tasks; if either representation is missing or stale, recover only the missing part from trusted metadata or a bounded teacher. Test and publish consistent versions atomically, then re-enter the ordinary execution path. Cache procedures, not volatile observations; recheck prerequisites and collect fresh inputs on every invocation."
   ],
   "uses": [
     "ALG-0000",
     "ALG-0008"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
-  "provenance": "OIE design extension; no novelty or performance claim"
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/instruction-first-neuroprocessors-and-recovery/record.json"
+  ],
+  "provenance": "OIE design extension; no novelty or performance claim",
+  "test_plan": [
+    "Fault injection: missing recipe, missing executable, incompatible version, unavailable teacher, unsafe candidate and changed live input; healthy repeat must need zero teacher calls. Compare with tool-first and direct reasoning at matched correctness."
+  ]
 }
