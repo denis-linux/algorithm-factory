@@ -1,0 +1,21 @@
+{
+  "id": "ALG-0023",
+  "name": "task_generation",
+  "goal": "Generate diverse capability challenges",
+  "preconditions": [
+    "capability map and independent evaluator"
+  ],
+  "steps": [
+    "Select weak or unexplored capability",
+    "Generate tasks of increasing difficulty",
+    "Check solvability and diversity",
+    "Keep evaluation holdout separate"
+  ],
+  "uses": [
+    "ALG-0009",
+    "ALG-0016"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
