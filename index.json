@@ -260,6 +260,11 @@
       "id": "ALG-0051",
       "name": "object_information_decoding",
       "path": "algorithms/ALG-0051.json"
+    },
+    {
+      "id": "ALG-0052",
+      "name": "unknown_language_signal_discovery",
+      "path": "algorithms/ALG-0052.json"
     }
   ]
 }
