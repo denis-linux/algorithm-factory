@@ -10,7 +10,8 @@
     "Implement in sandbox",
     "Test against reference procedure",
     "Register tool with version and rollback",
-    "For reusable agent skills, store a versioned recipe separately from the executable and index both independently. Prefer the recipe for composed tasks; if either representation is missing or stale, recover only the missing part from trusted metadata or a bounded teacher. Test and publish consistent versions atomically, then re-enter the ordinary execution path. Cache procedures, not volatile observations; recheck prerequisites and collect fresh inputs on every invocation."
+    "For reusable agent skills, store a versioned recipe separately from the executable and index both independently. Prefer the recipe for composed tasks; if either representation is missing or stale, recover only the missing part from trusted metadata or a bounded teacher. Test and publish consistent versions atomically, then re-enter the ordinary execution path. Cache procedures, not volatile observations; recheck prerequisites and collect fresh inputs on every invocation.",
+    "Before acquiring an externally demonstrated skill, compare repeated authorized delegation against acquisition, independent validation, execution and maintenance over an explicit horizon. Under equal quality and transferable permissions, use N(d-s)>K+M as a conditional break-even test (N expected repetitions, d delegated cost, s own execution cost, K acquisition and validation, M maintenance). Use uncertainty ranges, retain a fallback and decline acquisition if permissions or safety constraints are incompatible. Test on independent workloads; no measured benefit implied."
   ],
   "uses": [
     "ALG-0000",
