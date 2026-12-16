@@ -36,3 +36,5 @@ For learning unfamiliar signal systems use ALG-0052 and UNKNOWN_LANGUAGE_DISCOVE
 For impossibility claims and unsolved tasks use ALG-0037 / IMPOSSIBILITY_TO_POSSIBILITY.md with ALG-0036 donor mining. Distinguish proven limits from engineering barriers and preserve original success criteria.
 
 For pattern discovery use ALG-0053 / UNIVERSAL_PATTERN_DISCOVERY.md; test against null models and untouched data, distinguish association from causation.
+
+For large corpus ingestion and skill learning use ALG-0054; preserve originals, coverage and bounded context, independently test skill transfer.
