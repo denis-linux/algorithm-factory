@@ -1,7 +1,7 @@
 # algorithm-factory
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 48 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 51 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
@@ -51,3 +51,8 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 - [Universal Lifehack Discovery (ULH/1)](UNIVERSAL_LIFEHACK_DISCOVERY.md): cross-domain practical optimization, verified net benefit and lawful income-process improvement. [ALG-0046](algorithms/ALG-0046.json). Unvalidated.
 
 - [Football scoring deviation hypothesis](FOOTBALL_SCORING_DEVIATION_HYPOTHESIS.md): historical statistical research, unvalidated; no guaranteed outcome. [ALG-0047](algorithms/ALG-0047.json).
+
+## Novelty method meta-evolution
+- [ALG-0048 — novelty_method_corpus_mining](algorithms/ALG-0048.json): Collect and normalize documented methods of creating scientific novelty. [Methodology](https://github.com/denis-linux/methodology/blob/main/novelty-method-corpus-mining.md). Unvalidated.
+- [ALG-0049 — novelty_method_plateau_transfer](algorithms/ALG-0049.json): Improve novelty-search algorithms using arbitrary external sources after diagnosed plateau. [Methodology](https://github.com/denis-linux/methodology/blob/main/novelty-method-plateau-transfer.md). Unvalidated.
+- [ALG-0050 — novelty_method_meta_evolution](algorithms/ALG-0050.json): Orchestrate recursive improvement of methods for scientific discovery. [Methodology](https://github.com/denis-linux/methodology/blob/main/novelty-method-meta-evolution.md). Unvalidated.
