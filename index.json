@@ -175,6 +175,11 @@
       "id": "ALG-0034",
       "name": "differential_algorithm_extraction",
       "path": "algorithms/ALG-0034.json"
+    },
+    {
+      "id": "ALG-0035",
+      "name": "transformational_novelty_search",
+      "path": "algorithms/ALG-0035.json"
     }
   ]
 }
