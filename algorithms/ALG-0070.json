@@ -10,7 +10,8 @@
     "Record inputs outputs failures provenance and limitations",
     "Commit date-based records without secrets",
     "Read back committed files",
-    "Append outcomes separately; preserve original forecasts"
+    "Append outcomes separately; preserve original forecasts",
+    "For repository publication, reconcile a manifest of requested payloads, expected versions and index links; read back content on target branch, record commit/blob identifiers and verify references. If unchanged, return a verified no-change receipt without mutation; if partial, retain exact missing items and checkpoint."
   ],
   "uses": [
     "ALG-0008",
@@ -19,7 +20,12 @@
   "status": "seed_unvalidated",
   "evidence": [
     "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
-    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md"
+    "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md",
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/README.md"
   ],
-  "specification": "COPY_RUN_FEEDBACK.md"
+  "specification": "COPY_RUN_FEEDBACK.md",
+  "test_plan": [
+    "Replay missing file, wrong content at expected path, missing index, and unchanged-state fixtures; require detection of all seeded failures and no duplicate mutation."
+  ],
+  "provenance": "; 2026-12-17 qualitative experience audit, candidate refinement only, independent efficacy untested."
 }
