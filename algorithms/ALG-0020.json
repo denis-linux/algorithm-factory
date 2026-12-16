@@ -1,0 +1,21 @@
+{
+  "id": "ALG-0020",
+  "name": "contradiction_detection",
+  "goal": "Find incompatible claims or constraints",
+  "preconditions": [
+    "comparable claims with scope"
+  ],
+  "steps": [
+    "Normalize scope and definitions",
+    "Identify incompatible conditions",
+    "Construct distinguishing test",
+    "Resolve or record uncertainty"
+  ],
+  "uses": [
+    "ALG-0008",
+    "ALG-0009"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
