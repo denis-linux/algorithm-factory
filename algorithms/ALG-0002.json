@@ -1,0 +1,18 @@
+{
+  "id": "ALG-0002",
+  "name": "compose",
+  "goal": "compose",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Check interfaces and preconditions",
+    "connect algorithms",
+    "test composition"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
