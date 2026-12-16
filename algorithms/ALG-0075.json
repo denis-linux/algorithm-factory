@@ -12,6 +12,7 @@
     "Verify primary source completeness and provenance",
     "Independently annotate every unit with objects, roles, changes, formal features and locators",
     "Build relation and transition matrices; identify repeated transformations and inversions",
+    "For process histories, reconstruct expected and actual state transitions at action, workflow and architecture levels. Locate the first missing transition and distinguish missing capability, missing invocation, missing data and missing verification; compare alternative causes and counterfactual replay. Treat repeated human requests as diagnostic observations, not proof of failure.",
     "Generate competing candidates of the required output type and falsifiable expectations",
     "Test against every substantial unit, title, order, and hardest counterexamples; distinguish missing evidence from contradiction",
     "Compare counterfactual removal and reordering as heuristics",
@@ -31,7 +32,12 @@
     "ALG-0053"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/hidden-mechanisms.md"
+  ],
   "provenance": "Composition using CREATE-ALGORITHM.md and dialogue failure analysis; no independent benchmark or novelty claim",
-  "specification": "DEEP_STRUCTURAL_ANALYSIS.md"
+  "specification": "DEEP_STRUCTURAL_ANALYSIS.md",
+  "test_plan": [
+    "Replay synthetic histories with identical final symptoms but different missing transitions; compare localization against final-state-only analysis, include legitimate repeated verification as a negative control."
+  ]
 }
