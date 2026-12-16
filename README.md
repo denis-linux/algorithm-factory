@@ -17,3 +17,5 @@ AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorith
 Read both before creating or improving algorithms. JSON remains canonical for algorithm records; these files specify the orchestration protocol. External bounded controller required.
 
 - [ALGORITHM_ASSIMILATOR.md](ALGORITHM_ASSIMILATOR.md): read, normalize, rehearse, link, independently test and load algorithm skills. Use before creation or improvement; retain source records and load relevant skills on demand.
+
+- [OPEN_ENDED_INTELLIGENCE_EVOLUTION.md](OPEN_ENDED_INTELLIGENCE_EVOLUTION.md): external experience extraction, skill composition and independently tested meta-evolution.
