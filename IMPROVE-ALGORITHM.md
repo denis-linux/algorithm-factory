@@ -25,3 +25,7 @@ return best_verified_and_resume_state
 ## Источники
 ALG-0017, 0028, 0031, 0036, 0042, 0050, 0054; https://github.com/denis-linux/algorithmic-ai/blob/main/algorithm-improvement.md ; https://github.com/denis-linux/methodology/blob/main/recursive-incremental-development.md ; https://github.com/denis-linux/methodology/tree/main/algorithm-discovery-engine .
 Статус: спецификация, не экспериментально подтвержденная автономная система.
+
+## Fundamental reuse-first optimization policy / RFO/1
+**НЕТ СМЫСЛА НИЧЕГО ДЕЛАТЬ С НУЛЯ. БЕРИ ГОТОВОЕ И ОПТИМИЗИРУЙ ПОД СВОИ НУЖДЫ, ПАРАМЕТРЫ И ЖЕЛЕЗО.**
+Use [ALG-0079](algorithms/ALG-0079.json) and [RFO specification](REUSE_FIRST_OPTIMIZATION.md) before proposing new implementation or optimization. Search full solutions, built-in settings and external ready-made mechanisms, then configure, replace or compose; write only justified missing code. Search recursively for integration tasks within budget. Measure causal bottlenecks on actual hardware and validate end-to-end gains at matched quality; respect licenses, security and constraints. A failed search is not proof of novelty or impossibility. Preserve baseline and rollback.
