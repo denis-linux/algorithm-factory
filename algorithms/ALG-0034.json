@@ -9,6 +9,7 @@
   ],
   "steps": [
     "Align states and measure quality",
+    "Track originating event, procedure, outcome and retelling lineage. Count independent observed executions separately from repeated instructions and copies. Leave unknown dependence unresolved; test duplicate-report invariance and same-protocol independent-run sensitivity.",
     "Extract structural and semantic differences",
     "When an ordered trace exists, align each goal, pre-state, action, observed post-state, correction and next decision; compare local repair with generator-level repair and reconstruct missing transitions only as competing hypotheses. Extract a minimal acceptance predicate from corrections, retain counterexamples and compare trace-based extraction against endpoint-only extraction on held-out known-mechanism and noise cases.",
     "Generate competing transformation hypotheses",
@@ -33,7 +34,8 @@
   "status": "seed_unvalidated",
   "evidence": [
     "https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/hidden-mechanisms.md",
-    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/dialogue-feedback-retrospective.md"
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/dialogue-feedback-retrospective.md",
+    "https://github.com/denis-linux/research/blob/main/studies/cross-domain-discovery-and-evidence/decision-mechanisms.md"
   ],
   "specification": "DIFFERENTIAL_ALGORITHM_EXTRACTION.md",
   "provenance": "User before/after concept; no novelty claim; 2026-12-17 dialogue retrospective candidate refinement, no independent efficacy test.",
