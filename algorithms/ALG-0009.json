@@ -1,0 +1,18 @@
+{
+  "id": "ALG-0009",
+  "name": "gap_detection",
+  "goal": "gap detection",
+  "preconditions": [
+    "applicable task",
+    "required inputs available"
+  ],
+  "steps": [
+    "Inspect failures",
+    "cluster limitations",
+    "rank by impact"
+  ],
+  "uses": [],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "curated initial seed; no novelty claim"
+}
