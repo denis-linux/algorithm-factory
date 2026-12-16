@@ -1,0 +1,42 @@
+{
+  "id": "ALG-0018",
+  "name": "scientific_novelty_algorithm",
+  "goal": "Generate and evaluate scientific novelty candidates from diagnosed limits",
+  "preconditions": [
+    "defined goal and budget",
+    "accessible prior art",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Define target and frozen metrics",
+    "Search prior art and reproduce baseline",
+    "Describe operations and diagnose measured limit",
+    "Classify constraint and test causal mechanism",
+    "Generate perspectives and extract external mechanisms",
+    "Compose and deduplicate candidates",
+    "Search nearest prior art and formulate falsifiable difference",
+    "Run controlled experiments and independent validation",
+    "Archive evidence and formulate contribution with limitations",
+    "Repeat within budget or checkpoint"
+  ],
+  "uses": [
+    "ALG-0000",
+    "ALG-0001",
+    "ALG-0002",
+    "ALG-0003",
+    "ALG-0004",
+    "ALG-0005",
+    "ALG-0006",
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0010",
+    "ALG-0011",
+    "ALG-0016",
+    "ALG-0017"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "Synthesis of existing repository methodology and cross-domain plateau escape; no novelty claim",
+  "specification": "SCIENTIFIC_NOVELTY_ALGORITHM.md"
+}
