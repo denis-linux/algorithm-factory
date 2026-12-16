@@ -15,7 +15,8 @@
     "проверь на baseline и независимых тестах",
     "прими только допустимый выигрыш",
     "собери систему обратно",
-    "запиши опыт, выбери следующую цель и повтори в рамках бюджета"
+    "запиши опыт, выбери следующую цель и повтори в рамках бюджета",
+    "Separate function contract, implementation and deployment host. Compare intra-task DAG parallelism, inter-request pipeline and monolithic replication at matched resources and quality; use bounded queues, critical path and end-to-end metrics. When local improvement plateaus, test adjacent abstraction levels before adding complexity."
   ],
   "uses": [
     "ALG-0043",
@@ -30,5 +31,6 @@
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
   "specification": "https://github.com/denis-linux/methodology/blob/main/universal-system-transformation.md",
   "example": "Для программы сначала упрощение, затем отдельная итерация оптимизации времени, затем автоматизация повторяемых операций. Каждая цель использует собственные операторы и тесты.",
-  "validation": "Сохранять функциональность, права и тесты; учитывать конфликты целей; остановка при достижении цели, плато, ошибке или бюджете. Не путать программную эффективность с одним лишь качеством алгоритма: важны реализация, данные и железо."
+  "validation": "Сохранять функциональность, права и тесты; учитывать конфликты целей; остановка при достижении цели, плато, ошибке или бюджете. Не путать программную эффективность с одним лишь качеством алгоритма: важны реализация, данные и железо.",
+  "research_candidate_source": "https://github.com/denis-linux/research/blob/main/studies/agi-distributed-pipeline-plasticity/README.md"
 }
