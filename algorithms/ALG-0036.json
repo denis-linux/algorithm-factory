@@ -1,0 +1,34 @@
+{
+  "id": "ALG-0036",
+  "name": "cross_disciplinary_algorithm_mining",
+  "goal": "Acquire scientific algorithms and validate cross-algorithm mechanism transfer",
+  "preconditions": [
+    "authorized sources",
+    "versioned library",
+    "independent evaluator and budget"
+  ],
+  "steps": [
+    "Inventory sources and capability gaps",
+    "Extract algorithms and provenance",
+    "Normalize and deduplicate mechanisms",
+    "Build compatibility-filtered donor-target matrix",
+    "Apply improver and evaluate matched baselines",
+    "Archive evidence and update library",
+    "Change source or mechanism at plateau",
+    "Improve mining process under independent evaluation and checkpoint"
+  ],
+  "uses": [
+    "ALG-0003",
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0011",
+    "ALG-0017",
+    "ALG-0024",
+    "ALG-0030",
+    "ALG-0034",
+    "ALG-0035"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "CROSS_DISCIPLINARY_ALGORITHM_MINING.md"
+}
