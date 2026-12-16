@@ -23,3 +23,6 @@ Read both before creating or improving algorithms. JSON remains canonical for al
 - [SCIENTIFIC_NOVELTY_ALGORITHM.md](SCIENTIFIC_NOVELTY_ALGORITHM.md): SNA/1 — diagnose limits, change perspectives, transfer mechanisms, search prior art and independently test research hypotheses. Canonical record: [ALG-0018](algorithms/ALG-0018.json). Unvalidated methodology.
 
 - [INFINITE_RESPONSE_GENERATION.md](INFINITE_RESPONSE_GENERATION.md): IRG/1 — experience retrieval, response alternatives, intention-driven revision, bounded iteration and actual feedback. [ALG-0019](algorithms/ALG-0019.json). Unvalidated specification.
+
+## Open-ended evolution operators
+Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation, ALG-0028 for budget allocation, ALG-0032 for grounded implicit implications and ALG-0033 for causal hypotheses. Discover other operators via index.json; all new seeds require independent validation. Preserve existing IDs.
