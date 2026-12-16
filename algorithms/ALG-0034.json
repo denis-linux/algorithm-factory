@@ -17,7 +17,8 @@
     "Generalize supported operator with constraints",
     "Assimilate and deduplicate",
     "Apply operator via algorithm improver and test transfer",
-    "Checkpoint and improve extractor"
+    "Checkpoint and improve extractor",
+    "For feedback-mediated before/after pairs, freeze original goal and invariants; classify correction delta by goal, metric, evidence, strategy, format or constraint. Preserve unaffected safeguards. Compare minimal layer patch with full rewrite and competing explanations; convert the failure into original and held-out regression tests. Record task-fit approval separately from factual validity and causal contribution."
   ],
   "uses": [
     "ALG-0003",
@@ -31,8 +32,12 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [
-    "https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/hidden-mechanisms.md"
+    "https://github.com/denis-linux/research/blob/main/studies/methodology-recommendation-refinement/hidden-mechanisms.md",
+    "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/dialogue-feedback-retrospective.md"
   ],
   "specification": "DIFFERENTIAL_ALGORITHM_EXTRACTION.md",
-  "provenance": "User before/after concept; no novelty claim"
+  "provenance": "User before/after concept; no novelty claim; 2026-12-17 dialogue retrospective candidate refinement, no independent efficacy test.",
+  "test_plan": [
+    "Randomize minimal patch vs full rewrite on correction episodes; test a preferred but factually wrong response and a correct but disliked one; measure alignment, factual accuracy and regressions independently."
+  ]
 }
