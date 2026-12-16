@@ -68,3 +68,6 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 ## Primary entrypoints
 - [CREATE-ALGORITHM.md](CREATE-ALGORITHM.md) — universal creator.
 - [IMPROVE-ALGORITHM.md](IMPROVE-ALGORITHM.md) — recursive improver and geometric accumulation model.
+
+
+[UEE — ALG-0055–0062](UNIVERSAL_EXPERIENCE_EVOLUTION.md)
