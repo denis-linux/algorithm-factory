@@ -14,7 +14,9 @@
     "For repository publication, reconcile a manifest of requested payloads, expected versions and index links; read back content on target branch, record commit/blob identifiers and verify references. If unchanged, return a verified no-change receipt without mutation; if partial, retain exact missing items and checkpoint.",
     "Distinguish write acknowledgement, target-branch readback, payload integrity and successful restoration as separate evidence levels. For recoverable state, reconcile manifest, retain immutable checkpoints against overwritten references, classify unavailable versus absent resources, and test reconstruction from a clean environment; do not treat successful Git object checks as proof of complete external payload coverage.",
     "Maintain a destination ledger with distinct written/readback/empirically tested states; checkpoint after bounded batches, resume pending writes only, verify content and links with fresh SHA, never count a commit as runtime validation.",
-    "Keep source coverage by revision and inspected ranges; if retrieval is truncated, re-fetch bounded sections and mark remaining gaps. Distinguish reported numerical claims, analytic calculations, measured results and actual negative experiments; preserve missing raw evidence explicitly. Verify each committed artifact by content readback."
+    "Keep source coverage by revision and inspected ranges; if retrieval is truncated, re-fetch bounded sections and mark remaining gaps. Distinguish reported numerical claims, analytic calculations, measured results and actual negative experiments; preserve missing raw evidence explicitly. Verify each committed artifact by content readback.",
+    "Reconcile original artifact manifest against existing canonical records; store only missing evidence or reference prior records. Keep archive fingerprint, allowlisted raw samples and reproducible transformations; exclude local paths, private logs and secrets.",
+    "Check every requested deliverable by reading target branch; distinguish verified persistence from execution, correctness and rendering; preserve next-action dependencies and blocked status."
   ],
   "uses": [
     "ALG-0008",
@@ -27,7 +29,8 @@
     "https://github.com/denis-linux/research/blob/main/studies/agent-experience-learning/README.md",
     "https://github.com/denis-linux/research/blob/main/studies/instruction-first-neuroprocessors-and-recovery/record.json",
     "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/README.md",
-    "https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/record.json"
+    "https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/record.json",
+    "https://github.com/denis-linux/research/blob/main/studies/agi-asm-runtime/record.json"
   ],
   "specification": "COPY_RUN_FEEDBACK.md",
   "test_plan": [
