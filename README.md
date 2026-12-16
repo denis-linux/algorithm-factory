@@ -1,7 +1,7 @@
 # algorithm-factory
 алгоритмы
 
-AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 20 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
+AI-readable library: [index](index.json), [agent protocol](AGENTS.md), [algorithm creator](algorithms/ALG-0000.json). 39 unvalidated seeds. JSON is canonical. External LLM runner required; translation deferred.
 
 
 ## FNA — постоянная функция, сменяемая рабочая память (16.12.2026)
