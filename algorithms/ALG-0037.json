@@ -15,7 +15,8 @@
     "Test alternatives against unchanged success criteria",
     "Record partial progress and changed assumptions separately",
     "Validate feasibility and prior art",
-    "Assimilate proven mechanisms and checkpoint"
+    "Assimilate proven mechanisms and checkpoint",
+    "Maintain a versioned dependency index from documented causal blockers to postponed task IDs. On a verified change in capability, resource, cost or prerequisite, re-evaluate only affected tasks first; recheck all remaining blockers, evidence freshness, authorization and already-solved status before activation. Periodically audit unmapped dependencies and compare against a full rescan. Do not equate a changed resource with demonstrated feasibility."
   ],
   "uses": [
     "ALG-0004",
@@ -29,5 +30,11 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [],
-  "specification": "IMPOSSIBILITY_TO_POSSIBILITY.md"
+  "specification": "IMPOSSIBILITY_TO_POSSIBILITY.md",
+  "test_plan": [
+    "On a frozen backlog with multiple blockers, stale evidence, already-solved tasks and irrelevant resource changes, compare indexed reactivation against full rescanning for feasible-task recall, false activations and total cost."
+  ],
+  "sources": [
+    "https://github.com/denis-linux/research/blob/main/studies/recursive-improvement-dialogue-mining/hidden-mechanisms.md"
+  ]
 }
