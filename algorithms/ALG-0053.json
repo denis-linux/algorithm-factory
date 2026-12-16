@@ -1,0 +1,35 @@
+{
+  "id": "ALG-0053",
+  "name": "universal_pattern_discovery",
+  "goal": "Discover and validate transferable conditional regularities in observations",
+  "preconditions": [
+    "authorized observations with provenance",
+    "independent test and budget"
+  ],
+  "steps": [
+    "Define observable question and align data",
+    "Freeze splits metrics and null models",
+    "Generate compatible pattern families",
+    "Rank rules by support effect and simplicity",
+    "Correct multiple testing and seek counterexamples",
+    "Validate on untouched observations",
+    "Distinguish association from causation",
+    "Assimilate actionable rules and test transfer",
+    "Meta-improve and checkpoint"
+  ],
+  "uses": [
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0012",
+    "ALG-0022",
+    "ALG-0027",
+    "ALG-0030",
+    "ALG-0033",
+    "ALG-0034",
+    "ALG-0036"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "ALG-0000 composition; established data mining and statistical methods",
+  "specification": "UNIVERSAL_PATTERN_DISCOVERY.md"
+}
