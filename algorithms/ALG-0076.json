@@ -1,0 +1,52 @@
+{
+  "id": "ALG-0076",
+  "name": "recursive_conceptual_crossover",
+  "goal": "Generate useful candidate algorithms by recombining compatible mechanisms from existing concepts, recursively retaining independently validated offspring; investigate scientific novelty separately.",
+  "preconditions": [
+    "Explicit target, baseline, frozen acceptance criteria and finite search budget",
+    "Authorized source concepts with provenance, interfaces and constraints",
+    "Independent evaluator and prior-art search plan"
+  ],
+  "steps": [
+    "Search for an already solved target and reuse it if adequate; retrieve existing crossover and genetic programming tools before implementing anything.",
+    "Decompose donors into functions, mechanisms, interfaces and invariants; distinguish analogy from physical feasibility.",
+    "Select complementary donors; align representations and exchange compatible substructures, not merely names. Generate alternatives including simple composition baseline.",
+    "Reject incompatible, unsafe and semantic duplicate candidates; record parent IDs, versions, exchanged parts and adapter costs.",
+    "Compare offspring against each parent, simple composition and strongest available baseline on independent tests; use ablation to isolate contribution.",
+    "Search prior art by mechanism and function; distinguish new combination from demonstrated scientific contribution.",
+    "Archive useful verified offspring for subsequent crossover; retain failed attempts separately and untested candidates as seeds.",
+    "Repeat within budget, checkpoint after each attempt; diversify donors at plateau and stop on budget, error or external request."
+  ],
+  "uses": [
+    "ALG-0001",
+    "ALG-0002",
+    "ALG-0003",
+    "ALG-0006",
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0011",
+    "ALG-0018",
+    "ALG-0028",
+    "ALG-0035",
+    "ALG-0036"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User dialogue 2026-12-17; specialization of ALG-0035 and ALG-0002, not a claim of a new crossover principle.",
+  "sources": [
+    "https://doi.org/10.1016/j.cognition.2015.08.008",
+    "https://arxiv.org/abs/1504.04909",
+    "https://github.com/DEAP/deap"
+  ],
+  "test_plan": [
+    "Reject biologically or technically incompatible donor interfaces; analogies alone do not establish feasibility.",
+    "Compare hybrid retrieval plus early stopping against retrieval-only, early-stopping-only and ordinary composition at equal quality and budget.",
+    "Reject renamed duplicates and candidates that only improve training metrics; require independent holdout and provenance."
+  ],
+  "complexity": "For n distinct donors, exhaustive unordered pairs n(n-1)/2 before interface variants and evaluation; bounded sampling for large pools.",
+  "lineage": [
+    "ALG-0002",
+    "ALG-0035"
+  ],
+  "pseudocode": "while budget_remaining: reuse_ready_solution_or_select_donors(); child = typed_crossover(donors); if compatible_and_unique(child): report = independent_evaluate(child); archive(child, report); if verified_useful(report): promote(child); checkpoint()"
+}
