@@ -1,0 +1,21 @@
+{
+  "id": "ALG-0026",
+  "name": "skill_automation",
+  "goal": "Convert validated procedure to executable tool",
+  "preconditions": [
+    "procedure and explicit interface"
+  ],
+  "steps": [
+    "Specify inputs outputs and permissions",
+    "Implement in sandbox",
+    "Test against reference procedure",
+    "Register tool with version and rollback"
+  ],
+  "uses": [
+    "ALG-0000",
+    "ALG-0008"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "OIE design extension; no novelty or performance claim"
+}
