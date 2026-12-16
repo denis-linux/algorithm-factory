@@ -1,0 +1,23 @@
+{
+  "id": "ALG-0057",
+  "name": "grammar_induction",
+  "goal": "Infer predictive rules over candidate units",
+  "preconditions": [
+    "authorized observations",
+    "bounded resources",
+    "independent evaluation"
+  ],
+  "steps": [
+    "Fit n-gram automata grammar and physical baselines",
+    "Penalize complexity and correct search multiplicity",
+    "Test unseen sequences and counterexamples",
+    "Return conditional rules or UNKNOWN"
+  ],
+  "uses": [
+    "ALG-0052",
+    "ALG-0053"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md"
+}
