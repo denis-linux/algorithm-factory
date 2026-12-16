@@ -1,0 +1,35 @@
+{
+  "id": "ALG-0019",
+  "name": "infinite_response_generation",
+  "goal": "Generate and iteratively improve responses from experience and user intent",
+  "preconditions": [
+    "message and authorized context",
+    "budget and evaluation criteria"
+  ],
+  "steps": [
+    "Interpret message and goal",
+    "Retrieve relevant human experience",
+    "Generate response action alternatives",
+    "Select sufficient candidate",
+    "Identify gaps and improvement intentions",
+    "Revise or propose continuation",
+    "Independently compare and retain better version",
+    "Repeat within budget or send sufficient response",
+    "Wait for actual user feedback and learn when authorized"
+  ],
+  "uses": [
+    "ALG-0000",
+    "ALG-0006",
+    "ALG-0007",
+    "ALG-0008",
+    "ALG-0009",
+    "ALG-0010",
+    "ALG-0011",
+    "ALG-0016",
+    "ALG-0017"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "User concept 2026-12-16; synthesis with existing algorithm factory; no novelty claim",
+  "specification": "INFINITE_RESPONSE_GENERATION.md"
+}
