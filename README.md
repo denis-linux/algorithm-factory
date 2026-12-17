@@ -99,3 +99,5 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 - [CDMM/1](https://github.com/denis-linux/methodology/blob/main/cross-domain-optimization.md): [ALG-0036](algorithms/ALG-0036.json) and [ALG-0018](algorithms/ALG-0018.json) now include research-gap functional matching across disciplines. Proposed, not evaluated.
 
 - [SIS/1](https://github.com/denis-linux/AGI/blob/main/SITUATED-INTELLIGENCE-SIMULATION.md): [ALG-0078](algorithms/ALG-0078.json) extended with situated decision simulation and self-reflection; no new duplicate ID. Unvalidated.
+
+- [GAM/1](https://github.com/denis-linux/methodology/blob/main/game-algorithm-transfer.md): [ALG-0041](algorithms/ALG-0041.json) — game trace and engine algorithm mining for verified transfer. Unvalidated.
