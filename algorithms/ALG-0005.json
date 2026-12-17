@@ -10,7 +10,8 @@
     "Define success",
     "find prerequisites backwards",
     "execute forwards",
-    "Adapt storyboard granularity to uncertainty, irreversibility, dependencies and error cost. Split risky transitions into testable intermediate states, merge routine transitions, include alternative outcomes and stop when additional planning costs more than a safe test."
+    "Adapt storyboard granularity to uncertainty, irreversibility, dependencies and error cost. Split risky transitions into testable intermediate states, merge routine transitions, include alternative outcomes and stop when additional planning costs more than a safe test.",
+    "GPS/1: define actual start and observable destination, retrieve existing routes, derive prerequisite milestones backward and check forward feasibility; attach acceptance evidence and next action to each milestone, replan on deviation, bound planning cost and stop on verified goal or blocker"
   ],
   "uses": [],
   "status": "seed_unvalidated",
