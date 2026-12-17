@@ -97,3 +97,5 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 - [ALG-0083 — intelligence-first resource allocation](algorithms/ALG-0083.json): remove service overhead, retain necessary reasoning, allocate budget and verify end-to-end benefit. Unvalidated.
 
 - [CDMM/1](https://github.com/denis-linux/methodology/blob/main/cross-domain-optimization.md): [ALG-0036](algorithms/ALG-0036.json) and [ALG-0018](algorithms/ALG-0018.json) now include research-gap functional matching across disciplines. Proposed, not evaluated.
+
+- [SIS/1](https://github.com/denis-linux/AGI/blob/main/SITUATED-INTELLIGENCE-SIMULATION.md): [ALG-0078](algorithms/ALG-0078.json) extended with situated decision simulation and self-reflection; no new duplicate ID. Unvalidated.
