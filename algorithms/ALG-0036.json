@@ -15,7 +15,8 @@
     "Apply improver and evaluate matched baselines",
     "Archive evidence and update library",
     "Change source or mechanism at plateau",
-    "Improve mining process under independent evaluation and checkpoint"
+    "Improve mining process under independent evaluation and checkpoint",
+    "Transfer a complete donor production process by mapping roles, inputs, outputs, dependencies, stages and acceptance criteria; record incompatible assumptions. Example: film preproduction to scientific protocol and pilot, never predetermine empirical findings."
   ],
   "uses": [
     "ALG-0003",
@@ -29,6 +30,8 @@
     "ALG-0035"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/perspective-shift.md"
+  ],
   "specification": "CROSS_DISCIPLINARY_ALGORITHM_MINING.md"
 }
