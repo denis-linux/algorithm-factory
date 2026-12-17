@@ -9,10 +9,13 @@
   "steps": [
     "Define success",
     "find prerequisites backwards",
-    "execute forwards"
+    "execute forwards",
+    "Adapt storyboard granularity to uncertainty, irreversibility, dependencies and error cost. Split risky transitions into testable intermediate states, merge routine transitions, include alternative outcomes and stop when additional planning costs more than a safe test."
   ],
   "uses": [],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/bidirectional-goal-planning.md"
+  ],
   "provenance": "curated initial seed; no novelty claim"
 }
