@@ -9,6 +9,7 @@
   ],
   "steps": [
     "Define target and frozen metrics",
+    "PMBI/1: define hard and soft target parameters; find runnable existing systems by functional and hardware constraints, filter compatibility and licenses, rank by evidence and adaptation cost, pin and reproduce the best baseline, diagnose measured gaps, reuse fixes first, implement only missing parts; distinguish engineering repair from independently validated scientific novelty",
     "Search prior art and reproduce baseline",
     "Describe operations and diagnose measured limit",
     "Classify constraint and test causal mechanism",
@@ -42,7 +43,8 @@
     "ALG-0017",
     "ALG-0048",
     "ALG-0049",
-    "ALG-0036"
+    "ALG-0036",
+    "ALG-0079"
   ],
   "status": "seed_unvalidated",
   "evidence": [
