@@ -13,7 +13,8 @@
     "Rank ready-made candidates by functional compatibility, licensing, safety, maturity, integration and lifecycle cost",
     "Prefer configure, reuse, replace or compose ready-made components; recursively search integration subproblems; implement only justified gaps",
     "Predict parameter→mechanism→state→metric effect, test controlled interventions and compare matched-quality end-to-end costs including helper overhead",
-    "Accept only verified gains, preserve rollback and provenance; repeat within budget or stop with best validated baseline"
+    "Accept only verified gains, preserve rollback and provenance; repeat within budget or stop with best validated baseline",
+    "Start from the user-visible result and map abstraction layers: eliminate work, delegate tools, distribute independent tasks, specialize, retrieve experience, optimize decoding, model operators and hardware. Measure end-to-end, switch levels at low marginal return, compare quality and overhead; retain failed paths."
   ],
   "uses": [
     "ALG-0011",
@@ -26,7 +27,9 @@
     "ALG-0010"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/bottleneck-driven-optimization.md"
+  ],
   "provenance": "CBA v0.2/RDI operational composition; user hypothesis 2026-12-17; no empirical or novelty claim",
   "specification": "REUSE_FIRST_OPTIMIZATION.md",
   "test_plan": [
