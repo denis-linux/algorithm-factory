@@ -13,7 +13,8 @@
     "Rank feasible candidates by goal alignment, information value, benefit and cost; reserve exploration budget",
     "Run minimum independent tests, accept verified improvements or archive failures",
     "Reapply to promising nodes, change strategy at plateaus, compare improvers on separate tests",
-    "Checkpoint and stop at limits; resume only when authorized"
+    "Checkpoint and stop at limits; resume only when authorized",
+    "RIM/1: choose evidence gaps and informative questions, retrieve independent evidence, update knowledge, switch strategy on repeated no-information queries, stop on sufficiency or budget; abstain rather than force desired answers"
   ],
   "uses": [
     "ALG-0028",
@@ -29,6 +30,7 @@
   "provenance": "GPE/1 extension of IRI and MPU, Denis Konovalov 2026-12-17",
   "test_plan": [
     "Compare linear optimization, brainstorming and GPE at equal budgets",
-    "Measure validated useful applications, user effort, cost, regressions and transfer; preserve independent evaluator"
+    "Measure validated useful applications, user effort, cost, regressions and transfer; preserve independent evaluator",
+    "Compare single-pass, repeated question and evidence-directed inquiry at matched budget"
   ]
 }
