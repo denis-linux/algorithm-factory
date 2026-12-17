@@ -17,7 +17,8 @@
     "Vary one factor first, then bounded factorial combinations to expose interactions; repeat measurements and check reversibility where safe",
     "Fade hints and test independent new tasks and delayed recall; diagnose deficits and select targeted experience if transfer fails",
     "Persist evidence-tagged skill, causal map, prediction and measurement logs, and checkpoint; stop at verified transfer, exhausted budget or blocker",
-    "SIS/1: construct scenario with roles, goals, information, resources, permissions and unknowns; simulate alternative state-action-outcome trajectories, record observable steps and concise rationales, verify predicted consequences independently; apply to own execution to identify justified delegation and tool reuse"
+    "SIS/1: construct scenario with roles, goals, information, resources, permissions and unknowns; simulate alternative state-action-outcome trajectories, record observable steps and concise rationales, verify predicted consequences independently; apply to own execution to identify justified delegation and tool reuse",
+    "SPE/1: infer a bounded transition model from observed authorized trajectories, generate alternative rollouts, rank feasible plans, dry-run and execute only authorized actions, compare actual outcomes with predictions"
   ],
   "uses": [
     "ALG-0024",
@@ -34,7 +35,8 @@
   "status": "seed_unvalidated",
   "evidence": [
     "https://github.com/denis-linux/AGI/blob/main/SITUATED-INTELLIGENCE-SIMULATION.md",
-    "https://github.com/denis-linux/methodology/blob/main/experience-simulation-and-generation.md"
+    "https://github.com/denis-linux/methodology/blob/main/experience-simulation-and-generation.md",
+    "https://github.com/denis-linux/AGI/blob/main/SIMULATION-PROJECT.md"
   ],
   "provenance": "PRL v2.0 extension; user-proposed practical learning with explicit causal parameter effects; composition, no empirical or novelty claim",
   "specification": "EXPERIENCE_REPLAY_LEARNING.md",
@@ -42,6 +44,7 @@
     "Compare theory, worked solutions, replay, and replay with causal parameter maps under equal time and comparable tasks; use independent transfer and delayed tests",
     "Test synthetic interaction, nonmonotonic response, confounded observation and missing historical edges; require calibrated uncertainty and correct provenance",
     "Measure prediction accuracy, mechanism rubric, independent diagnosis, transfer, time, hints, correctness and safety; freeze holdout and evaluator",
-    "Compare direct prompt, role prompt, structured situation simulation and executable environment at matched budget; test transfer and constraint violations"
+    "Compare direct prompt, role prompt, structured situation simulation and executable environment at matched budget; test transfer and constraint violations",
+    "Compare direct automation, ordinary agent and rollout-based agent at matched quality; evaluate held-out trajectories, prediction calibration, manual interventions and full cost"
   ]
 }
