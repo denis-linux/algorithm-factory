@@ -89,3 +89,5 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 
 ## Extrasens — BIM/1
 Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-0080.json) for bidirectional intention–implementation matching. Preserve uncertainty and validate practical applications independently. [Methodology](https://github.com/denis-linux/methodology/tree/main/extrasens-methodologies).
+
+- [ALG-0081 — hierarchical semantic handle prediction](algorithms/ALG-0081.json): versioned short concepts, next-meaning prediction, adaptive resolution and verified fallback. Unvalidated.
