@@ -48,3 +48,6 @@ Use ALG-0062 to coordinate ALG-0055–0061; distinguish physical structure from 
 ## Fundamental reuse-first optimization policy / RFO/1
 **НЕТ СМЫСЛА НИЧЕГО ДЕЛАТЬ С НУЛЯ. БЕРИ ГОТОВОЕ И ОПТИМИЗИРУЙ ПОД СВОИ НУЖДЫ, ПАРАМЕТРЫ И ЖЕЛЕЗО.**
 Use [ALG-0079](algorithms/ALG-0079.json) and [RFO specification](REUSE_FIRST_OPTIMIZATION.md) before proposing new implementation or optimization. Search full solutions, built-in settings and external ready-made mechanisms, then configure, replace or compose; write only justified missing code. Search recursively for integration tasks within budget. Measure causal bottlenecks on actual hardware and validate end-to-end gains at matched quality; respect licenses, security and constraints. A failed search is not proof of novelty or impossibility. Preserve baseline and rollback.
+
+## Extrasens — BIM/1
+Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-0080.json) for bidirectional intention–implementation matching. Preserve uncertainty and validate practical applications independently. [Methodology](https://github.com/denis-linux/methodology/tree/main/extrasens-methodologies).
