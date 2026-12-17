@@ -17,7 +17,8 @@
     "Change source or mechanism at plateau",
     "Improve mining process under independent evaluation and checkpoint",
     "Transfer a complete donor production process by mapping roles, inputs, outputs, dependencies, stages and acceptance criteria; record incompatible assumptions. Example: film preproduction to scientific protocol and pilot, never predetermine empirical findings.",
-    "If a mechanism is independently rediscovered, abstract its functional signature, search known names and sources, distinguish exact correspondence from analogy, expand through related method families and citations. Search subsystem/system/supersystem, time and donor domains; map relational invariants and test transfer. TRIZ Nine Windows, Structure-Mapping and Design-by-Analogy are candidate retrieval frameworks."
+    "If a mechanism is independently rediscovered, abstract its functional signature, search known names and sources, distinguish exact correspondence from analogy, expand through related method families and citations. Search subsystem/system/supersystem, time and donor domains; map relational invariants and test transfer. TRIZ Nine Windows, Structure-Mapping and Design-by-Analogy are candidate retrieval frameworks.",
+    "CDMM/1: extract documented failed steps from research; encode domain-neutral functional graph and invariants; search donor disciplines for successful equivalent processes, map causal relations, reject incompatible assumptions, check prior transfers, test minimal adaptation against strong baseline and archive coverage."
   ],
   "uses": [
     "ALG-0003",
@@ -35,7 +36,8 @@
     "https://github.com/denis-linux/methodology/blob/main/perspective-shift.md",
     "https://doi.org/10.1207/s15516709cog0702_3",
     "https://asq.org/quality-resources/nine-windows",
-    "https://doi.org/10.3390/biomimetics9060344"
+    "https://doi.org/10.3390/biomimetics9060344",
+    "https://github.com/denis-linux/methodology/blob/main/cross-domain-optimization.md"
   ],
   "specification": "CROSS_DISCIPLINARY_ALGORITHM_MINING.md"
 }
