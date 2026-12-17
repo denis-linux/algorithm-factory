@@ -101,3 +101,6 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 - [SIS/1](https://github.com/denis-linux/AGI/blob/main/SITUATED-INTELLIGENCE-SIMULATION.md): [ALG-0078](algorithms/ALG-0078.json) extended with situated decision simulation and self-reflection; no new duplicate ID. Unvalidated.
 
 - [GAM/1](https://github.com/denis-linux/methodology/blob/main/game-algorithm-transfer.md): [ALG-0041](algorithms/ALG-0041.json) — game trace and engine algorithm mining for verified transfer. Unvalidated.
+
+## Life Application Hub — LAH/1
+[Хаб практических применений](life-application-hub/README.md): карточки человека, ИИ и совместной работы; сценарии с ограничениями, независимые тесты и учебные семена. Переиспользовать канонические IDs.
