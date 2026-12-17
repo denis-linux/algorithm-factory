@@ -1,0 +1,34 @@
+{
+  "id": "ALG-0082",
+  "name": "goal_directed_potential_evolution",
+  "goal": "Explore and validate new applications, improvements and meta-improvements while preserving the authorized goal vector",
+  "preconditions": [
+    "explicit goal and immutable constraints",
+    "authorized resources, independent tests and finite budget"
+  ],
+  "steps": [
+    "Map goal, current capabilities, unmet needs and evidence gaps",
+    "Generate informative questions and explore deepening, expansion, transfer, composition, simplification, forecasting and meta-improvement",
+    "Retrieve existing solutions and deduplicate candidates; retain a graph with assumptions, costs, risks and tests",
+    "Rank feasible candidates by goal alignment, information value, benefit and cost; reserve exploration budget",
+    "Run minimum independent tests, accept verified improvements or archive failures",
+    "Reapply to promising nodes, change strategy at plateaus, compare improvers on separate tests",
+    "Checkpoint and stop at limits; resume only when authorized"
+  ],
+  "uses": [
+    "ALG-0028",
+    "ALG-0031",
+    "ALG-0038",
+    "ALG-0042",
+    "ALG-0079"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/infinite-recursive-improvement.md"
+  ],
+  "provenance": "GPE/1 extension of IRI and MPU, Denis Konovalov 2026-12-17",
+  "test_plan": [
+    "Compare linear optimization, brainstorming and GPE at equal budgets",
+    "Measure validated useful applications, user effort, cost, regressions and transfer; preserve independent evaluator"
+  ]
+}
