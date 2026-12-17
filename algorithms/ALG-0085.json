@@ -37,5 +37,31 @@
     "Use synthetic lag/XOR with known noise and IID null",
     "Freeze chronological candidate before prospective test; measure accuracy, cost and uncertainty",
     "Compare meta-generator on held-out task families"
-  ]
+  ],
+  "minimal_variant": {
+    "name": "random_mutation_test_accept",
+    "inputs": [
+      "baseline",
+      "objective",
+      "allowed mutations and ranges",
+      "test harness",
+      "quality and safety constraints",
+      "budget"
+    ],
+    "steps": [
+      "Measure baseline",
+      "Randomly mutate a copy of best",
+      "Validate in isolation",
+      "Measure repeatedly",
+      "Accept only improvement beyond noise without regressions; otherwise revert",
+      "Checkpoint and repeat; independently verify final candidate"
+    ],
+    "llm_required": false,
+    "limitations": [
+      "local optima",
+      "measurement noise",
+      "overfitting evaluator"
+    ],
+    "example": "Game FPS under fixed quality and workload; illustrative only"
+  }
 }
