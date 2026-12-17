@@ -1,0 +1,36 @@
+{
+  "id": "ALG-0081",
+  "name": "hierarchical_semantic_handle_prediction",
+  "goal": "Represent known meanings compactly and predict next concept with adaptive resolution while preserving evidence",
+  "preconditions": [
+    "authorized corpus and local dictionary",
+    "versioned definitions and source links",
+    "baseline and bounded budget"
+  ],
+  "steps": [
+    "Extract atomic claims, concepts, mechanisms and hierarchical relations",
+    "Assign short labels and versioned IDs, retain originals and critical slots",
+    "Resolve known handles locally; reject unknown or conflicting definitions",
+    "Predict candidate next concept using baseline or suitable model; validate constraints",
+    "Expand only missing details; execute authorized typed tools or render human language",
+    "Measure full tokens, time, RAM, quality and errors; retain fallback"
+  ],
+  "uses": [
+    "ALG-0025",
+    "ALG-0032",
+    "ALG-0055",
+    "ALG-0058",
+    "ALG-0079"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/AGI/blob/main/SEMANTIC-INTELLIGENCE.md",
+    "https://github.com/denis-linux/methodology/blob/main/semantic-handle-compression.md"
+  ],
+  "provenance": "Denis Konovalov hypothesis 2026-12-17; no measured gain",
+  "test_plan": [
+    "Compare full prompt, shorthand, handles+lookup and hierarchical retrieval on held-out tasks",
+    "Compare frequency/Markov vs concept predictor; measure quality, actual tokens and end-to-end cost",
+    "Test version mismatch, negation, numeric slots, novel concepts and fallback"
+  ]
+}
