@@ -18,7 +18,8 @@
     "Run controlled experiments and independent validation",
     "Archive evidence and formulate contribution with limitations",
     "Repeat within budget or checkpoint",
-    "For meta-level improvement invoke novelty method corpus mining and plateau transfer; evaluate discovery methods independently"
+    "For meta-level improvement invoke novelty method corpus mining and plateau transfer; evaluate discovery methods independently",
+    "Apply cinematic research previsualization: retrieve prior art, storyboard conditional experiments, rehearse with cheap simulations and pilots, freeze confirmatory criteria before main data collection, execute and independently analyze all outcomes including null results. Distinguish exploratory from confirmatory analysis and never script the empirical finding."
   ],
   "uses": [
     "ALG-0000",
@@ -39,7 +40,9 @@
     "ALG-0049"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md"
+  ],
   "provenance": "Synthesis of existing repository methodology and cross-domain plateau escape; no novelty claim",
   "specification": "SCIENTIFIC_NOVELTY_ALGORITHM.md"
 }
