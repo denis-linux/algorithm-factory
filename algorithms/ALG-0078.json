@@ -18,7 +18,8 @@
     "Fade hints and test independent new tasks and delayed recall; diagnose deficits and select targeted experience if transfer fails",
     "Persist evidence-tagged skill, causal map, prediction and measurement logs, and checkpoint; stop at verified transfer, exhausted budget or blocker",
     "SIS/1: construct scenario with roles, goals, information, resources, permissions and unknowns; simulate alternative state-action-outcome trajectories, record observable steps and concise rationales, verify predicted consequences independently; apply to own execution to identify justified delegation and tool reuse",
-    "SPE/1: infer a bounded transition model from observed authorized trajectories, generate alternative rollouts, rank feasible plans, dry-run and execute only authorized actions, compare actual outcomes with predictions"
+    "SPE/1: infer a bounded transition model from observed authorized trajectories, generate alternative rollouts, rank feasible plans, dry-run and execute only authorized actions, compare actual outcomes with predictions",
+    "EEM/1: identify missing capability, retrieve authorized external successful and failed experience, rank by evidence and context match, reconstruct state-action-outcome with unknowns, extract conditional rules, adapt and test transfer independently"
   ],
   "uses": [
     "ALG-0024",
