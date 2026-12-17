@@ -95,3 +95,5 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 - [ALG-0082 — goal-directed potential evolution](algorithms/ALG-0082.json): open-ended capability graph, informative questions, goal-aligned experiments and bounded meta-improvement. Unvalidated.
 
 - [ALG-0083 — intelligence-first resource allocation](algorithms/ALG-0083.json): remove service overhead, retain necessary reasoning, allocate budget and verify end-to-end benefit. Unvalidated.
+
+- [CDMM/1](https://github.com/denis-linux/methodology/blob/main/cross-domain-optimization.md): [ALG-0036](algorithms/ALG-0036.json) and [ALG-0018](algorithms/ALG-0018.json) now include research-gap functional matching across disciplines. Proposed, not evaluated.
