@@ -86,3 +86,6 @@ Use ALG-0031 as the bounded orchestration entry point, ALG-0030 for assimilation
 
 ## Experience Replay Learning (ERL/1)
 - [Causal experience replay specification](EXPERIENCE_REPLAY_LEARNING.md) — reconstruct engineering trajectories, predict parameter interventions, measure mechanisms and independently test transfer. Canonical [ALG-0078](algorithms/ALG-0078.json); unvalidated seed. [PRL v2.0 methodology](https://github.com/denis-linux/methodology/blob/main/path-reconstruction-learning.md).
+
+## Extrasens — BIM/1
+Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-0080.json) for bidirectional intention–implementation matching. Preserve uncertainty and validate practical applications independently. [Methodology](https://github.com/denis-linux/methodology/tree/main/extrasens-methodologies).
