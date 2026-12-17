@@ -13,7 +13,8 @@
     "For reusable agent skills, store a versioned recipe separately from the executable and index both independently. Prefer the recipe for composed tasks; if either representation is missing or stale, recover only the missing part from trusted metadata or a bounded teacher. Test and publish consistent versions atomically, then re-enter the ordinary execution path. Cache procedures, not volatile observations; recheck prerequisites and collect fresh inputs on every invocation.",
     "Before acquiring an externally demonstrated skill, compare repeated authorized delegation against acquisition, independent validation, execution and maintenance over an explicit horizon. Under equal quality and transferable permissions, use N(d-s)>K+M as a conditional break-even test (N expected repetitions, d delegated cost, s own execution cost, K acquisition and validation, M maintenance). Use uncertainty ranges, retain a fallback and decline acquisition if permissions or safety constraints are incompatible. Test on independent workloads; no measured benefit implied.",
     "Treat inverse recipe reconstruction as potentially ambiguous: filter independent trusted candidates by contract, version, permissions and postconditions; if evidence cannot discriminate, abstain or request only the missing constraint. Test shared failure domains. Before normal-path replay classify side effects; use stable operation identity and reconcile uncertain outcomes before retry. A confirmed effect returns its receipt rather than executing again. Measure total creation, validation and maintenance cost against reuse at matched correctness.",
-    "When a validated procedure contains recurring mechanical decisions, expose a bounded typed macro-operation with preconditions, explicit outputs, useful error diagnostics and verification rather than requiring the model to reconstruct every action. Preserve a safe fallback for non-routine cases. Compare unchanged executor with free-form, macro and hybrid interfaces at matched end-to-end quality; measure necessary decisions, failed calls, observation size and total maintenance cost. More available actions do not necessarily imply an easier control interface."
+    "When a validated procedure contains recurring mechanical decisions, expose a bounded typed macro-operation with preconditions, explicit outputs, useful error diagnostics and verification rather than requiring the model to reconstruct every action. Preserve a safe fallback for non-routine cases. Compare unchanged executor with free-form, macro and hybrid interfaces at matched end-to-end quality; measure necessary decisions, failed calls, observation size and total maintenance cost. More available actions do not necessarily imply an easier control interface.",
+    "Recover evidence-backed successful process before automation; map each step to preconditions, output, tool and test; eliminate unnecessary work, reuse existing tools, retain researcher accountability and independently verify results."
   ],
   "uses": [
     "ALG-0000",
@@ -25,7 +26,8 @@
     {
       "source": "https://github.com/denis-linux/research/blob/main/studies/agi-agent-harness-and-extensible-automation/second-pass.md",
       "scope": "Qualitative interface mechanism; independent efficacy untested."
-    }
+    },
+    "https://github.com/denis-linux/methodology/blob/main/maximum-automation-methodology.md"
   ],
   "provenance": "OIE design extension; no novelty or performance claim",
   "test_plan": [
