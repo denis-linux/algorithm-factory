@@ -16,7 +16,8 @@
     "Search prior art by mechanism and function; distinguish new combination from demonstrated scientific contribution.",
     "Archive useful verified offspring for subsequent crossover; retain failed attempts separately and untested candidates as seeds.",
     "Repeat within budget, checkpoint after each attempt; diversify donors at plateau and stop on budget, error or external request.",
-    "For a bounded crossover candidate, combine counterfactual removal with a real-world functional analogy: remove a component in the model, identify the violated postcondition, retrieve a donor mechanism that fulfills it, map interfaces and constraints back, compare with simple replacement and ablate donor contribution. Do not equate metaphor with physical feasibility."
+    "For a bounded crossover candidate, combine counterfactual removal with a real-world functional analogy: remove a component in the model, identify the violated postcondition, retrieve a donor mechanism that fulfills it, map interfaces and constraints back, compare with simple replacement and ablate donor contribution. Do not equate metaphor with physical feasibility.",
+    "Sample-based composition: choose attributed, compatible donor mechanisms by explicit interest and utility, generate minimal mutations or compositions, compare each donor and strongest baseline; preference guides exploration, not validation. Respect licenses and distinguish copied prose from original synthesis."
   ],
   "uses": [
     "ALG-0001",
@@ -33,7 +34,8 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [
-    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md"
+    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md",
+    "https://github.com/denis-linux/methodology/blob/main/novelty-algorithm.md"
   ],
   "provenance": "User dialogue 2026-12-17; specialization of ALG-0035 and ALG-0002, not a claim of a new crossover principle. 2026-12-17: deep structural qualitative audit; unvalidated candidate refinement.",
   "sources": [
