@@ -17,7 +17,8 @@
     "проверь инварианты",
     "собери удобную абстракцию и повтори тест",
     "Before removing an implementation, enumerate required output obligations and invariants, counterfactually remove the component, and identify an authorized owner for each surviving obligation. Reject a simplification that leaves obligations unowned; eliminate obligations only with explicit evidence they are unnecessary. Distinguish logical roles from physical executors.",
-    "Choose the abstraction descent using decision value: at each level list feasible operators and blocking unknowns; descend selectively if new evidence can materially change the choice or is needed to verify mandatory invariants. Test at the shallowest sufficient level, then re-abstract; compare exhaustive, shallow and adaptive descent on multi-level faults."
+    "Choose the abstraction descent using decision value: at each level list feasible operators and blocking unknowns; descend selectively if new evidence can materially change the choice or is needed to verify mandatory invariants. Test at the shallowest sufficient level, then re-abstract; compare exhaustive, shallow and adaptive descent on multi-level faults.",
+    "Traverse implementation, production and effect axes from artifact to function and audience-specific value, then search alternative realizations that preserve required effects; test equivalence instead of assuming it."
   ],
   "uses": [
     "ALG-0001",
@@ -28,7 +29,8 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [
-    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md"
+    "https://github.com/denis-linux/research/blob/main/studies/agi-functional-context-switching/hidden-mechanisms.md",
+    "https://github.com/denis-linux/methodology/blob/main/abstraction-removal-methodology.md"
   ],
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim 2026-12-17: deep structural qualitative audit, H01/H02/H10/H11; unvalidated candidate refinement.",
   "specification": "https://github.com/denis-linux/methodology/blob/main/fundamental-simplification.md",
