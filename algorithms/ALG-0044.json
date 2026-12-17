@@ -7,6 +7,7 @@
     "Frozen acceptance criteria, authorized scope and bounded resources"
   ],
   "steps": [
+    "ICF/1: immediately capture the user's original idea and desired outcome before expanding details; keep original and interpretation separate.",
     "RID/1 preflight: read relevant mistake memory and existing methodology; recursively ask why the initial idea matters and what effect it serves, test whether an alternative means satisfies the goal, retain independent interests and constraints, stop at a user-endorsed actionable intention, then backchain to the next necessary task before selecting methods. Do not invent motives.",
     "Определи исходный результат",
     "выдели глагол намерения",
@@ -17,7 +18,8 @@
     "выполни проверку",
     "сохрани цель и следующий шаг",
     "Compress the decision boundary rather than merely shortening the report: filter infeasible and dominated alternatives, execute routine reversible choices within authorized policy, and ask the human only for material unresolved preference conflicts or mandatory approval. Present up to three distinct actionable options plus status quo where relevant; show common metrics, evidence status, uncertainty, reversibility and significant losses. Do not conceal a superior fourth option, manufacture percentages or treat three options as mandatory when fewer suffice.",
-    "Model multiple transformation goals as potentially noncommuting operators. Freeze each metric and invariant; map prerequisites, conflicts and reversibility; test materially different orderings in a sandbox within budget; rebaseline after each accepted change. Avoid factorial enumeration and preserve user priorities; compare fixed ordering with dependency-aware ordering."
+    "Model multiple transformation goals as potentially noncommuting operators. Freeze each metric and invariant; map prerequisites, conflicts and reversibility; test materially different orderings in a sandbox within budget; rebaseline after each accepted change. Avoid factorial enumeration and preserve user priorities; compare fixed ordering with dependency-aware ordering.",
+    "RID/1.1: identify the underlying need, compare alternative goals including status quo, test whether the original goal is independently valued, evaluate evidence, time, effort, autonomy and opportunity cost before optimizing a route."
   ],
   "uses": [
     "ALG-0006",
