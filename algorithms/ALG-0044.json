@@ -7,6 +7,7 @@
     "Frozen acceptance criteria, authorized scope and bounded resources"
   ],
   "steps": [
+    "RID/1 preflight: read relevant mistake memory and existing methodology; recursively ask why the initial idea matters and what effect it serves, test whether an alternative means satisfies the goal, retain independent interests and constraints, stop at a user-endorsed actionable intention, then backchain to the next necessary task before selecting methods. Do not invent motives.",
     "Определи исходный результат",
     "выдели глагол намерения",
     "переведи его в измеримую метрику и порог",
@@ -32,7 +33,8 @@
   "validation": "Не считать намерение метрикой само по себе; не менять критерии после теста. Проверять качество, затраты и побочные эффекты.",
   "test_plan": [
     "Compare full report, fixed A/B/C and adaptive decision interface on frozen alternatives, including dominant, fourth-best and unknown-effect cases; measure decision quality, avoidable interactions, missed alternatives and mandatory approval compliance.",
-    "Синтетические цепочки с известными зависимостями и коммутирующими парами; сравнить фиксированный порядок, случайный и dependency-aware, измерить итоговое качество, стоимость и регрессии."
+    "Синтетические цепочки с известными зависимостями и коммутирующими парами; сравнить фиксированный порядок, случайный и dependency-aware, измерить итоговое качество, стоимость и регрессии.",
+    "Compare literal goal planning with RID/1 for goal-means confusion, owner satisfaction, avoidable work, false motive inference and excessive questions."
   ],
   "sources": [
     "https://github.com/denis-linux/research/blob/main/studies/recursive-improvement-dialogue-mining/hidden-mechanisms.md",
