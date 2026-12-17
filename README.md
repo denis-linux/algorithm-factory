@@ -93,3 +93,5 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 - [ALG-0081 — hierarchical semantic handle prediction](algorithms/ALG-0081.json): versioned short concepts, next-meaning prediction, adaptive resolution and verified fallback. Unvalidated.
 
 - [ALG-0082 — goal-directed potential evolution](algorithms/ALG-0082.json): open-ended capability graph, informative questions, goal-aligned experiments and bounded meta-improvement. Unvalidated.
+
+- [ALG-0083 — intelligence-first resource allocation](algorithms/ALG-0083.json): remove service overhead, retain necessary reasoning, allocate budget and verify end-to-end benefit. Unvalidated.
