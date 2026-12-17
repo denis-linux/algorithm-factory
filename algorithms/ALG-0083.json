@@ -12,7 +12,9 @@
     "Preserve critical facts and adequate reasoning; validate typed contracts and permissions",
     "Allocate saved resources to difficult decisions only when useful; select adaptive reasoning budget",
     "Compare ablations at equal quality and equal budget, including all participant costs",
-    "Promote verified improvement or rollback; reflect and improve selection policy on independent tasks"
+    "Promote verified improvement or rollback; reflect and improve selection policy on independent tasks",
+    "SLA/1: predict alternative state trajectories with adaptive lookahead, select verified action before deadline, eliminate unnecessary steps but preserve safety checks",
+    "AID/1: construct operator-tagged tasks, compare language/programming/algorithmic curricula and external memory at matched compute, measure held-out transfer and retention rather than verbosity"
   ],
   "uses": [
     "ALG-0028",
@@ -24,12 +26,14 @@
   "status": "seed_unvalidated",
   "evidence": [
     "https://github.com/denis-linux/AGI/blob/main/INTELLIGENCE-FIRST-ARCHITECTURE.md",
-    "https://github.com/denis-linux/methodology/blob/main/absolute-minimum-methodology.md"
+    "https://github.com/denis-linux/methodology/blob/main/absolute-minimum-methodology.md",
+    "https://github.com/denis-linux/AGI/blob/main/ALGORITHMIC-INTELLIGENCE-TRAINING.md"
   ],
   "provenance": "IFA/1, Denis Konovalov 2026-12-17; not experimentally validated",
   "test_plan": [
     "Compare same strong model with ordinary outputs, terse outputs, tools and semantic delegation",
     "Measure verified task success, total tokens, latency, RAM, energy, regressions and transfer",
-    "Check failures from ambiguous handles, excessive delegation, insufficient reasoning and formatter errors"
+    "Check failures from ambiguous handles, excessive delegation, insufficient reasoning and formatter errors",
+    "Compare reactive, fixed and adaptive lookahead under deadlines; matched-budget training ablations with family-held-out tests"
   ]
 }
