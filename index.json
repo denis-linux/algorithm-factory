@@ -410,6 +410,11 @@
       "id": "ALG-0081",
       "name": "hierarchical_semantic_handle_prediction",
       "path": "algorithms/ALG-0081.json"
+    },
+    {
+      "id": "ALG-0082",
+      "name": "goal_directed_potential_evolution",
+      "path": "algorithms/ALG-0082.json"
     }
   ]
 }
