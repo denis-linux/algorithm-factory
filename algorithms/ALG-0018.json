@@ -20,7 +20,8 @@
     "Repeat within budget or checkpoint",
     "For meta-level improvement invoke novelty method corpus mining and plateau transfer; evaluate discovery methods independently",
     "Apply cinematic research previsualization: retrieve prior art, storyboard conditional experiments, rehearse with cheap simulations and pilots, freeze confirmatory criteria before main data collection, execute and independently analyze all outcomes including null results. Distinguish exploratory from confirmatory analysis and never script the empirical finding.",
-    "Minimal Scientific Contribution: retrieve attributed prior work and runnable baseline; identify an open question, select the smallest meaningful intervention, freeze evaluation, compare strong controls and measure uncertainty. Distinguish an implementation gap and cosmetic change from new knowledge; retain null results and report original contribution without plagiarism."
+    "Minimal Scientific Contribution: retrieve attributed prior work and runnable baseline; identify an open question, select the smallest meaningful intervention, freeze evaluation, compare strong controls and measure uncertainty. Distinguish an implementation gap and cosmetic change from new knowledge; retain null results and report original contribution without plagiarism.",
+    "Reconstruct documented MSc-to-PhD trajectories from linked theses, papers and repositories; verify identity, dates, scientific contribution and evidence; extract transition operators, compile authorized repeatable steps into tool workflows and independently validate. Do not invent trajectories or findings."
   ],
   "uses": [
     "ALG-0000",
@@ -42,6 +43,7 @@
   ],
   "status": "seed_unvalidated",
   "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md",
     "https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md",
     "https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md"
   ],
