@@ -15,7 +15,8 @@
     "адаптируй под её ограничения",
     "проверь в изолированной среде",
     "сравни с baseline",
-    "сохрани перенос и отрицательные результаты"
+    "сохрани перенос и отрицательные результаты",
+    "GAM/1: select a game by target cognitive capability; retrieve rules, wins, losses, annotated traces and existing engines; reconstruct state/action/outcome with information available at decision time; compare matched states and counterfactuals in a simulator; infer conditional operators with uncertainty; retrieve known names and sources; distinguish human strategy from engine algorithm; validate transfer under matched assumptions and held-out tasks; generate verified AID training examples"
   ],
   "uses": [
     "ALG-0003",
@@ -24,7 +25,12 @@
     "ALG-0008"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/game-algorithm-transfer.md",
+    "https://doi.org/10.1126/science.aav1175",
+    "https://doi.org/10.1016/0004-3702(95)00126-3",
+    "https://proceedings.neurips.cc/paper_files/paper/2007/hash/08d98638c6fcd194a4b1e6992063e944-Abstract.html"
+  ],
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
   "specification": "https://github.com/denis-linux/methodology/blob/main/game-algorithm-transfer.md",
   "example": "Speedrun → сокращение лишних этапов; save/load → checkpoint и rollback; фарм → автоматизация повторов; NPC → ограниченный исполнитель; дерево навыков → граф зависимостей обучения; симуляция → безопасные эксперименты; модификация → адаптация.",
