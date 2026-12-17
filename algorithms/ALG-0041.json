@@ -16,7 +16,8 @@
     "проверь в изолированной среде",
     "сравни с baseline",
     "сохрани перенос и отрицательные результаты",
-    "GAM/1: select a game by target cognitive capability; retrieve rules, wins, losses, annotated traces and existing engines; reconstruct state/action/outcome with information available at decision time; compare matched states and counterfactuals in a simulator; infer conditional operators with uncertainty; retrieve known names and sources; distinguish human strategy from engine algorithm; validate transfer under matched assumptions and held-out tasks; generate verified AID training examples"
+    "GAM/1: select a game by target cognitive capability; retrieve rules, wins, losses, annotated traces and existing engines; reconstruct state/action/outcome with information available at decision time; compare matched states and counterfactuals in a simulator; infer conditional operators with uncertainty; retrieve known names and sources; distinguish human strategy from engine algorithm; validate transfer under matched assumptions and held-out tasks; generate verified AID training examples",
+    "LAH/1: map extracted operator to actual human, AI or hybrid context, resources, permissions and constraints; produce concrete action card, test and held-out training example; register in life-application-hub without claiming untested benefit"
   ],
   "uses": [
     "ALG-0003",
@@ -29,7 +30,9 @@
     "https://github.com/denis-linux/methodology/blob/main/game-algorithm-transfer.md",
     "https://doi.org/10.1126/science.aav1175",
     "https://doi.org/10.1016/0004-3702(95)00126-3",
-    "https://proceedings.neurips.cc/paper_files/paper/2007/hash/08d98638c6fcd194a4b1e6992063e944-Abstract.html"
+    "https://proceedings.neurips.cc/paper_files/paper/2007/hash/08d98638c6fcd194a4b1e6992063e944-Abstract.html",
+    "https://github.com/denis-linux/methodology/blob/main/life-application-methodology.md",
+    "https://github.com/denis-linux/algorithm-factory/blob/main/life-application-hub/README.md"
   ],
   "provenance": "User discussion 2026-12-16; composed from existing repository methods; no empirical or novelty claim",
   "specification": "https://github.com/denis-linux/methodology/blob/main/game-algorithm-transfer.md",
