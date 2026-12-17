@@ -11,7 +11,8 @@
     "Check schema, coverage, timestamps and versions",
     "Identify gaps and reuse candidates",
     "For hardware-aware execution, distinguish advertised, enabled, allocated and measured capabilities; inspect physical cores versus SMT siblings, NUMA, active memory channels and shared bandwidth. Profile isolated and concurrent representative operations before choosing task placement; report theoretical bounds separately from measurements. Do not export private topology or identifiers without authorization.",
-    "For architecture exploration, search for adequate complete solutions first; if none fits, inventory reusable mechanisms by functional slot, input/output types, interfaces, constraints, maturity, provenance, availability, cost and uncertainty. Record incompatible combinations, estimate search cost, stop on a finite budget or sufficient feasible coverage, and pass compatible candidates to ALG-0002/ALG-0076 for comparison. A catalog is not proof of feasibility."
+    "For architecture exploration, search for adequate complete solutions first; if none fits, inventory reusable mechanisms by functional slot, input/output types, interfaces, constraints, maturity, provenance, availability, cost and uncertainty. Record incompatible combinations, estimate search cost, stop on a finite budget or sufficient feasible coverage, and pass compatible candidates to ALG-0002/ALG-0076 for comparison. A catalog is not proof of feasibility.",
+    "TOF/1: for a given tool extract verified typed capabilities, enumerate bounded feasible operations, outcomes and technology compositions with AND/OR prerequisites; map effects to stakeholder tasks and candidate needs via ALG-0060, backchain from those needs to minimum sufficient capabilities, compare existing alternatives and no-build option, rank and independently test selected candidates. Preserve unknowns and rejected branches; no guarantee of exhaustive coverage or demand."
   ],
   "uses": [
     "ALG-0008",
@@ -22,11 +23,13 @@
     "https://github.com/denis-linux/forecaster/blob/main/research/protocols/copy-run-feedback.md",
     "https://github.com/denis-linux/forecaster/blob/main/research/daily_forecasts/2026-12-17.md",
     "https://github.com/denis-linux/research/blob/main/studies/cpu-native-intelligence/record.json",
-    "https://github.com/denis-linux/research/blob/main/studies/function-first-design-space-expansion/README.md"
+    "https://github.com/denis-linux/research/blob/main/studies/function-first-design-space-expansion/README.md",
+    "https://github.com/denis-linux/methodology/blob/main/object-first-utilization-methodology.md"
   ],
   "specification": "COPY_RUN_FEEDBACK.md",
   "test_plan": [
     "Compare two memory-bound workers alone and together; verify thread counts are not treated as physical cores and unknown channel configuration is not inferred from module count.",
-    "Compare early design commitment versus bounded typed inventory on synthetic modular environmental monitoring tasks at equal budget; count feasible candidates, independent quality and total effort."
+    "Compare early design commitment versus bounded typed inventory on synthetic modular environmental monitoring tasks at equal budget; count feasible candidates, independent quality and total effort.",
+    "Compare free brainstorming and TOF/1 with and without backward need matching on held-out tools and tasks at equal budget; measure confirmed useful applications, feasibility errors, human time and total cost."
   ]
 }
