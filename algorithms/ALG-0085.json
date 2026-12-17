@@ -1,0 +1,41 @@
+{
+  "id": "ALG-0085",
+  "name": "recursive_algorithm_evolution",
+  "goal": "Discover verified algorithm improvements without requiring semantic reasoning for each mutation",
+  "preconditions": [
+    "measurable objective",
+    "independent evaluator",
+    "bounded executable representation",
+    "baseline and frozen acceptance criteria"
+  ],
+  "steps": [
+    "Reuse existing genetic programming or synthesis tools",
+    "Generate valid random mutations and crossover",
+    "Execute in isolated resource-bounded environment",
+    "Score on development data; preserve diverse elites and logs",
+    "Repeat within budget; checkpoint and stop on plateau",
+    "Freeze candidate and validate on fresh independent data; reject regressions",
+    "Evolve generator and selection policy on separate task families without modifying independent evaluator"
+  ],
+  "uses": [
+    "ALG-0006",
+    "ALG-0008",
+    "ALG-0017",
+    "ALG-0066",
+    "ALG-0072",
+    "ALG-0079"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/recursive-algorithm-evolution.md",
+    "https://github.com/denis-linux/research/blob/main/studies/binary-sequence-prediction/recursive-algorithm-evolution.md",
+    "https://github.com/DEAP/deap"
+  ],
+  "provenance": "RAE/1, discussion 2026-12-17–18",
+  "test_plan": [
+    "Compare equal-budget random search, GP and simple baseline",
+    "Use synthetic lag/XOR with known noise and IID null",
+    "Freeze chronological candidate before prospective test; measure accuracy, cost and uncertainty",
+    "Compare meta-generator on held-out task families"
+  ]
+}
