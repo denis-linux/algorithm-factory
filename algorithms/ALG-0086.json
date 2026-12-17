@@ -1,0 +1,35 @@
+{
+  "id": "ALG-0086",
+  "name": "candidate_to_doctoral_evolution",
+  "goal": "Develop a candidate dissertation into a coherent, independently validated doctoral research program through recursive dissertation fusion and generalization.",
+  "preconditions": [
+    "Full source dissertation and verified results",
+    "Defined specialty, research budget and evaluation criteria",
+    "Access to prior art and independent expert review"
+  ],
+  "steps": [
+    "Extract established results, assumptions, proofs, limitations and open questions; distinguish author claims from verified evidence.",
+    "Define a major scientific problem and desired doctoral contribution before selecting methods.",
+    "Apply ALG-0018/RCP to reconstruct subsequent research and search international and cross-disciplinary prior art.",
+    "For each limitation search existing dissertations and papers by functional problem; extract reusable mathematical methods, assumptions and evidence; attribute sources.",
+    "Compose compatible methods into a unified model; recover original results as special cases; reject incompatible or redundant components.",
+    "Generate transition operators: generalize, relax assumptions, deepen proofs, combine theories, broaden applicability, resolve fundamental contradictions, optimize the research system itself.",
+    "Rank candidate problems by scientific significance, novelty evidence, feasibility, coherence and measurable benefit; choose a central problem rather than accumulating unrelated methods.",
+    "For each problem specify mathematical formulation, candidate solution, theorem statement with assumptions, proof strategy, counterexamples, baseline, experiment and falsification criterion.",
+    "Solve the smallest tractable special case analytically; independently check derivations; progressively generalize and compare with strong baselines.",
+    "Search nearest prior art again before asserting novelty; retain negative results and distinguish hypotheses, proven results and empirical evidence.",
+    "Repeat limitation diagnosis, literature retrieval, method fusion, proof and validation until a coherent contribution emerges or budget expires.",
+    "Map validated contributions to articles and dissertation chapters; check current doctoral degree requirements and specialty fit with experts.",
+    "Prepare a research roadmap and presentation for the original researcher; request feedback and revise. Do not publish unpublished source material without permission."
+  ],
+  "uses": [
+    "ALG-0018",
+    "ALG-0036"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json"
+  ],
+  "provenance": "Derived from a December 2026 dissertation-development dialogue; conceptual workflow, not evidence of doctoral-level novelty or degree eligibility.",
+  "specification": "CANDIDATE_TO_DOCTORAL_EVOLUTION.md"
+}
