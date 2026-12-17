@@ -1,0 +1,36 @@
+{
+  "id": "ALG-0084",
+  "name": "adaptive_predictor_selection",
+  "goal": "Improve verified next-bit accuracy by selecting complementary predictors",
+  "preconditions": [
+    "chronological data",
+    "frozen evaluation protocol",
+    "diverse candidate predictors"
+  ],
+  "steps": [
+    "Reuse existing DES and online learning libraries",
+    "Generate and freeze predictions before observing each outcome",
+    "Train coordinator on historical out-of-sample predictions and context",
+    "Compare majority, weighted voting and dynamic selection",
+    "Reveal outcome and update memory and models under fixed rules",
+    "Search new predictors on validation only; promote only verified improvements on fresh data"
+  ],
+  "uses": [
+    "ALG-0053",
+    "ALG-0066",
+    "ALG-0069",
+    "ALG-0072",
+    "ALG-0079"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/scikit-learn-contrib/DESlib",
+    "https://github.com/denis-linux/methodology/blob/main/collective-predictor-selection.md"
+  ],
+  "provenance": "CPS/1, discussion 2026-12-17",
+  "test_plan": [
+    "Compare always-1, best single model and coordinator on identical chronological events",
+    "Measure accuracy, error dependence, logloss and cost",
+    "Ablate recursive levels and simulation; confirm on fresh data"
+  ]
+}
