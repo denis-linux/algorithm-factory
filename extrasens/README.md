@@ -1,7 +1,16 @@
-# Экстрасенс — Extrasens algorithms
+# Экстрасенс — алгоритмы проекта GOD-AGI
 
-- [ALG-0080 — BIM/1](ALG-0080.json): bidirectional matching of needs and implementations, practical applications, conditional forecasts.
-- Reuses ALG-0044, ALG-0060, ALG-0063, ALG-0005, ALG-0008, ALG-0011, ALG-0079 from the [main index](../index.json).
-- [Methodology](https://github.com/denis-linux/methodology/tree/main/extrasens-methodologies).
+## Что здесь находится
+Инструкции для будущей программы, которая ищет связь между желаниями человека и возможностями существующих технологий.
 
-Read mistake memory before research; verify evidence and preserve uncertainty. JSON records are specifications, not running software or proof of paranormal capabilities.
+[ALG-0080 — главный алгоритм](ALG-0080.json): если известно намерение — найти реализацию; если известна реализация — предложить полезные применения; если известны обе стороны — найти недостающие шаги.
+
+Пример: хочу искать информацию в сканах — программа ищет готовые средства распознавания текста и поиска. Если уже имеется средство распознавания текста — программа предлагает поиск по архиву и другие возможные применения. Затем проверяет, что решение действительно работает и нужно пользователю.
+
+## Связи
+- [Подробная методология](https://github.com/denis-linux/methodology/tree/main/extrasens-methodologies).
+- [Архитектура GOD-AGI](https://github.com/denis-linux/AGI/tree/main/GOD-AGI).
+- [База ошибок](https://github.com/denis-linux/methodology/blob/main/mistakes/README.md) — читать перед исследованием.
+- [Общий каталог алгоритмов](../index.json): используются ALG-0044, ALG-0060, ALG-0063, ALG-0005, ALG-0008, ALG-0011, ALG-0079.
+
+Файл JSON — структурированная инструкция для ИИ и будущей программы, а не работающий код. Возможные применения и прогнозы нужно проверять; сверхъестественные способности не доказаны.
