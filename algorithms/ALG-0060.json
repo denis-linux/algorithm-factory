@@ -14,7 +14,8 @@
     "Use safe interventions to distinguish alternatives",
     "Register conditional mechanism and limitations",
     "When reconstructing from a known end and explicit start, distinguish mandatory conjunctive prerequisites from alternative routes and chronological links from material or causal dependencies. Turn each unresolved required input into a scoped research question; represent cycles with explicit prior state or initial conditions and verify the reconstructed route forward without assuming the actual historical path is unique.",
-    "For narrative or logged experience, compare forward state prediction with set-valued predecessor reconstruction conditioned on observations and actions. Generate counterfactual trajectories only from explicit transition assumptions; distinguish observed, simulated and unknown edges. Test on unseen trajectories and ambiguous predecessors before using generated experience for training."
+    "For narrative or logged experience, compare forward state prediction with set-valued predecessor reconstruction conditioned on observations and actions. Generate counterfactual trajectories only from explicit transition assumptions; distinguish observed, simulated and unknown edges. Test on unseen trajectories and ambiguous predecessors before using generated experience for training.",
+    "ICF-C/1: map observations backward through function, bottleneck, task, goal, intention, desire and stakeholder need; retain competing hypotheses and unknown. Plan forward under resource constraints, predict observable next actions conditionally, freeze forecasts before outcomes, update on informative evidence, evaluate accuracy and calibration by observation-prefix length."
   ],
   "uses": [
     "ALG-0033",
@@ -28,9 +29,13 @@
   "specification": "UNIVERSAL_EXPERIENCE_EVOLUTION.md",
   "test_plan": [
     "Use hidden-edge graphs with AND/OR branches, cyclic initial states and coincident chronology; compare linear reconstruction with typed dependency frontier and forward validation.",
-    "Compare forward-only and bidirectional reconstruction on held-out trajectories with non-invertible transitions; score prediction, predecessor coverage and false certainty."
+    "Compare forward-only and bidirectional reconstruction on held-out trajectories with non-invertible transitions; score prediction, predecessor coverage and false certainty.",
+    "Compare ordinary goal recognition, frequency baseline and layered intention-chain forecasting on held-out dated traces; ablate motivation layers and test prefixes of 1, 2, 4, 8 observations, including goal changes and redundant evidence."
   ],
   "sources": [
-    "https://github.com/denis-linux/research/blob/main/studies/research-tool-trajectory-learning/README.md"
+    "https://github.com/denis-linux/research/blob/main/studies/research-tool-trajectory-learning/README.md",
+    "https://github.com/denis-linux/methodology/blob/main/reverse-causal-forecasting.md",
+    "https://ijcai.org/proceedings/2009/296",
+    "https://doi.org/10.1016/j.cognition.2009.07.005"
   ]
 }
