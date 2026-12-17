@@ -1,5 +1,8 @@
 # algorithm-factory
 
+## Start here — reusable procedures
+A machine-readable catalog of reusable problem-solving steps. [Index](index.json) is canonical; [practical applications](life-application-hub/README.md) explain use in human and AI tasks. [Research map](https://github.com/denis-linux/denis-linux/blob/main/RESEARCH-MAP.md). Status is per record; proposed algorithms are not validated software or evidence of intelligence gains.
+
 # НЕТ СМЫСЛА НИЧЕГО ДЕЛАТЬ С НУЛЯ. БЕРИ ГОТОВОЕ И ОПТИМИЗИРУЙ ПОД СВОИ НУЖДЫ, ПАРАМЕТРЫ И ЖЕЛЕЗО.
 
 **Фундаментальный алгоритм:** [RFO/1](REUSE_FIRST_OPTIMIZATION.md) · [ALG-0079](algorithms/ALG-0079.json). Перед созданием или оптимизацией найди готовые решения и инструменты; настрой и соедини готовое с готовым; разработай только обоснованный пробел. Проверяй на целевом железе, с учётом всех затрат и качества. [Методология](https://github.com/denis-linux/methodology/blob/main/constraint-based-adaptation.md).
