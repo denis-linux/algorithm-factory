@@ -425,6 +425,11 @@
       "id": "ALG-0084",
       "name": "adaptive_predictor_selection",
       "path": "algorithms/ALG-0084.json"
+    },
+    {
+      "id": "ALG-0085",
+      "name": "recursive_algorithm_evolution",
+      "path": "algorithms/ALG-0085.json"
     }
   ]
 }
