@@ -1,0 +1,35 @@
+{
+  "id": "ALG-0083",
+  "name": "intelligence_first_resource_allocation",
+  "goal": "Maximize verified decision quality per total resource budget by eliminating service overhead without impairing necessary reasoning",
+  "preconditions": [
+    "fixed quality and safety requirements",
+    "authorized tools, baseline, independent evaluator and bounded budget"
+  ],
+  "steps": [
+    "Profile observable task pipeline and distinguish cognitive decisions from service work",
+    "For each operation consider removal, reuse, deterministic tool, semantic handle, delegation, parallel execution or retention",
+    "Preserve critical facts and adequate reasoning; validate typed contracts and permissions",
+    "Allocate saved resources to difficult decisions only when useful; select adaptive reasoning budget",
+    "Compare ablations at equal quality and equal budget, including all participant costs",
+    "Promote verified improvement or rollback; reflect and improve selection policy on independent tasks"
+  ],
+  "uses": [
+    "ALG-0028",
+    "ALG-0043",
+    "ALG-0079",
+    "ALG-0081",
+    "ALG-0082"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/AGI/blob/main/INTELLIGENCE-FIRST-ARCHITECTURE.md",
+    "https://github.com/denis-linux/methodology/blob/main/absolute-minimum-methodology.md"
+  ],
+  "provenance": "IFA/1, Denis Konovalov 2026-12-17; not experimentally validated",
+  "test_plan": [
+    "Compare same strong model with ordinary outputs, terse outputs, tools and semantic delegation",
+    "Measure verified task success, total tokens, latency, RAM, energy, regressions and transfer",
+    "Check failures from ambiguous handles, excessive delegation, insufficient reasoning and formatter errors"
+  ]
+}
