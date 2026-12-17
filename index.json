@@ -400,6 +400,11 @@
       "id": "ALG-0079",
       "name": "reuse_first_optimization",
       "path": "algorithms/ALG-0079.json"
+    },
+    {
+      "id": "ALG-0080",
+      "name": "bidirectional_intention_implementation_matching",
+      "path": "extrasens/ALG-0080.json"
     }
   ]
 }
