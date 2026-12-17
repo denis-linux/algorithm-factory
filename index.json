@@ -405,6 +405,11 @@
       "id": "ALG-0080",
       "name": "bidirectional_intention_implementation_matching",
       "path": "extrasens/ALG-0080.json"
+    },
+    {
+      "id": "ALG-0081",
+      "name": "hierarchical_semantic_handle_prediction",
+      "path": "algorithms/ALG-0081.json"
     }
   ]
 }
