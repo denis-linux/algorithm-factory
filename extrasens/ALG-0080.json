@@ -1,0 +1,36 @@
+{
+  "id": "ALG-0080",
+  "name": "bidirectional_intention_implementation_matching",
+  "goal": "Find practical applications by matching needs and verified capabilities in both directions",
+  "preconditions": [
+    "authorized sources",
+    "bounded search budget",
+    "explicit constraints and success criteria"
+  ],
+  "steps": [
+    "Read mistake memory and existing methods; preserve original input",
+    "Select mode: intention-to-realization, realization-to-intention, both, or tool composition",
+    "Normalize need and capability records with provenance and uncertainty",
+    "Use RID for needs, TOF for capabilities, BGP for backward requirements; intersect reachable effects with required functions",
+    "Validate types, preconditions, resources, permissions and causal links; search existing alternatives first",
+    "Rank feasible matches by evidenced utility, cost, uncertainty and risk; permit no_match",
+    "Produce conditional implementation route and minimal independent test; freeze event forecasts before outcomes",
+    "Verify, archive and update within budget"
+  ],
+  "uses": [
+    "ALG-0044",
+    "ALG-0060",
+    "ALG-0063",
+    "ALG-0005",
+    "ALG-0008",
+    "ALG-0011",
+    "ALG-0079"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "specification": "https://github.com/denis-linux/methodology/blob/main/extrasens-methodologies/bidirectional-intention-matching.md",
+  "test_plan": [
+    "Compare bidirectional matching against one-way retrieval and brainstorming on held-out tool/task pairs; measure precision, recall, feasibility, human time and false motive inference",
+    "Evaluate forecasts with temporal cutoff and calibration; no guaranteed future prediction"
+  ]
+}
