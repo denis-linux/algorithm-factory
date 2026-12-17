@@ -14,7 +14,8 @@
     "Prefer configure, reuse, replace or compose ready-made components; recursively search integration subproblems; implement only justified gaps",
     "Predict parameter→mechanism→state→metric effect, test controlled interventions and compare matched-quality end-to-end costs including helper overhead",
     "Accept only verified gains, preserve rollback and provenance; repeat within budget or stop with best validated baseline",
-    "Start from the user-visible result and map abstraction layers: eliminate work, delegate tools, distribute independent tasks, specialize, retrieve experience, optimize decoding, model operators and hardware. Measure end-to-end, switch levels at low marginal return, compare quality and overhead; retain failed paths."
+    "Start from the user-visible result and map abstraction layers: eliminate work, delegate tools, distribute independent tasks, specialize, retrieve experience, optimize decoding, model operators and hardware. Measure end-to-end, switch levels at low marginal return, compare quality and overhead; retain failed paths.",
+    "AFOS: start with final intent and functional architecture, not wholesale source ingestion; assign independent nodes to bounded agents for prior-art and tool search, return candidate moves with provenance, dependencies, expected benefit, test and rollback; retrieve code and profiles selectively, compare end-to-end effects, update architecture and iterate."
   ],
   "uses": [
     "ALG-0011",
