@@ -415,6 +415,11 @@
       "id": "ALG-0082",
       "name": "goal_directed_potential_evolution",
       "path": "algorithms/ALG-0082.json"
+    },
+    {
+      "id": "ALG-0083",
+      "name": "intelligence_first_resource_allocation",
+      "path": "algorithms/ALG-0083.json"
     }
   ]
 }
