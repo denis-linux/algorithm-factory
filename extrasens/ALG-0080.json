@@ -1,21 +1,21 @@
 {
   "id": "ALG-0080",
   "name": "bidirectional_intention_implementation_matching",
-  "goal": "Find practical applications by matching needs and verified capabilities in both directions",
+  "goal": "Находить практическое применение инструментов и готовые способы удовлетворения потребностей в обе стороны.",
   "preconditions": [
-    "authorized sources",
-    "bounded search budget",
-    "explicit constraints and success criteria"
+    "Разрешённые источники информации",
+    "Ограничение времени и ресурсов поиска",
+    "Понятный критерий успеха и обязательные условия"
   ],
   "steps": [
-    "Read mistake memory and existing methods; preserve original input",
-    "Select mode: intention-to-realization, realization-to-intention, both, or tool composition",
-    "Normalize need and capability records with provenance and uncertainty",
-    "Use RID for needs, TOF for capabilities, BGP for backward requirements; intersect reachable effects with required functions",
-    "Validate types, preconditions, resources, permissions and causal links; search existing alternatives first",
-    "Rank feasible matches by evidenced utility, cost, uncertainty and risk; permit no_match",
-    "Produce conditional implementation route and minimal independent test; freeze event forecasts before outcomes",
-    "Verify, archive and update within budget"
+    "Прочитай базу ошибок и существующие методы. Сохрани исходную мысль пользователя.",
+    "Выбери направление: от намерения к реализации, от инструмента к намерению, поиск недостающих шагов или соединение инструментов.",
+    "Опиши потребность и возможности инструмента: что нужно, что есть, при каких условиях работает, откуда это известно.",
+    "От потребности найди необходимые функции. От инструмента найди возможные результаты. Сопоставь их.",
+    "Проверь совместимость, необходимые ресурсы, разрешения и причинные связи. Сначала ищи готовые решения.",
+    "Сравни подходящие варианты по пользе, затратам, рискам и доказательствам. Если подходящего варианта нет, так и сообщи.",
+    "Опиши последовательность реализации и минимальный независимый тест. Если прогнозируешь событие, сохрани прогноз до того, как узнаешь исход.",
+    "Проверь результат, сохрани опыт и ошибки, обнови сведения в пределах бюджета."
   ],
   "uses": [
     "ALG-0044",
@@ -30,7 +30,8 @@
   "evidence": [],
   "specification": "https://github.com/denis-linux/methodology/blob/main/extrasens-methodologies/bidirectional-intention-matching.md",
   "test_plan": [
-    "Compare bidirectional matching against one-way retrieval and brainstorming on held-out tool/task pairs; measure precision, recall, feasibility, human time and false motive inference",
-    "Evaluate forecasts with temporal cutoff and calibration; no guaranteed future prediction"
-  ]
+    "Сравнить двунаправленный поиск с обычным поиском и придумыванием идей на новых примерах инструментов и задач. Измерить долю правильных предложений, полноту поиска, осуществимость, время человека и ложные выводы о мотивах.",
+    "Проверить прогнозы на данных, которые не были известны в момент прогноза. Если используются вероятности, проверить их соответствие фактическим частотам. Не обещать точное знание будущего."
+  ],
+  "description_ru": "Если известно желание, найти способ его выполнить. Если известен инструмент, найти полезные применения. Если известны обе стороны, выяснить, чего не хватает для результата."
 }
