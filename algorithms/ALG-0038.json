@@ -15,7 +15,8 @@
     "Select bounded corrective action or authorized escalation",
     "Deduplicate and respect deadlines, refusal and permissions",
     "Reassign or stop on plateau",
-    "Record verified completion or explicit blocker and evidence"
+    "Record verified completion or explicit blocker and evidence",
+    "PEL/1: bridge authorized tool outputs directly into a bounded execution loop, compare limited prospective branches with direct action, choose feasible next step by expected verified completion cost, execute, observe actual result, diagnose, replan and verify; stop at approvals, budget, refusal or terminal status"
   ],
   "uses": [
     "ALG-0004",
@@ -31,7 +32,9 @@
     "ALG-0037"
   ],
   "status": "seed_unvalidated",
-  "evidence": [],
+  "evidence": [
+    "https://github.com/denis-linux/AGI/blob/main/SIMULATION-PROJECT.md"
+  ],
   "provenance": "Generalized user experience; no novelty or performance claim",
   "specification": "GOAL_PERSISTENCE_AND_EXECUTION_CONTROL.md"
 }
