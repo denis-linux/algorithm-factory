@@ -110,3 +110,6 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 
 ## EES/1
 [ALG-0087](algorithms/ALG-0087.json) — [Expert Experience Synthesis](EXPERT_EXPERIENCE_SYNTHESIS.md), bounded expert mechanism composition and reverse learning reconstruction; seed_unvalidated.
+
+## DRP/1
+[ALG-0088](algorithms/ALG-0088.json) — [Deadlock-triggered Reverse Planning](https://github.com/denis-linux/methodology/blob/main/deadlock-triggered-reverse-planning.md), switch to backward prerequisite search on stalled forward progress; seed_unvalidated.

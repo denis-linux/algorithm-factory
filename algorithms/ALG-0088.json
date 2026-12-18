@@ -1,0 +1,30 @@
+{
+  "id": "ALG-0088",
+  "name": "deadlock_triggered_reverse_planning",
+  "goal": "Recover stalled forward execution by backward prerequisite search from the target and verified path joining.",
+  "preconditions": [
+    "Observable goal and verified checkpoint",
+    "Bounded search and authorized actions"
+  ],
+  "steps": [
+    "Search existing complete solutions; plan and execute forward with checkpoints.",
+    "Detect repeated failure or lack of measurable progress under a predefined threshold.",
+    "Freeze verified state and diagnose blocker.",
+    "Regress from target to necessary prerequisites and alternative branches.",
+    "Join compatible backward and forward states; validate resources, interfaces and permissions.",
+    "Verify merged plan forward, execute authorized steps and observe results.",
+    "Repeat within budget; stop on verified success, blocker, refusal or limit."
+  ],
+  "uses": [
+    "ALG-0005",
+    "ALG-0038"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "Denis Konovalov 2026-12-18; specialization of bidirectional goal planning.",
+  "specification": "https://github.com/denis-linux/methodology/blob/main/deadlock-triggered-reverse-planning.md",
+  "test_plan": [
+    "Compare repeated forward planning, always-bidirectional search and deadlock-triggered switching at equal budget.",
+    "Measure verified completion, human interventions, cost and failures."
+  ]
+}

@@ -440,6 +440,11 @@
       "id": "ALG-0087",
       "name": "expert_experience_synthesis",
       "path": "algorithms/ALG-0087.json"
+    },
+    {
+      "id": "ALG-0088",
+      "name": "deadlock_triggered_reverse_planning",
+      "path": "algorithms/ALG-0088.json"
     }
   ]
 }
