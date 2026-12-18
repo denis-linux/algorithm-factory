@@ -430,6 +430,16 @@
       "id": "ALG-0085",
       "name": "recursive_algorithm_evolution",
       "path": "algorithms/ALG-0085.json"
+    },
+    {
+      "id": "ALG-0086",
+      "name": "candidate_to_doctoral_evolution",
+      "path": "algorithms/ALG-0086.json"
+    },
+    {
+      "id": "ALG-0087",
+      "name": "expert_experience_synthesis",
+      "path": "algorithms/ALG-0087.json"
     }
   ]
 }

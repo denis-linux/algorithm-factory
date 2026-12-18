@@ -107,3 +107,6 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 
 ## Life Application Hub — LAH/1
 [Хаб практических применений](life-application-hub/README.md): карточки человека, ИИ и совместной работы; сценарии с ограничениями, независимые тесты и учебные семена. Переиспользовать канонические IDs.
+
+## EES/1
+[ALG-0087](algorithms/ALG-0087.json) — [Expert Experience Synthesis](EXPERT_EXPERIENCE_SYNTHESIS.md), bounded expert mechanism composition and reverse learning reconstruction; seed_unvalidated.

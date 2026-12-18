@@ -1,0 +1,38 @@
+{
+  "id": "ALG-0087",
+  "name": "expert_experience_synthesis",
+  "goal": "Compose complementary documented expert mechanisms toward a user-defined goal, independently validate and reconstruct an understandable forward learning path.",
+  "preconditions": [
+    "Explicit task DNA, finite budget, frozen acceptance criteria",
+    "Authorized primary sources and independent evaluator"
+  ],
+  "steps": [
+    "Search complete existing solutions first; reuse if adequate.",
+    "Select 2–5 complementary expert works by relevance and evidence, not prestige.",
+    "Extract mechanism, assumptions, invariants, interfaces, limitations and provenance.",
+    "Map donor mechanisms to task deficits; reject incompatible or redundant transfers.",
+    "Generate bounded candidate compositions using ALG-0076; compare nearest prior art.",
+    "Evaluate independently against strongest baseline and each donor; ablate, record failures and search cost.",
+    "Reconstruct dependencies backward from the candidate result, verify forward steps, explain simply; label pedagogical reconstruction separately from actual history.",
+    "Archive validated results and unvalidated hypotheses separately; stop at budget or external request."
+  ],
+  "uses": [
+    "ALG-0002",
+    "ALG-0003",
+    "ALG-0005",
+    "ALG-0008",
+    "ALG-0018",
+    "ALG-0036",
+    "ALG-0076",
+    "ALG-0079"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "Denis Konovalov dialogue 2026-12-18; specialization of cross-disciplinary mining, conceptual crossover and reverse planning, not a novelty claim.",
+  "specification": "EXPERT_EXPERIENCE_SYNTHESIS.md",
+  "test_plan": [
+    "Compare single donor, simple composition and multi-donor synthesis at equal search budget.",
+    "Verify source fidelity, interface compatibility and independent performance; reject prestige-only selections.",
+    "Check reconstructed path by forward execution and independent comprehension test."
+  ]
+}
