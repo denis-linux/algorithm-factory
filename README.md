@@ -113,3 +113,6 @@ Use [Extrasens algorithms](extrasens/README.md) and [ALG-0080](extrasens/ALG-008
 
 ## DRP/1
 [ALG-0088](algorithms/ALG-0088.json) — [Deadlock-triggered Reverse Planning](https://github.com/denis-linux/methodology/blob/main/deadlock-triggered-reverse-planning.md), switch to backward prerequisite search on stalled forward progress; seed_unvalidated.
+
+## RCG/1 — главный генератор диссертаций
+[ALG-0089](algorithms/ALG-0089.json) — [основной метод](https://github.com/denis-linux/ai-scientific-novelty-search/blob/main/PRIMARY-THESIS-GENERATOR.md): 200+ исследований, композиция, случайный и направленный поиск, междисциплинарный перенос, независимая проверка. seed_unvalidated.
