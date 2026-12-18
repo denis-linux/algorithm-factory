@@ -1,0 +1,33 @@
+{
+  "id": "ALG-0089",
+  "name": "result_first_thesis_composition_generator",
+  "goal": "Generate independently testable thesis candidates through large-corpus composition and cross-domain analogies",
+  "preconditions": [
+    "Target degree and field or explicit exploratory scope",
+    "Access to attributable research corpus",
+    "Bounded search and independent validation budget"
+  ],
+  "steps": [
+    "Collect at least 200 relevant research works where available; extract evidence, mechanisms and gaps.",
+    "Rank strong works by evidence, fit, value and potential contribution.",
+    "Compose pairs, triples and larger sets using directed and seeded random search; retain provenance.",
+    "Evaluate prior art, own contribution, feasibility, degree-specific criteria and test plan; revise or reject.",
+    "Explore seemingly incompatible works by abstracting functions and mapping mechanisms; return candidates to validation.",
+    "Repeat within budget; output APPROVE_CANDIDATE only when screening criteria pass; otherwise NO_APPROVE.",
+    "Freeze confirmatory protocol, test independently, preserve failures and report real external review status."
+  ],
+  "uses": [
+    "ALG-0018",
+    "ALG-0036",
+    "ALG-0076",
+    "ALG-0086"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [],
+  "provenance": "Denis Konovalov, 2026-12-18",
+  "specification": "https://github.com/denis-linux/ai-scientific-novelty-search/blob/main/PRIMARY-THESIS-GENERATOR.md",
+  "test_plan": [
+    "Compare directed-only, random-only and hybrid search at equal budget.",
+    "Measure independent reviewer acceptance of candidates, novelty false positives, cost and reproducibility."
+  ]
+}
