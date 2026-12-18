@@ -445,6 +445,11 @@
       "id": "ALG-0088",
       "name": "deadlock_triggered_reverse_planning",
       "path": "algorithms/ALG-0088.json"
+    },
+    {
+      "id": "ALG-0089",
+      "name": "result_first_thesis_composition_generator",
+      "path": "algorithms/ALG-0089.json"
     }
   ]
 }
