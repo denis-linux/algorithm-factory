@@ -1,0 +1,54 @@
+{
+  "id": "ALG-0090",
+  "name": "global_infinite_experience_generator",
+  "goal": "Generate useful new experience from accumulated experience and verified external sources, then recursively improve the process",
+  "preconditions": [
+    "authorized goal or exploration scope",
+    "resource budget and stop policy",
+    "accessible experience archive",
+    "independent verification appropriate to task"
+  ],
+  "steps": [
+    "Recover relevant experience, current state, goal and checkpoint",
+    "Identify gap, contradiction, unfinished result or transfer opportunity",
+    "Search reusable solutions and external experience before creating",
+    "Extract mechanisms, conditions, assumptions and evidence",
+    "Generate candidate experiences via continuation, variation, composition, inversion, transfer, counterexamples and meta-improvement",
+    "Deduplicate and rank by usefulness, information gain, evidence, cost and risk",
+    "Freeze prediction, baseline, acceptance and stop criteria",
+    "Execute authorized bounded test, simulation or action; record actual outcome",
+    "Extract conditional rules; distinguish E0 source, E1 hypothesis, E2 test environment, E3 target observation, E4 independent reproduction and transfer",
+    "Validate on independent cases, preserve failures and update linked memory",
+    "Periodically evaluate and improve generator itself with regression tests and rollback",
+    "Repeat from updated state within budget; checkpoint on goal, plateau, stop, exhausted resources or missing permission"
+  ],
+  "uses": [
+    "ALG-0024",
+    "ALG-0031",
+    "ALG-0061",
+    "ALG-0062",
+    "ALG-0078",
+    "ALG-0087",
+    "ALG-0018"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://github.com/denis-linux/methodology/blob/main/global-infinite-experience-generator.md"
+  ],
+  "provenance": "User-approved unified formulation from text conversation 2026-12-20; audio not reliably transcribed; synthesis of existing ESG, UEE, OIE and IRI",
+  "outputs": [
+    "candidate experiences",
+    "test results",
+    "verified conditional skills",
+    "negative results",
+    "updated memory and checkpoint"
+  ],
+  "metrics": [
+    "held-out task success",
+    "transfer",
+    "cost per solved task",
+    "repeat errors",
+    "regressions"
+  ],
+  "specification": "https://github.com/denis-linux/methodology/blob/main/global-infinite-experience-generator.md"
+}
