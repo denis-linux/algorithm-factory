@@ -450,6 +450,11 @@
       "id": "ALG-0089",
       "name": "result_first_thesis_composition_generator",
       "path": "algorithms/ALG-0089.json"
+    },
+    {
+      "id": "ALG-0090",
+      "name": "global_infinite_experience_generator",
+      "path": "algorithms/ALG-0090.json"
     }
   ]
 }
