@@ -1,5 +1,8 @@
 # algorithm-factory
 
+**IGE/1 — ГЛОБАЛЬНАЯ ЕДИНАЯ МЕТАМЕТОДОЛОГИЯ (20.12.2026).** Любой накопленный опыт → извлечение механизмов → генерация следующего полезного опыта → исполнение и независимая проверка → память → повтор и улучшение генератора. ESG, UEE, OIE, IRI, RCP и другие методы — операторы единого цикла, а не конкурирующие глобальные системы. [Каноническая методология](https://github.com/denis-linux/methodology/blob/main/global-infinite-experience-generator.md) · [ALG-0090](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0090.json) · [Дневник](https://github.com/denis-linux/my-diary/blob/main/2026-12-20-global-infinite-experience-generator.md). Проект, не измерено; пределы бюджета, прав и остановки обязательны.
+
+
 **RCP/1 — продолжение незавершённой науки (приоритетный принцип Дениса, 19.12.2026).** НЕ СОЗДАВАЙ НАУЧНУЮ РАБОТУ С НУЛЯ. Найди, где наука остановилась, и продолжи её с помощью ИИ. Любая работа → все обнаруженные релевантные продолжения (приоритет — незавершённые направления и работы умерших исследователей) → последний подтверждённый результат → ИИ: следующая итерация → независимая проверка новизны и гипотезы → повтор. [Методология](https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md) · [Алгоритм](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). Гипотеза метода, не гарантия открытия.
 
 
