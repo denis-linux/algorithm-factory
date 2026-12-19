@@ -1,5 +1,8 @@
 # algorithm-factory
 
+**RCP/1 — продолжение незавершённой науки (приоритетный принцип Дениса, 19.12.2026).** НЕ СОЗДАВАЙ НАУЧНУЮ РАБОТУ С НУЛЯ. Найди, где наука остановилась, и продолжи её с помощью ИИ. Любая работа → все обнаруженные релевантные продолжения (приоритет — незавершённые направления и работы умерших исследователей) → последний подтверждённый результат → ИИ: следующая итерация → независимая проверка новизны и гипотезы → повтор. [Методология](https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md) · [Алгоритм](https://github.com/denis-linux/algorithm-factory/blob/main/algorithms/ALG-0018.json). Гипотеза метода, не гарантия открытия.
+
+
 ## Start here — reusable procedures
 A machine-readable catalog of reusable problem-solving steps. [Index](index.json) is canonical; [practical applications](life-application-hub/README.md) explain use in human and AI tasks. [Research map](https://github.com/denis-linux/denis-linux/blob/main/RESEARCH-MAP.md). Status is per record; proposed algorithms are not validated software or evidence of intelligence gains.
 
