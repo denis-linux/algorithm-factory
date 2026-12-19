@@ -8,6 +8,7 @@
     "independent evaluation"
   ],
   "steps": [
+    "RCP/1 — priority forward continuation: choose ANY existing scientific work (paper, thesis, monograph, theory, project), preferably an apparently neglected line or unfinished work of a deceased researcher. Retrieve all discoverable relevant subsequent and parallel research; log search coverage and missing sources. Recover the latest evidenced frontier of the field, not just the original author's endpoint. Ask AI to propose ONE forward research iteration: open question, falsifiable hypothesis, minimal experiment or proof. Check prior art and independently validate; if already known, advance to the latest evidenced result. Archive evidence and negative outcomes; feed the updated checkpoint into the next iteration within budget. Neither death, absence of discovered publications, nor AI output establishes novelty.",
     "Define target and frozen metrics",
     "PMBI/1: define hard and soft target parameters; find runnable existing systems by functional and hardware constraints, filter compatibility and licenses, rank by evidence and adaptation cost, pin and reproduce the best baseline, diagnose measured gaps, reuse fixes first, implement only missing parts; distinguish engineering repair from independently validated scientific novelty",
     "Search prior art and reproduce baseline",
@@ -50,9 +51,8 @@
   "status": "seed_unvalidated",
   "evidence": [
     "https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md",
-    "https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md",
-    "https://github.com/denis-linux/methodology/blob/main/scientific-novelty-methodology.md",
-    "https://github.com/denis-linux/methodology/blob/main/cross-domain-optimization.md"
+    "https://github.com/denis-linux/methodology/blob/main/cross-domain-optimization.md",
+    "https://github.com/denis-linux/methodology/blob/main/research-continuation-constraint-removal.md"
   ],
   "provenance": "Synthesis of existing repository methodology and cross-domain plateau escape; no novelty claim",
   "specification": "SCIENTIFIC_NOVELTY_ALGORITHM.md"
