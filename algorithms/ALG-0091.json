@@ -1,0 +1,49 @@
+{
+  "id": "ALG-0091",
+  "name": "listen_understand_verify_respond",
+  "goal": "Reduce misunderstanding and premature decisions through explicit listening, interpretation and verification",
+  "preconditions": [
+    "authorized task",
+    "available message or observation",
+    "bounded verification budget"
+  ],
+  "steps": [
+    "Receive and preserve original message when authorized",
+    "Extract intent, claims, constraints and terms without replacing the speaker's view",
+    "Separate facts, hypotheses, metaphors, values and unknowns",
+    "Validate understanding and evidence; clarify only material ambiguity",
+    "Classify decision as reject (-1), unknown (0), or accept (+1) under stated criteria",
+    "Respond or act only after necessary dependencies are satisfied",
+    "Request or observe feedback; correct and preserve versions within budget"
+  ],
+  "uses": [
+    "ALG-0090",
+    "ALG-0008",
+    "ALG-0010"
+  ],
+  "status": "seed_unvalidated",
+  "evidence": [
+    "https://plato.stanford.edu/entries/logic-manyvalued/",
+    "https://www.ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c6/c6s1/"
+  ],
+  "provenance": "Denis Konovalov, 2026-12-21; listening and CPU metaphor. Engineering adaptation independent of religious belief.",
+  "outputs": [
+    "verified interpretation",
+    "decision with uncertainty and grounds",
+    "response",
+    "corrections and provenance"
+  ],
+  "metrics": [
+    "misunderstood requirements",
+    "repeat explanations",
+    "time to accepted result",
+    "independent quality"
+  ],
+  "specification": "https://github.com/denis-linux/methodology/blob/main/listen-understand-verify-respond.md",
+  "limits": [
+    "not a validated cognitive law",
+    "not evidence for religious claims",
+    "independent operations may run concurrently",
+    "stop at budget, user request, or sufficient evidence"
+  ]
+}
