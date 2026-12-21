@@ -455,6 +455,11 @@
       "id": "ALG-0090",
       "name": "global_infinite_experience_generator",
       "path": "algorithms/ALG-0090.json"
+    },
+    {
+      "id": "ALG-0091",
+      "name": "listen_understand_verify_respond",
+      "path": "algorithms/ALG-0091.json"
     }
   ]
 }
